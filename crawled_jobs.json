@@ -1911,6 +1911,19 @@
     "last_seen": "2026-11-28"
   },
   {
+    "company": "Philips Electronics Nederland B.V.",
+    "job_title": "Senior Systems Engineer (RAMS & Systems Engineering)",
+    "location": "Eindhoven",
+    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+    "job_url": "https://philips.wd3.myworkdayjobs.com/job/Eindhoven/AI-Senior-Systems-Engineer--AI-for-RAMS---Systems-Engineering-_591185-2",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-10-14",
+    "last_seen": "2026-11-28"
+  },
+  {
     "company": "Tebi B.V.",
     "job_title": "Senior AI Engineer",
     "location": "Amsterdam",
@@ -2399,20 +2412,6 @@
     "date_posted": null,
     "notes": "Via Workday API.",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-27",
-    "stale": true
-  },
-  {
-    "company": "Philips Electronics Nederland B.V.",
-    "job_title": "Senior Systems Engineer (RAMS & Systems Engineering)",
-    "location": "Eindhoven",
-    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-    "job_url": "https://philips.wd3.myworkdayjobs.com/job/Eindhoven/AI-Senior-Systems-Engineer--AI-for-RAMS---Systems-Engineering-_591185-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-10-14",
     "last_seen": "2026-11-27",
     "stale": true
   },
