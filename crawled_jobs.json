@@ -1169,6 +1169,19 @@
     "last_seen": "2026-11-29"
   },
   {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Software System Architect, AI Factory Management",
+    "location": "Netherlands, Remote",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-11-03",
+    "last_seen": "2026-11-29"
+  },
+  {
     "company": "Bol.com B.V.",
     "job_title": "DevOps Engineer - ShopCore Backend",
     "location": "Utrecht, Netherlands",
@@ -2206,20 +2219,6 @@
     "date_posted": null,
     "notes": "Via Workday API.",
     "first_seen": "2026-10-14",
-    "last_seen": "2026-11-28",
-    "stale": true
-  },
-  {
-    "company": "NVIDIA Netherlands B.V.",
-    "job_title": "Senior Software System Architect, AI Factory Management",
-    "location": "Netherlands, Remote",
-    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-11-03",
     "last_seen": "2026-11-28",
     "stale": true
   },
