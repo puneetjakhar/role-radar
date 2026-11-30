@@ -1323,6 +1323,20 @@
   },
   {
     "company": "Nationale Postcode Loterij N.V.",
+    "job_title": "Senior Marketing Automation Engineer\nGroup Tech\nHybride\nBekijk vacature",
+    "location": "Netherlands",
+    "careers_url": "https://www.werkendoejebij.nl/vacatures",
+    "job_url": "https://www.werkendoejebij.nl/vacatures/senior-marketing-automation-engineer-edinburgh-397383",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "company": "Nationale Postcode Loterij N.V.",
     "job_title": "Marketing Automation Tech Lead\nGroup Tech\nHybride\nBekijk vacature",
     "location": "Netherlands",
     "careers_url": "https://www.werkendoejebij.nl/vacatures",
@@ -1529,20 +1543,6 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-05-28",
-    "last_seen": "2026-11-30"
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Asset & Wealth Management-Software Engineering-Associate-Richardson\nRichardson\u00b7United States\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/189477",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-11-29",
     "last_seen": "2026-11-30"
   },
   {
@@ -2118,6 +2118,21 @@
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-30"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "Asset & Wealth Management-Software Engineering-Associate-Richardson\nRichardson\u00b7United States\n\u00b7Associate",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/189477",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
+    "stale": true
   },
   {
     "company": "NVIDIA Netherlands B.V.",
