@@ -1615,20 +1615,6 @@
     "last_seen": "2026-12-02"
   },
   {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Global Banking & Markets, Synthetics Products Group, Full Stack Software Engineer, Analyst, Hong Kong\nHong Kong\n\u00b7Analyst",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/169648",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-08-19",
-    "last_seen": "2026-12-02"
-  },
-  {
     "company": "N.V. Eneco",
     "job_title": "Staff Full-Stack Data Engineer\nEneco - Rotterdam\nData & AI\nBekijk vacature",
     "location": "Netherlands",
@@ -2145,6 +2131,21 @@
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-11-15",
     "last_seen": "2026-12-02"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "Global Banking & Markets, Synthetics Products Group, Full Stack Software Engineer, Analyst, Hong Kong\nHong Kong\n\u00b7Analyst",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/169648",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-08-19",
+    "last_seen": "2026-12-02",
+    "stale": true
   },
   {
     "company": "Kadaster",
