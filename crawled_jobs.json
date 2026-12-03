@@ -1181,6 +1181,19 @@
     "last_seen": "2026-12-03"
   },
   {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Software System Architect, AI Factory Management",
+    "location": "Netherlands, Remote",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-11-03",
+    "last_seen": "2026-12-03"
+  },
+  {
     "company": "Datadog Netherlands B.V.",
     "job_title": "Senior Partner Solutions Architect (Pan-EMEA GSI)",
     "location": "Germany, Remote; The Netherlands, Remote",
@@ -1500,6 +1513,34 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-05-28",
+    "last_seen": "2026-12-03"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "Global Banking & Markets, FICC Software Engineer, Vice President, Singapore\nSingapore\n\u00b7Vice President",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/177051",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-09-10",
+    "last_seen": "2026-12-03"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "Engineering - Software Engineer - Vice President - London\nLondon\u00b7United Kingdom\n\u00b7Vice President",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/179748",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-12-02",
     "last_seen": "2026-12-03"
   },
   {
@@ -2095,21 +2136,6 @@
   },
   {
     "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Engineering - Software Engineer - Vice President - London\nLondon\u00b7United Kingdom\n\u00b7Vice President",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/179748",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-12-02",
-    "last_seen": "2026-12-03",
-    "stale": true
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
     "job_title": "Global Banking & Markets, Synthetics Products Group, Full Stack Software Engineer, Analyst, Hong Kong\nHong Kong\n\u00b7Analyst",
     "location": "Netherlands",
     "careers_url": "https://higher.gs.com/roles",
@@ -2120,20 +2146,6 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-08-19",
-    "last_seen": "2026-12-03",
-    "stale": true
-  },
-  {
-    "company": "NVIDIA Netherlands B.V.",
-    "job_title": "Senior Software System Architect, AI Factory Management",
-    "location": "Netherlands, Remote",
-    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-11-03",
     "last_seen": "2026-12-03",
     "stale": true
   },
