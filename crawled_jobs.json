@@ -1460,48 +1460,6 @@
     "last_seen": "2026-12-03"
   },
   {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "The Core Engineering-L2-Hyderabad-Associate-Software Engineering\nHyderabad\u00b7India\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/188637",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-11-13",
-    "last_seen": "2026-12-03"
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru\nBengaluru\u00b7India",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/185273",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-09-29",
-    "last_seen": "2026-12-03"
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Global Banking & Markets, FICC Software Engineer, Vice President, Singapore\nSingapore\n\u00b7Vice President",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/177051",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-09-10",
-    "last_seen": "2026-12-03"
-  },
-  {
     "company": "Van Lanschot Kempen N.V.",
     "job_title": "Fullstack Engineer iOS \u2014 Client and AI Analytics",
     "location": "Amsterdam",
@@ -1762,7 +1720,7 @@
     "visa_support": null,
     "relocation_support": null,
     "date_posted": "2026-09-23",
-    "description": "Brain Corp is a San Diego, California, USA-based AI company creating transformative core technology for the robotics industry. Our purpose is to create autonomous technology that helps the real world work better. Brain's robotic and AI solutions help retailers ensure that the right product is on the right shelf at the right price, in a clean environment. Through the BrainOS\u00ae Robotics Platform, which powers the largest global fleet of the Autonomous Mobile Robots (AMRs) in operation in commercial public spaces, Brain Corp delivers insightful and efficient automated solutions in both commercial floor cleaning and inventory management, empowering organizations and their employees to achieve more. Brain Corp currently powers more than 50,000 AMRs, representing the largest fleet of its kind in the world. Brain Corp is funded by the SoftBank Vision Fund, Clearbridge, and Qualcomm Ventures. Named a top workplace by the San Diego Union Tribune and USA today in 2025, we make life-changing impacts through innovation, helping workers globally unlock their abilities in orchestration with intelligent machines. This role is located in our Utrecht office. Position Summary: As a member of the Software Engineering team, the Software Engineer II, Cloud is responsible for building software systems that connect our robots, keep them running smoothly, and gather data from them to feed development, operations, and reporting. You will work with a growing team of talented engineers using modern tools and processes to rapidly deliver software to the cloud. Within the team, you will lead development efforts on features and functionality to enhance our capability to communicate with robots as well as enhance our fleet management capabilities. Essential Job Functions: Develop, and maintain scalable and reliable cloud infrastructure on the Google Cloud Platform (GCP). Collaborate with the data engineering team to design and implement efficient data pipelines, ensuring high data quality and integrity. Develop APIs and services to facilitate seamless integration between the cloud platform and various web and robotic applications. Work closely with the web and robotic application teams to understand their requirements and provide technical guidance and support. Participate in testing activities, including unit testing, integration testing, and system testing, to ensure the reliability, performance, and quality of the cloud platform. Monitor and optimize the performance and reliability of the cloud platform, identifying and resolving any issues or bottlenecks. Stay up-to-date with the latest advancements in cloud technologies, sharing knowledge and best practices with the team. Assist in other duties and responsibilities as assigned. Education and/or Work Experience Requirements:&nbsp; Bachelor\u2019s degree in computer science, software engineering or a related field. 2+ years of Software Engineering experience. Experience in cloud engineering, with a focus on Google Cloud Platform ",
+    "description": "Open positions New Announcement! Introducing ShelfOptix\u2122 \u2014 the first fully managed service delivering robot-powered shelf intelligence. Press release Solutions page Platform BrainOS\u00ae The leading autonomy platform driving robotic and AI applications at scale, empowering organizations to automate and infuse intelligence into core operations. Robotic autonomy Analytics & Operations Management Autonomy services BrainOS\u00ae Sense Suite Automated, accurate inventory management. BrainOS\u00ae Clean Suite Autonomous, safe commercial cleaning. Applications Sense Scanning-as-a-Service Gain high-quality shelf intelligence through a fully managed, robotic-powered service. Automated inventory management Collect inventory insights with fully autonomous robots to ensure the right product is on the right shelf at the right price. RFID Gain real-time inventory visibility with RFID localization for accurate product tracking. Data center asset auditing Know the exact row and rack of every asset with autonomous robotic scans, all year round. Clean Automated floor care Elevate environmental hygiene with intelligent floor cleaning robots for optimized operations and deep insights. Move Picking & Transport AI-powered autonomous mobile manipulator for robotic stocking and picking. Maps Agentic Facilities Ask your facility questions in plain language and let agents keep watch, using the robots you already run. Partners Platform Partners Partnering with industry leaders to power their autonomous vision. Enterprise reliability Market acceleration Compounding Value BrainOS\u00ae Sense Suite Automated, accurate inventory management. BrainOS\u00ae Clean Suite Autonomous, safe commercial cleaning. Resources Brain Corp\u2019s perspective on the new FCC ban: Why trust is defined at the software layer The FCC\u2019s July 2026 Covered List update bars new foreign-produced robotic devices from authorization, but Brain Corp argues the real security risk lies in software, not where hardware is made. Learn why robot regulation should focus on who controls the code, updates, and data, and what enterprise buyers can require today. Albert Drives Smarter Shelf Execution with AI-Powered Inventory Scanning from Brain Corp The automated shelf-scanning technology enables the major retailer to dynamically identify out-of-stocks and pricing errors \u2014 eliminating reliance on manual corrections while boosting planogram compliance across live store environments. Autonomous data center asset tracking \u00b7 Powered by BrainOS\u00ae Discover how Brain Corp's autonomous asset auditing technology automates data center inventory management. Watch the software seamlessly scan server racks, identify mislocated or missing assets, and compare real-time data against historical baselines to ensure precise tracking. View all resources \u203a Blogs Brochures Case studies kindle eBooks Videos Press Company About us Brain Corp has been leading the way in AI robotics since 2009, with the goal of creating a safer and more efficient future through the use of the world's largest fleet of autonomous mobile robots. Partners Partnering with leading OEMs to power advanced robotic solutions. Careers Join Brain Corp's team of innovators and brainiacs in shaping the future of robotics and AI. Press Stay informed with Brain Corp's latest press releases on robotic AI innovations. Brain Corp Trust Explore Brain Corp Trust, a hub for insights into our security, privacy, legal, and safety practices. Press Brain Corp Reports 68% Growth in Global Deployments as Enterprise Robots Log More Than 5.3 Million Autonomous Hours in H1 2026 Company surpasses 50,000 BrainOS\u00ae-powered robots worldwide as H1 data shows real-world AI scaling across enterprise environments Sign in Contact us Sign in Contact us Open positions Ready to help us shape the future? Explore current openings to join our world-class team of innovators and technologists inventing pioneering robotics solutions. Brain Corp participates in E-Verify. Learn more \u203a All set! Let us know what kind of messages you would like to receive Email General news and product updates Retail Education Warehouse Thank you! Your submission has been received! Oops! Something went wrong while submitting the form. Stay informed on the latest developments in AI and robot technology. By signing up for our newsletter, you agree to our Privacy Policy and grant us permission to send you email updates. \ue813 Thanks for joining our newsletter. Oops! Something went wrong while submitting the form. Platform \ue803 AI Models \ue803 BrainOS\u00ae \ue803 Sense Suite \ue803 Clean Suite \ue803 BrainOS\u00ae Terms Solutions \ue803 Inventory management \ue803 Scanning-as-a-Service \ue803 RFID \ue810 Data Center Asset Tracking \ue803 Floor care \ue803 Agentic Facilities \ue810 Picking and Transport Industries \ue803 Retail \ue803 Warehouses \ue803 Education \ue803 Airports \ue803 Malls \ue803 Healthcare \ue803 Hospitality Company \ue803 About us \ue803 Partners \ue803 Careers \ue803 Press \ue803 Corporate giving Trust resources \ue803 Trust \ue803 Security \ue803 Safety \ue803 Privacy \ue803 Website Terms of Service \ue803 Business Partners Code of Conduct Follow us \ue819 LinkedIn",
     "notes": "Dept: Software Engineering. Via Greenhouse board.",
     "first_seen": "2026-09-24",
     "last_seen": "2026-12-03"
