@@ -1852,6 +1852,32 @@
     "last_seen": "2026-12-04"
   },
   {
+    "company": "Vanderlande Industries B.V.",
+    "job_title": "Project Leader Engineering",
+    "location": "Veghel, Netherlands",
+    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
+    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Project-Leader-Engineering_JR37805-2",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-11-26",
+    "last_seen": "2026-12-04"
+  },
+  {
+    "company": "Vanderlande Industries B.V.",
+    "job_title": "Senior Layout Engineer",
+    "location": "Veghel, Netherlands",
+    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
+    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Senior-Layout-Engineer_JR38431-2",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-04"
+  },
+  {
     "company": "Tebi B.V.",
     "job_title": "Senior AI Engineer",
     "location": "Amsterdam",
@@ -2326,34 +2352,6 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-03",
-    "stale": true
-  },
-  {
-    "company": "Vanderlande Industries B.V.",
-    "job_title": "Project Leader Engineering",
-    "location": "Veghel, Netherlands",
-    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
-    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Project-Leader-Engineering_JR37805-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-11-26",
-    "last_seen": "2026-12-03",
-    "stale": true
-  },
-  {
-    "company": "Vanderlande Industries B.V.",
-    "job_title": "Senior Layout Engineer",
-    "location": "Veghel, Netherlands",
-    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
-    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Senior-Layout-Engineer_JR38431-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-02",
     "last_seen": "2026-12-03",
     "stale": true
   },
