@@ -1236,19 +1236,6 @@
     "last_seen": "2026-12-05"
   },
   {
-    "company": "NVIDIA Netherlands B.V.",
-    "job_title": "Senior Software System Architect, AI Factory Management",
-    "location": "Netherlands, Remote",
-    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-05-28",
-    "last_seen": "2026-12-05"
-  },
-  {
     "company": "Datadog Netherlands B.V.",
     "job_title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
     "location": "Denmark, Remote; Sweden, Remote; The Netherlands, Remote; United Kingdom, Remote",
@@ -2087,6 +2074,20 @@
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-05"
+  },
+  {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Software System Architect, AI Factory Management",
+    "location": "Netherlands, Remote",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-05-28",
+    "last_seen": "2026-12-05",
+    "stale": true
   },
   {
     "company": "Rabobank Nederland",
