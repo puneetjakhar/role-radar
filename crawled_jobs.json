@@ -1236,6 +1236,19 @@
     "last_seen": "2026-12-05"
   },
   {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Software System Architect, AI Factory Management",
+    "location": "Netherlands, Remote",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-05-28",
+    "last_seen": "2026-12-05"
+  },
+  {
     "company": "Datadog Netherlands B.V.",
     "job_title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
     "location": "Denmark, Remote; Sweden, Remote; The Netherlands, Remote; United Kingdom, Remote",
@@ -1908,45 +1921,6 @@
     "last_seen": "2026-12-05"
   },
   {
-    "company": "Rabobank Nederland",
-    "job_title": "Junior DevOps Engineer AI Platform \u2013 Early Career Program IT",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Junior-DevOps-Engineer-AI-Platform---Early-Career-Program-IT_JR_00148807",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05"
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Lead AI Engineer | AI Log Parser (AIDI)",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Lead-AI-Engineer---AI-Log-Parser--AIDI-_JR_00147773",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-11-24",
-    "last_seen": "2026-12-05"
-  },
-  {
-    "company": "Philips Electronics Nederland B.V.",
-    "job_title": "Senior Systems Engineer (RAMS & Systems Engineering)",
-    "location": "Eindhoven",
-    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-    "job_url": "https://philips.wd3.myworkdayjobs.com/job/Eindhoven/AI-Senior-Systems-Engineer--AI-for-RAMS---Systems-Engineering-_591185-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-10-14",
-    "last_seen": "2026-12-05"
-  },
-  {
     "company": "Tebi B.V.",
     "job_title": "Senior AI Engineer",
     "location": "Amsterdam",
@@ -2115,6 +2089,48 @@
     "last_seen": "2026-12-05"
   },
   {
+    "company": "Rabobank Nederland",
+    "job_title": "Junior DevOps Engineer AI Platform \u2013 Early Career Program IT",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Junior-DevOps-Engineer-AI-Platform---Early-Career-Program-IT_JR_00148807",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "stale": true
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Lead AI Engineer | AI Log Parser (AIDI)",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Lead-AI-Engineer---AI-Log-Parser--AIDI-_JR_00147773",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-11-24",
+    "last_seen": "2026-12-05",
+    "stale": true
+  },
+  {
+    "company": "Philips Electronics Nederland B.V.",
+    "job_title": "Senior Systems Engineer (RAMS & Systems Engineering)",
+    "location": "Eindhoven",
+    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+    "job_url": "https://philips.wd3.myworkdayjobs.com/job/Eindhoven/AI-Senior-Systems-Engineer--AI-for-RAMS---Systems-Engineering-_591185-2",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-10-14",
+    "last_seen": "2026-12-05",
+    "stale": true
+  },
+  {
     "company": "Vinted Netherlands B.V.",
     "job_title": "Lead Site Reliability Engineer, Object Storage",
     "location": "Amsterdam",
@@ -2171,20 +2187,6 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
-    "stale": true
-  },
-  {
-    "company": "NVIDIA Netherlands B.V.",
-    "job_title": "Senior Software System Architect, AI Factory Management",
-    "location": "Netherlands, Remote",
-    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-05-28",
     "last_seen": "2026-12-05",
     "stale": true
   },
