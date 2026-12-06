@@ -368,5 +368,205 @@
   "fit": "Matches AI/ML focus and cloud expertise",
   "gap": "Consultancy role, lacks product company focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-java-warehouse-automation/amsterdam/north-holland/netherlands": {
+  "fit": "Java backend, relevant tech",
+  "gap": "Warehouse domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-master-data-platform-salesforce/amsterdam/north-holland/netherlands": {
+  "fit": "Software engineering role, Dutch location",
+  "gap": "Salesforce focus diverges from core backend expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/staff-ai-engineer-agentic-shopping/amsterdam/north-holland/netherlands": {
+  "fit": "Matches AI/ML skills and location",
+  "gap": "Title is Staff level, Puneet avoids management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://optiver.com/join-us/jobs/technology/austin/software-engineer-2/": {
+  "fit": "Matches location, role level, and technical seniority.",
+  "gap": "Optiver's stack often requires C++ expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://optiver.com/join-us/jobs/technology/london/software-engineer-digital-assets-2/": {
+  "fit": "Backend Java, cloud experience",
+  "gap": "Unclear seniority, unknown tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://optiver.com/join-us/jobs/technology/amsterdam/enterprise-corporate-engineering-lead/": {
+  "fit": "Matches location and technical platform domain",
+  "gap": "Title implies management/leadership, not preferred",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.eu.lever.co/tomtom/f68df92f-6cbb-4ffb-9a3f-1ce22156c389/apply": {
+  "fit": "Matches seniority, location, and AI/ML stack.",
+  "gap": "Too much focus on frontend development tasks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.eu.lever.co/tomtom/14fc90cf-6f25-4f34-90af-906021bdb020/apply": {
+  "fit": "Platform tooling, Python automation",
+  "gap": "Senior-level, backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.eu.lever.co/tomtom/56f54a8f-ae0a-4c6f-9419-2f791d0874c7/apply": {
+  "fit": "Strong AI/ML alignment with existing skills.",
+  "gap": "Shift towards AI focus from platform engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/workatbackbase/jobs/8247500": {
+  "fit": "Preferred company list match",
+  "gap": "Wrong job function, title too senior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.tiqets.work/senior-platform-engineer-2/en": {
+  "fit": "Matches senior platform role",
+  "gap": "Stack unclear, no description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.bitvavo.com/find-your-role/senior-backend-engineer---custody/ed5c5bb2-5118-447f-8193-93957cda9b2d": {
+  "fit": "Perfect role, seniority, tech stack, and company.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://optiver.com/join-us/jobs/technology/sydney/software-engineer-c-plus-plus-derivatives/": {
+  "fit": "Netherlands-based, high-tier fintech company",
+  "gap": "C++ stack mismatch, lacks distributed systems focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.bitvavo.com/find-your-role/senior-backend-engineer---securities-trading/4792a3ff-c812-4633-b5c0-95a0027a2d4f": {
+  "fit": "Senior backend, Java, fintech, preferred firm",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.bitvavo.com/find-your-role/senior-backend-engineer---low-latency/432d1bfb-1d78-4d01-b2a7-864684314e2f": {
+  "fit": "Top company choice, perfect role seniority",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.bitvavo.com/find-your-role/senior-platform-engineer/ab5a5006-72af-4998-9ce0-9da147605fe1": {
+  "fit": "Matches target role and preferred company list",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://optiver.com/join-us/jobs/technology/new-york/software-engineer-ai-lab/": {
+  "fit": "AI focus, Java/Python relevance",
+  "gap": "Unclear seniority, possible visa constraints",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.getbux.com/jobs/8554358-head-of-engineering": {
+  "fit": "Netherlands location and fintech domain alignment",
+  "gap": "Title is too senior; management role rejected",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.getbux.com/jobs/8155785-senior-quality-assurance-engineer-event-streaming": {
+  "fit": "Matches location and event streaming domain",
+  "gap": "QA role mismatches engineering career path",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.getbux.com/jobs/8369702-senior-devsecops-engineer": {
+  "fit": "Matches platform engineering and cloud expertise",
+  "gap": "DevSecOps focus narrower than backend development goal",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_053286/Site-Reliability-Engineer": {
+  "fit": "Ops focus, lacks backend",
+  "gap": "No Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_053583/Senior-Quality-Engineer": {
+  "fit": "Located in the Netherlands",
+  "gap": "Candidate does not want QA roles",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_053803/Senior-Web-Engineer": {
+  "fit": "Netherlands location and seniority level match",
+  "gap": "Role focus is web/frontend, not backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.bitvavo.com/find-your-role/senior-data-engineer---data-platform/1a61b34f-6813-403b-b711-abb630a266a2": {
+  "fit": "Backend Java, cloud experience",
+  "gap": "Data engineer focus, not primary domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/gitlab/jobs/8860196002": {
+  "fit": "High-tier target company, relevant AI tech stack",
+  "gap": "Target title 'Staff' explicitly listed as unfit",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_053194/Java-Fullstack-Engineer": {
+  "fit": "Matches Java expertise and location.",
+  "gap": "Fullstack role is outside backend preference.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/myTomorrows/1b1df74b-fea1-4615-9a0d-b6a22408738f": {
+  "fit": "none",
+  "gap": "manager title, leadership focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.datadoghq.com/detail/7904634/?gh_jid=7904634": {
+  "fit": "High-tier target company Datadog",
+  "gap": "Sales engineering role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/zscaler/jobs/5235352007": {
+  "fit": "High-tier tech company",
+  "gap": "Sales engineer role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8288690": {
+  "fit": "Java backend, cloud, data experience",
+  "gap": "Limited data platform focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/gitlab/jobs/8970731002": {
+  "fit": "Preferred company, strong DevSecOps/AI technical alignment",
+  "gap": "Role is pre-sales architectural, not core development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/7992594": {
+  "fit": "Matches company, role level, and domain",
+  "gap": "Requires C++, low-latency expertise, not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8258529": {
+  "fit": "AI/ML focus",
+  "gap": "Management role, no visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8324146": {
+  "fit": "Perfect match for fintech backend engineering role",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8327098": {
+  "fit": "Strong Java/Kafka/finance backend",
+  "gap": "Limited post-trade domain experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8025933": {
+  "fit": "Preferred company, matches seniority and domain",
+  "gap": "Primary language is C++ not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/marketing-automation-tech-lead-amsterdam-374545": {
+  "fit": "none",
+  "gap": "marketing focus, leadership role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8110814": {
+  "fit": "Matches company, location, and technical domain",
+  "gap": "Staff title violates seniority preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/senior-marketing-automation-engineer-amsterdam-397383": {
+  "fit": "none",
+  "gap": "wrong function",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.werkendoejebij.nl/vacatures/senior-salesforce-developer-amsterdam-359226": {
+  "fit": "None, completely different technology stack",
+  "gap": "Salesforce development is outside primary engineering expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
