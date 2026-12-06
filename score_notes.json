@@ -108,5 +108,265 @@
   "fit": "Top target company with perfect stack alignment",
   "gap": "Title level slightly lower than senior aspiration",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498977789": {
+  "fit": "Matches location and senior engineering level.",
+  "gap": "Requires full stack; not backend focused.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8462016002": {
+  "fit": "Senior backend, AI, cloud experience",
+  "gap": "Full stack, customer‑facing focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002": {
+  "fit": "Top preferred company, aligns with AI stack",
+  "gap": "Role leans heavily into Data Science/Consulting",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8885043002": {
+  "fit": "Top-tier company, aligns with AI/ML expertise",
+  "gap": "Architecture/consulting role vs. desired SWE engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002": {
+  "fit": "Strong company preference, technical domain relevance",
+  "gap": "This is a sales-focused management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002": {
+  "fit": "Senior backend experience",
+  "gap": "Manager title, AI focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8964093002": {
+  "fit": "Company match and AI/engineering domain overlap.",
+  "gap": "Management role; conflicts with individual contributor preference.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8029679002": {
+  "fit": "Top company, matches level and tech stack",
+  "gap": "Heavy focus on fullstack frontend requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002": {
+  "fit": "Senior backend Java/cloud, distributed systems",
+  "gap": "Scala focus, limited Scala",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8720252002": {
+  "fit": "Top company, matches AI/cloud expertise",
+  "gap": "Solutions Architecture is not a software engineering role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8867686002": {
+  "fit": "Strong company match, relevant AI/ML technical stack.",
+  "gap": "Pre-sales architecture is a different career path.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002": {
+  "fit": "Java/cloud/Kafka experience",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8125173002": {
+  "fit": "Strong company alignment and relevant cloud stack",
+  "gap": "Support role, not a software engineering position",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=7477627002": {
+  "fit": "Top preferred company and strong backend alignment",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002": {
+  "fit": "Java backend experience",
+  "gap": "Security focus, staff level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002": {
+  "fit": "Matches company tier, stack, and domain.",
+  "gap": "Title is too senior (Staff).",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002": {
+  "fit": "Excellent company match, strong AI/ML stack alignment",
+  "gap": "Solutions Architect role, not pure software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8567991002": {
+  "fit": "Strong Java, cloud experience",
+  "gap": "Architect role, 10+ years OLTP",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.eu.greenhouse.io/jetbrains/jobs/4977893101": {
+  "fit": "Top target company, AI stack matches perfectly.",
+  "gap": "Founding Tech Lead title is slightly senior.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8200724": {
+  "fit": "Matches seniority, location, and backend focus",
+  "gap": "Domain is logistics, not target fintech/tech",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8258547": {
+  "fit": "backend Java experience",
+  "gap": "lacks security focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8393237": {
+  "fit": "Strong AI/Engineering match, aligns with seniority",
+  "gap": "Title is SWE II, below current senior level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002": {
+  "fit": "backend, distributed systems, cloud storage",
+  "gap": "staff title, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/7311883": {
+  "fit": "AI/ML stack",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8256566": {
+  "fit": "Backend platform, Java, cloud, CI/CD",
+  "gap": "Staff title, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/mollie/a484a3b8-2d39-4eb0-bf31-8b5648fb73e5": {
+  "fit": "Senior backend fintech, Java/cloud",
+  "gap": "stack details unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/mollie/2417aed9-cd4c-4366-aae8-42ca887326b8": {
+  "fit": "none",
+  "gap": "manager title, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/7921068": {
+  "fit": "Senior backend/DevOps tooling match",
+  "gap": "Limited frontend experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.elastic.co/jobs?gh_jid=8156268&gh_jid=8156268": {
+  "fit": "none",
+  "gap": "security focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/30662": {
+  "fit": "Backend experience, cloud skills",
+  "gap": "Network SRE focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/14791": {
+  "fit": "Java backend experience",
+  "gap": "Junior level, full stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/13208": {
+  "fit": "Backend experience, cloud skills",
+  "gap": "SRE focus, not primary role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/tech-lead-java/amsterdam/north-holland/netherlands": {
+  "fit": "Senior Java backend role",
+  "gap": "Lead title may be too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/30318": {
+  "fit": "SRE leadership, Java background",
+  "gap": "Manager title, likely no visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/30358": {
+  "fit": "Senior SWE, Java, Booking.com",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/senior-machine-learning-engineer/amsterdam/north-holland/netherlands": {
+  "fit": "AI/ML integration experience",
+  "gap": "Not primary backend role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/senior-front-end-engineer-react-personalization/amsterdam/north-holland/netherlands": {
+  "fit": "Backend experience",
+  "gap": "Front‑end focus, likely Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-java-logistics/amsterdam/north-holland/netherlands": {
+  "fit": "Java backend experience",
+  "gap": "Logistics domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-java-security/amsterdam/north-holland/netherlands": {
+  "fit": "Java backend matches",
+  "gap": "Unclear seniority level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/ai-platform-engineer/amsterdam/north-holland/netherlands": {
+  "fit": "AI/ML Engineer aligns",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-java-store/amsterdam/north-holland/netherlands": {
+  "fit": "Java backend role",
+  "gap": "uncertain company tier",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498976245": {
+  "fit": "Senior backend role aligns",
+  "gap": "Unclear tech stack, gaming domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e5e46f2bb76b182c": {
+  "fit": "Strong Java stack alignment, Netherlands based",
+  "gap": "Defense domain/legacy constraints limit platform engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.brunel.net/en/jobs/software-engineer-api-pr-309000": {
+  "fit": "Software Engineer API role in Netherlands",
+  "gap": "Missing job description and stack details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498933411": {
+  "fit": "Matches Netherlands location and backend focus",
+  "gap": "Role is niche, likely irrelevant to career goals",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498930527": {
+  "fit": "Matches Java stack and senior level",
+  "gap": "Defense sector often requires Dutch/EU citizenship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498977291": {
+  "fit": "AI backend experience",
+  "gap": "Cybersecurity focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497740785": {
+  "fit": "Location matches, software engineering role alignment.",
+  "gap": "Recruiter agency listing, unclear requirements, data overlap.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4475024591": {
+  "fit": "Matches technical stack and platform engineering experience.",
+  "gap": "CGI consulting culture often requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496170656": {
+  "fit": "Software engineer role in South Holland",
+  "gap": "Junior level role far below Puneet's seniority",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498924536": {
+  "fit": "Matches AI expertise and location preference",
+  "gap": "Company not listed in preferred companies",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497551350": {
+  "fit": "Matches AI/ML focus and cloud expertise",
+  "gap": "Consultancy role, lacks product company focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
