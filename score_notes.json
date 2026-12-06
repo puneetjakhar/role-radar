@@ -968,5 +968,210 @@
   "fit": "Matches location and backend banking domain",
   "gap": "Title too junior; analyst/associate level",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498994637": {
+  "fit": "Relevant seniority and backend focus",
+  "gap": "Wrong domain, location, and potential leadership requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/senior-data-engineer-edinburgh-400682": {
+  "fit": "Data engineering, cloud experience",
+  "gap": "Not backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/celonis/jobs/8201411003?gh_jid=8201411003": {
+  "fit": "AI domain alignment and senior seniority",
+  "gap": "Non-engineering role, requires relocation, visa constraint",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/senior-salesforce-developer-359226": {
+  "fit": "none",
+  "gap": "wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/gitlab/jobs/8936153002": {
+  "fit": "Preferred company, relevant tech stack, remote.",
+  "gap": "Staff title explicitly excluded in profile.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/marketing-automation-tech-lead-374545": {
+  "fit": "Matches location and seniority level.",
+  "gap": "Marketing automation role, not backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/senior-marketing-automation-engineer-397383": {
+  "fit": "Matches location and senior level.",
+  "gap": "Marketing automation focus, lacks core engineering depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/housinganywhere/jobs/8210610003": {
+  "fit": "none",
+  "gap": "manager title, wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.werkenbijeneco.nl/vacatures/staff-full-stack-data-engineer-3362": {
+  "fit": "Matches location and technical stack domain",
+  "gap": "Title is Staff; requires full-stack and data",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.vinted.com/jobs/4956982101?gh_jid=4956982101": {
+  "fit": "Strong match with Platform Engineering expertise",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.vinted.com/jobs/4975599101?gh_jid=4975599101": {
+  "fit": "Java backend experience",
+  "gap": "Staff title, security focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/179748": {
+  "fit": "Netherlands location is relevant",
+  "gap": "VP title too senior, implies people management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Senior-Controls-Support-Engineer_JR37720-2": {
+  "fit": "Senior level, Netherlands location.",
+  "gap": "Support/Controls engineering, not software development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Software-Engineer_JR_00148457-1": {
+  "fit": "Matches backend domain and local location.",
+  "gap": "Likely requires Dutch, misses seniority expectation.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/169648": {
+  "fit": "Senior backend focus missing",
+  "gap": "Analyst level, full stack, no seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://werkenbijhetkadaster.nl/vacatures/software-architect-klantinteractie-1363033/": {
+  "fit": "Matches technical profile.",
+  "gap": "Requires Dutch fluency, too senior, public sector.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8029666002": {
+  "fit": "Top preferred company, relevant tech stack match",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/187976": {
+  "fit": "AI/ML focus, finance domain",
+  "gap": "Backend stack mismatch, unclear visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.bol.com/en/job/devops-engineer-shopcore-backend/": {
+  "fit": "DevOps/Backend skills match cloud infrastructure requirements",
+  "gap": "Role is DevOps-focused, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/169324": {
+  "fit": "Java backend experience",
+  "gap": "Associate level, junior seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Leidseveer-50/Medior-Azure-Platform-Engineer_JR_00146268": {
+  "fit": "Matches platform engineering and cloud expertise",
+  "gap": "Title is too junior; potential Dutch requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/bolcomen/jobs/8789398002": {
+  "fit": "Matches DevOps, cloud, and backend expertise.",
+  "gap": "Primarily backend focused, role is DevOps heavy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Senior-Data-Engineer_JR_00148072": {
+  "fit": "Matches seniority and tech background",
+  "gap": "Data engineering focus, likely Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.criteo.com/en/jobs/r21210/software-engineer-team-lead/": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, possible management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/174521": {
+  "fit": "Strong company brand, Netherlands based",
+  "gap": "Analyst title implies junior level, inappropriate seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/174505": {
+  "fit": "Matches location and backend focus",
+  "gap": "Title is too junior; fintech banking environment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.fivetran.com/careers/job?gh_jid=8016690003": {
+  "fit": "backend Java experience",
+  "gap": "SAP/ABAP focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/172357": {
+  "fit": "Matches company location and senior level.",
+  "gap": "Full-stack focus and mismatch in seniority scope.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.brunel.net/en/jobs/head-of-engineering-brownfield-cr-307203": {
+  "fit": "Located in the Netherlands",
+  "gap": "Management role; conflicts with individual contributor preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.tno.nl/en/careers/vacancies/2026/08/senior-process-engineer-plasma/": {
+  "fit": "none",
+  "gap": "Wrong role, no backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.werkendoejebij.nl/vacatures/senior-marketing-automation-engineer-edinburgh-397383": {
+  "fit": "Senior level, Netherlands location",
+  "gap": "Marketing focus, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.vinted.com/jobs/5007057101?gh_jid=5007057101": {
+  "fit": "Senior backend, incident, Java",
+  "gap": "Lead title may be senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vinted.com/jobs/5034476101?gh_jid=5034476101": {
+  "fit": "Senior backend, Java, cloud experience",
+  "gap": "Limited AI/ML focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/163039": {
+  "fit": "Goldman Sachs, Netherlands",
+  "gap": "Associate level, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.brunel.net/en/jobs/engineering-lead-civil-and-structural-cr-306820": {
+  "fit": "none",
+  "gap": "wrong domain, seniority, skills",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/189477": {
+  "fit": "Matches location, domain, and Java stack",
+  "gap": "Associate title is too junior for senior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8105757": {
+  "fit": "Java backend experience",
+  "gap": "Frontend JS/Vue required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0": {
+  "fit": "Strong match for AI platform engineering interests",
+  "gap": "Full-stack focus is slightly outside primary expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/marketing-automation-tech-lead-edinburgh-374545": {
+  "fit": "None",
+  "gap": "Wrong role, Dutch language likely required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/zscaler/jobs/5308660007": {
+  "fit": "Cloud/DevOps experience aligns with platform engineering",
+  "gap": "Staff title and focus exceed target level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90": {
+  "fit": "Payments backend, Java experience",
+  "gap": "Full-stack, AI focus",
+  "by": "groq gpt-oss-120b"
  }
 }
