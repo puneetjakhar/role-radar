@@ -1,1 +1,112 @@
-{}
+{
+ "https://www.linkedin.com/jobs/view/4498974977": {
+  "fit": "Matches Platform Engineering and Senior expectations",
+  "gap": "DevOps focus potentially lacks core backend development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498990665": {
+  "fit": "Aligns with platform engineering and cloud skills.",
+  "gap": "Title is DevOps, not Software Engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/6919020": {
+  "fit": "Top target company and suitable seniority level",
+  "gap": "Role focus is Data Engineering, not Backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8167155": {
+  "fit": "Company is in preferred list",
+  "gap": "Manager title and mobile role mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7369512": {
+  "fit": "Perfect match for role, stack, and company.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8288674": {
+  "fit": "Top company match, perfect domain and stack.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8329027": {
+  "fit": "Preferred company Adyen",
+  "gap": "Management role; not a senior engineering position",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8163866": {
+  "fit": "Top target company, aligns perfectly with skillset",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8207624": {
+  "fit": "Top company tier and relevant seniority",
+  "gap": "Role is partnership-focused, not core engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7607691": {
+  "fit": "Perfect match: Adyen, Platform, Observability, Senior level.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7941728": {
+  "fit": "Matches company tier and platform engineering domain",
+  "gap": "Role is Product Management, not Software Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7342905": {
+  "fit": "Perfect company match, Java stack, seniority alignment",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8352766": {
+  "fit": "Adyen is a preferred company",
+  "gap": "Hardware engineering focus, not backend software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8288601": {
+  "fit": "Adyen is a preferred top-tier company.",
+  "gap": "Role is Staff level, Puneet targets Senior.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8107420": {
+  "fit": "Top company tier and relevant fintech domain",
+  "gap": "Role is Staff Engineer, exceeds seniority preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8003083": {
+  "fit": "Java, payments, fraud backend",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7124398": {
+  "fit": "Senior backend experience",
+  "gap": "Staff title, too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/catawiki/jobs/8404845": {
+  "fit": "Senior backend Java/microservices",
+  "gap": "unspecified tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/catawiki/jobs/8245606": {
+  "fit": "Java, cloud, Kubernetes experience",
+  "gap": "Security focus, leadership title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/catawiki/jobs/8245625": {
+  "fit": "cloud, security, Java",
+  "gap": "manager title, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/catawiki/jobs/8288546": {
+  "fit": "ML leadership, data engineering",
+  "gap": "Manager title, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7342892": {
+  "fit": "Top target company with perfect stack alignment",
+  "gap": "Title level slightly lower than senior aspiration",
+  "by": "gemini-3.1-flash-lite"
+ }
+}
