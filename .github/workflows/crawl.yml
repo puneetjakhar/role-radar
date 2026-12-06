@@ -98,6 +98,8 @@ jobs:
         env:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
           DASHBOARD_URL: https://puneetjakhar.github.io/nl-jobs-dashboard/
@@ -110,6 +112,8 @@ jobs:
         env:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
           DASHBOARD_URL: https://puneetjakhar.github.io/nl-jobs-dashboard/
@@ -133,7 +137,7 @@ jobs:
         run: |
           git config user.email "github-actions@github.com"
           git config user.name "GitHub Actions"
-          git add crawled_jobs.json linkedin_jobs.json job-search.html seen_jobs.json score_cache.json || true
+          git add crawled_jobs.json linkedin_jobs.json job-search.html seen_jobs.json score_cache.json score_notes.json || true
           git diff --staged --quiet || git commit -m "chore: job data $(date -u +%Y-%m-%dT%H:%M)Z"
           git pull --no-rebase -X ours --no-edit origin main
           git push

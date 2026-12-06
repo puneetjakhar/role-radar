@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Score jobs via Claude Sonnet, detect new ones, send emails.
+Score jobs via an LLM (llm_score.py: Claude if funded, else free Gemini/Groq), detect new ones, send emails.
 
 Modes:
   python notify.py            -- email new jobs found since last run (runs every hour)
   python notify.py --daily    -- email full 24h summary report (runs at 12pm NL)
 """
-import json, os, sys, smtplib, threading
+import html, json, os, sys, smtplib, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 from email.mime.multipart import MIMEMultipart
@@ -17,6 +17,11 @@ JOBS_FILE     = os.path.join(BASE_DIR, 'crawled_jobs.json')
 LINKEDIN_FILE = os.path.join(BASE_DIR, 'linkedin_jobs.json')
 SEEN_FILE     = os.path.join(BASE_DIR, 'seen_jobs.json')
 SCORE_FILE    = os.path.join(BASE_DIR, 'score_cache.json')
+NOTES_FILE    = os.path.join(BASE_DIR, 'score_notes.json')   # url -> {fit, gap, by}; marks AI-scored jobs
+BACKFILL_LIMIT = int(os.environ.get('BACKFILL_LIMIT', '40'))
+
+sys.path.insert(0, BASE_DIR)
+import llm_score
 
 SENDER_EMAIL  = os.environ.get('SENDER_EMAIL', 'puneetkumarait@gmail.com')
 NOTIFY_EMAIL  = os.environ.get('NOTIFY_EMAIL', 'puneetjakhar1996@gmail.com')
@@ -27,20 +32,29 @@ ANTHROPIC_KEY = os.environ.get('ANTHROPIC_API_KEY', '')
 # ── Score cache ────────────────────────────────────────────────────────────────
 
 _score_cache: dict = {}
+_score_notes: dict = {}
 _score_cache_lock = threading.Lock()
 
-def _load_score_cache():
-    global _score_cache
-    if os.path.exists(SCORE_FILE):
+def _load_json(path):
+    if os.path.exists(path):
         try:
-            with open(SCORE_FILE) as f:
-                _score_cache = json.load(f)
+            with open(path) as f:
+                return json.load(f)
         except Exception:
-            _score_cache = {}
+            pass
+    return {}
+
+def _load_score_cache():
+    global _score_cache, _score_notes
+    _score_cache = _load_json(SCORE_FILE)
+    _score_notes = _load_json(NOTES_FILE)
 
 def _save_score_cache():
-    with open(SCORE_FILE, 'w') as f:
-        json.dump(_score_cache, f, indent=2)
+    with _score_cache_lock:
+        with open(SCORE_FILE, 'w') as f:
+            json.dump(_score_cache, f, indent=2)
+        with open(NOTES_FILE, 'w') as f:
+            json.dump(_score_notes, f, indent=1, ensure_ascii=False)
 
 # ── Rule-based fallback ────────────────────────────────────────────────────────
 
@@ -141,64 +155,57 @@ SCORING RUBRIC
 
 PENALISE heavily for: Dutch language required, staff/principal/manager title, no visa sponsorship, frontend/mobile/QA only"""
 
-def _ai_score(job) -> int:
-    try:
-        import anthropic
-    except ImportError:
-        return _rule_score(job)
-
+def _ai_score(job):
+    """Return (score 0-99, notes dict) from the LLM chain, or (None, None) if no provider answered."""
     title    = job.get('job_title') or ''
     company  = job.get('company') or ''
     location = job.get('location') or ''
     desc     = (job.get('description') or '')[:2000]
 
-    prompt = f"""{PUNEET_PROFILE}
-
-Score this job opportunity for Puneet on a scale of 0-100.
+    prompt = f"""Score this job opportunity for Puneet on a scale of 0-100.
 
 Job title: {title}
 Company: {company}
 Location: {location}
-Description: {desc}
+Description: {desc or '(no description available)'}
 
-Respond with only a JSON object: {{"score": <integer 0-100>, "reason": "<one sentence>"}}"""
+Respond with only a JSON object:
+{{"score": <integer 0-100>, "fit": "<why it matches, max 8 words>", "gap": "<why it may not match, max 8 words, or 'none'>"}}"""
 
+    data, by = llm_score.ask_json(PUNEET_PROFILE, prompt)
+    if not data:
+        return None, None
     try:
-        client = anthropic.Anthropic(api_key=ANTHROPIC_KEY)
-        response = client.messages.create(
-            model='claude-sonnet-4-6',
-            max_tokens=300,
-            messages=[{'role': 'user', 'content': prompt}],
-        )
-        text = response.content[0].text.strip()
-        if text.startswith('```'):
-            text = text.split('```')[1].lstrip('json').strip()
-        data = json.loads(text)
-        return max(0, min(99, int(data['score'])))
-    except Exception as e:
-        print(f'  ⚠ AI score failed for "{title}": {e} — using rules')
-        return _rule_score(job)
+        score = max(0, min(99, int(data['score'])))
+    except (KeyError, TypeError, ValueError):
+        return None, None
+    notes = {'fit': llm_score.short(data.get('fit')), 'gap': llm_score.short(data.get('gap')), 'by': by}
+    return score, notes
 
 def calc_match(job) -> int:
     url = job.get('job_url') or job.get('url') or ''
     with _score_cache_lock:
-        if url and url in _score_cache:
+        if url and url in _score_cache and url in _score_notes:
             return _score_cache[url]
 
-    if ANTHROPIC_KEY:
-        score = _ai_score(job)
-    else:
-        print('  ⚠ ANTHROPIC_API_KEY not set — using rule-based scoring')
-        score = _rule_score(job)
+    score, notes = _ai_score(job) if llm_score.available() else (None, None)
+    if score is None:
+        # Rule scores are a stopgap and are not cached, so the job is rescored by AI
+        # once a provider answers. Keep an older cached score if there is one.
+        with _score_cache_lock:
+            if url and url in _score_cache:
+                return _score_cache[url]
+        return _rule_score(job)
 
     if url:
         with _score_cache_lock:
             _score_cache[url] = score
+            _score_notes[url] = notes
     return score
 
 def score_jobs_parallel(jobs: list) -> list[tuple]:
     results = []
-    with ThreadPoolExecutor(max_workers=10) as executor:
+    with ThreadPoolExecutor(max_workers=3) as executor:
         future_to_job = {executor.submit(calc_match, j): j for j in jobs}
         for future in as_completed(future_to_job):
             job = future_to_job[future]
@@ -246,12 +253,21 @@ def build_rows(scored):
         loc   = job.get('location') or 'Netherlands'
         date  = job.get('date_posted') or ''
         color = match_color(pct)
+        notes = _score_notes.get(job.get('job_url') or job.get('url') or '')
+        if notes:
+            gap = notes.get('gap') or ''
+            why = (f'<span style="color:#16a34a">✓ {html.escape(notes.get("fit") or "")}</span>'
+                   + (f' &nbsp;<span style="color:#dc2626">✗ {html.escape(gap)}</span>'
+                      if gap and gap.lower() not in ('none', 'n/a', '-') else ''))
+        else:
+            why = '<span style="color:#94a3b8">Keyword score (AI scoring unavailable)</span>'
         rows += (
             f'<tr>'
             f'<td style="padding:9px 8px;border-bottom:1px solid #e2e8f0;text-align:center">'
             f'<span style="background:{color};color:#fff;border-radius:12px;padding:3px 9px;font-weight:600;font-size:13px">{pct}%</span></td>'
             f'<td style="padding:9px 8px;border-bottom:1px solid #e2e8f0">'
-            f'<a href="{url}" style="color:#2E74B5;text-decoration:none;font-weight:600">{title}</a></td>'
+            f'<a href="{url}" style="color:#2E74B5;text-decoration:none;font-weight:600">{title}</a>'
+            f'<div style="font-size:12px;margin-top:3px">{why}</div></td>'
             f'<td style="padding:9px 8px;border-bottom:1px solid #e2e8f0;color:#475569">{co}</td>'
             f'<td style="padding:9px 8px;border-bottom:1px solid #e2e8f0;color:#64748b;font-size:12px">{loc}</td>'
             f'<td style="padding:9px 8px;border-bottom:1px solid #e2e8f0;color:#94a3b8;font-size:12px">{date}</td>'
@@ -316,6 +332,17 @@ def build_email(heading, subheading, scored):
   </div>
 </body></html>'''
 
+def scored_by(scored) -> str:
+    """'Scored by gemini-3.5-flash' style label from the providers that scored these jobs."""
+    used = {}
+    for j, _ in scored:
+        n = _score_notes.get(j.get('job_url') or j.get('url') or '')
+        if n:
+            used[n.get('by') or 'AI'] = used.get(n.get('by') or 'AI', 0) + 1
+    if not used:
+        return 'Keyword scores (AI unavailable)'
+    return 'Scored by ' + ', '.join(sorted(used, key=used.get, reverse=True))
+
 def send_email(subject, html_body):
     if not GMAIL_PASS:
         print('GMAIL_APP_PASSWORD not set, skipping email')
@@ -340,7 +367,7 @@ def run_hourly(all_jobs, seen):
         print(f'No new jobs (tracking {len(seen)} seen)')
         return seen
 
-    print(f'Scoring {len(new_jobs)} new jobs via Claude Sonnet...')
+    print(f'Scoring {len(new_jobs)} new jobs via LLM chain...')
     scored = score_jobs_parallel(new_jobs)
     _save_score_cache()
 
@@ -351,7 +378,7 @@ def run_hourly(all_jobs, seen):
     now_str = datetime.now(timezone.utc).strftime('%b %d %H:%M')
     html = build_email(
         f'{len(scored)} new job{"s" if len(scored) != 1 else ""} found',
-        f'Scored by Claude AI · Crawled at {now_str} UTC',
+        f'{scored_by(scored)} · Crawled at {now_str} UTC',
         scored,
     )
     send_email(f'{len(scored)} new NL jobs | {now_str} UTC', html)
@@ -381,11 +408,27 @@ def run_daily(all_jobs, seen):
     today = datetime.now(timezone.utc).strftime('%b %d, %Y')
     html = build_email(
         f'Daily Report: {len(scored)} jobs in the last 24 hours',
-        f'{today} | Scored by Claude AI | Grouped by source, sorted by match',
+        f'{today} | {scored_by(scored)} | Grouped by source, sorted by match',
         scored,
     )
     send_email(f'Daily job report | {len(scored)} jobs | {today}', html)
     print(f'Daily report sent: {len(scored)} jobs')
+
+def backfill_scores(all_jobs):
+    """AI-score up to BACKFILL_LIMIT listed jobs that have no AI score yet (rule-scored while AI was down)."""
+    if not llm_score.available():
+        return
+    todo, urls = [], set()
+    for j in all_jobs:
+        url = j.get('job_url') or j.get('url')
+        if url and url not in _score_notes and url not in urls:
+            urls.add(url)
+            todo.append(j)
+    if not todo:
+        return
+    print(f'Backfilling AI scores: {min(len(todo), BACKFILL_LIMIT)} of {len(todo)} jobs without one...')
+    score_jobs_parallel(todo[:BACKFILL_LIMIT])
+    _save_score_cache()
 
 # ── Main ───────────────────────────────────────────────────────────────────────
 
@@ -404,6 +447,7 @@ def main():
     else:
         seen = run_hourly(all_jobs, seen)
         save_seen(seen)
+        backfill_scores(all_jobs)
 
 if __name__ == '__main__':
     main()
