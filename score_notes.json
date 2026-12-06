@@ -108,5 +108,200 @@
   "fit": "Top target company with perfect stack alignment",
   "gap": "Title level slightly lower than senior aspiration",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002": {
+  "fit": "AI/ML experience, relevant stack",
+  "gap": "Limited GenAI production background",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8462016002": {
+  "fit": "Top company, leverages backend and AI expertise.",
+  "gap": "Full stack title may imply frontend requirements.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8885043002": {
+  "fit": "Data+AI, cloud experience",
+  "gap": "Senior architect, not engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002": {
+  "fit": "AI/ML focus, Java background",
+  "gap": "manager title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002": {
+  "fit": "Top company, matches location",
+  "gap": "Management role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002": {
+  "fit": "Senior backend Java/cloud match",
+  "gap": "Scala focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8964093002": {
+  "fit": "AI enablement leadership",
+  "gap": "manager title, people management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002": {
+  "fit": "AI/ML stack knowledge",
+  "gap": "Architect seniority, title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8567991002": {
+  "fit": "Java backend experience",
+  "gap": "Insufficient OLTP, architect focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8720252002": {
+  "fit": "Databricks, cloud, backend experience",
+  "gap": "Pre-sales focus, architect not engineer",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8867686002": {
+  "fit": "Senior backend experience",
+  "gap": "Pre-sales, domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002": {
+  "fit": "Senior backend, Java, distributed systems",
+  "gap": "Staff title, too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8125173002": {
+  "fit": "Databricks, cloud, Java background",
+  "gap": "Support focus, not engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002": {
+  "fit": "none",
+  "gap": "security focus, senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002": {
+  "fit": "Java, distributed systems, backend",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=7477627002": {
+  "fit": "Backend Java/cloud distributed systems",
+  "gap": "Limited storage-specific experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.eu.greenhouse.io/jetbrains/jobs/4977893101": {
+  "fit": "Senior backend/AI platform lead",
+  "gap": "lead title may be senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002": {
+  "fit": "Backend, distributed systems, cloud",
+  "gap": "Staff title, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8258547": {
+  "fit": "backend Java/cloud experience",
+  "gap": "security focus, no relevant domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8200724": {
+  "fit": "Senior backend Java/cloud role",
+  "gap": "customs domain less familiar",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/7311883": {
+  "fit": "AI/ML, Java background",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8393237": {
+  "fit": "Java, cloud, AI, microservices",
+  "gap": "Junior level, lower seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8256566": {
+  "fit": "Platform tooling, Java, CI/CD",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/mollie/a484a3b8-2d39-4eb0-bf31-8b5648fb73e5": {
+  "fit": "Senior backend fintech, Java/cloud",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/mollie/2417aed9-cd4c-4366-aae8-42ca887326b8": {
+  "fit": "leadership, distributed systems",
+  "gap": "manager title, likely no visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/30318": {
+  "fit": "Senior backend experience",
+  "gap": "Manager title, SRE focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/13208": {
+  "fit": "Java backend experience",
+  "gap": "SRE focus, no description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/7921068": {
+  "fit": "Strong match for Platform and DevEx roles",
+  "gap": "Heavy focus on frontend tooling and non-Java build tools",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.booking.com/booking/jobs/14791": {
+  "fit": "Java backend experience",
+  "gap": "junior title, full stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/30662": {
+  "fit": "Strong company match, relevant platform engineering skills.",
+  "gap": "SRE-Network focus differs from backend engineering preference.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/tech-lead-java/amsterdam/north-holland/netherlands": {
+  "fit": "Matches Java stack and location.",
+  "gap": "Tech Lead role implies leadership/management scope.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/ai-platform-engineer/amsterdam/north-holland/netherlands": {
+  "fit": "AI/ML Engineer aligns",
+  "gap": "stack unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/senior-front-end-engineer-react-personalization/amsterdam/north-holland/netherlands": {
+  "fit": "None",
+  "gap": "Strictly frontend focus; Puneet is backend expert",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.elastic.co/jobs?gh_jid=8156268&gh_jid=8156268": {
+  "fit": "Company is target, relevant tech domain",
+  "gap": "Role is Solutions Architecture, not Software Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.booking.com/booking/jobs/30358": {
+  "fit": "Senior SWE title",
+  "gap": "Marketing focus, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-java-logistics/amsterdam/north-holland/netherlands": {
+  "fit": "Matches Java backend stack and local location",
+  "gap": "Logistics domain not a primary target",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-java-security/amsterdam/north-holland/netherlands": {
+  "fit": "Strong Java stack, matches location/seniority level",
+  "gap": "Title is lower than preferred seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/software-engineer-java-store/amsterdam/north-holland/netherlands": {
+  "fit": "Java backend, relevant stack",
+  "gap": "senior level unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/senior-machine-learning-engineer/amsterdam/north-holland/netherlands": {
+  "fit": "Matches seniority, location, and AI interest.",
+  "gap": "Primary focus is engineering, not pure ML.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
