@@ -76,23 +76,27 @@ def _groq(key, system, user):
     return r.json()['choices'][0]['message']['content']
 
 
-_PROVIDERS = [  # (label, env var, call)
-    ('claude-sonnet-4-6',     'ANTHROPIC_API_KEY', _claude),
-    ('gemini-3.5-flash',      'GEMINI_API_KEY',    _gemini('gemini-3.5-flash')),
-    ('gemini-3.1-flash-lite', 'GEMINI_API_KEY',    _gemini('gemini-3.1-flash-lite')),
-    ('groq gpt-oss-120b',     'GROQ_API_KEY',      _groq),
+# (label, env var, call, min seconds between calls). Intervals keep each free tier
+# under its per-minute limit: Gemini Flash ~10 RPM, Flash-Lite ~15 RPM, Groq 8K tokens/min.
+_PROVIDERS = [
+    ('claude-sonnet-4-6',     'ANTHROPIC_API_KEY', _claude,                            0),
+    ('gemini-3.5-flash',      'GEMINI_API_KEY',    _gemini('gemini-3.5-flash'),       6.5),
+    ('gemini-3.1-flash-lite', 'GEMINI_API_KEY',    _gemini('gemini-3.1-flash-lite'),  4.5),
+    ('groq gpt-oss-120b',     'GROQ_API_KEY',      _groq,                             10),
 ]
 
 _lock = threading.Lock()
 _off: set = set()
-_busy_until: dict = {}
-COOLDOWN = 60
+_next_ok: dict = {}       # label -> earliest time the provider may be called again
+RATE_LIMIT_WAIT = 20      # after a 429
+OVERLOAD_WAIT = 300       # after a 503/5xx: capacity problems last minutes, not seconds
+MAX_WAIT = 150            # per job: give up (rule score, retried next run) after this long
 
 
 def available() -> bool:
     """True while at least one provider has a key and is not switched off."""
     with _lock:
-        return any(os.environ.get(env) and label not in _off for label, env, _ in _PROVIDERS)
+        return any(os.environ.get(env) and label not in _off for label, env, _, _ in _PROVIDERS)
 
 
 def _parse(text):
@@ -100,12 +104,33 @@ def _parse(text):
     return json.loads(text[text.index('{'):text.rindex('}') + 1])
 
 
-def ask_json(system, user):
-    for label, env, call in _PROVIDERS:
-        key = os.environ.get(env, '')
-        with _lock:
-            if not key or label in _off or _busy_until.get(label, 0) > time.time():
+def _claim():
+    """Reserve the first usable provider in priority order, or return seconds to wait (None = none left)."""
+    now = time.time()
+    with _lock:
+        soonest = None
+        for label, env, call, gap in _PROVIDERS:
+            key = os.environ.get(env, '')
+            if not key or label in _off:
                 continue
+            t = _next_ok.get(label, 0)
+            if t <= now:
+                _next_ok[label] = now + gap
+                return label, key, call
+            soonest = t if soonest is None else min(soonest, t)
+        return None if soonest is None else soonest - now
+
+
+def ask_json(system, user):
+    deadline = time.time() + MAX_WAIT
+    while time.time() < deadline:
+        got = _claim()
+        if got is None:
+            return None, None                      # every provider is off
+        if not isinstance(got, tuple):
+            time.sleep(min(got, max(0, deadline - time.time())) + 0.05)
+            continue
+        label, key, call = got
         try:
             return _parse(call(key, system, user)), label
         except _Off as e:
@@ -114,9 +139,10 @@ def ask_json(system, user):
                     print(f'  ⚠ {e}: {label} off for this run')
                 _off.add(label)
         except (_Busy, requests.RequestException) as e:
+            wait = RATE_LIMIT_WAIT if '429' in str(e) else OVERLOAD_WAIT
             with _lock:
-                _busy_until[label] = time.time() + COOLDOWN
-            print(f'  ⚠ {str(e)[:120]}: trying next provider')
+                _next_ok[label] = max(_next_ok.get(label, 0), time.time() + wait)
+            print(f'  ⚠ {str(e)[:120]}: pausing {label} {wait}s')
         except (ValueError, KeyError, IndexError) as e:
             print(f'  ⚠ {label} returned unparsable output ({e}): trying next provider')
     return None, None
