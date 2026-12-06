@@ -568,5 +568,200 @@
   "fit": "None, completely different technology stack",
   "gap": "Salesforce development is outside primary engineering expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe": {
+  "fit": "AI/backend experience, remote",
+  "gap": "Full-stack/frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d": {
+  "fit": "High-growth AI company with interesting tech stack",
+  "gap": "Frontend leaning role mismatch for backend expert",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2": {
+  "fit": "High-growth AI company, relevant tech stack",
+  "gap": "Full-stack focus outside of target expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152": {
+  "fit": "High alignment with AI/ML expertise",
+  "gap": "Role is Full-Stack, outside primary focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096": {
+  "fit": "AI focus, remote",
+  "gap": "Full-stack, frontend required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce": {
+  "fit": "High-growth AI company matching tech skill set",
+  "gap": "Role focus leans towards developer tooling/infrastructure",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkenbijkpmg.nl/en/vacancies": {
+  "fit": "AI focus aligns",
+  "gap": "Unclear stack, senior consultant title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vanlanschotkempen.com/en-nl/vacancies/fullstack-engineer-ios-%E2%80%94-client-and-ai-analytics": {
+  "fit": "Matches AI interest",
+  "gap": "Mobile, fullstack focus, wrong seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.vanlanschotkempen.com/en-nl/vacancies/software-engineer---python": {
+  "fit": "Python experience and local Dutch location",
+  "gap": "Likely misses seniority level and domain alignment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2": {
+  "fit": "AI backend experience",
+  "gap": "Full-stack, frontend required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vanlanschotkempen.com/en-nl/vacancies/software-engineer-kyc-center": {
+  "fit": "Matches backend/banking domain expertise",
+  "gap": "Likely requires Dutch, potential limited tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.vanlanschotkempen.com/en-nl/vacancies/ai-full-stack-engineer-risk-center": {
+  "fit": "AI, backend experience",
+  "gap": "Full-stack, possible frontend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vanlanschotkempen.com/en-nl/vacancies/full-stack-ai-engineer": {
+  "fit": "AI/ML stack relevance",
+  "gap": "Full-stack focus, potential Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.codit.eu/jobs/8303896-medior-azure-developer-net-c": {
+  "fit": "Matches cloud expertise and Netherlands location",
+  "gap": "Medior level role and .NET focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.codit.eu/jobs/7297475-senior-azure-developer-net-c": {
+  "fit": "C# experience, cloud, senior level",
+  "gap": "Java-focused, .NET primary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vanlanschotkempen.com/en-nl/vacancies/senior-dynamics-engineer---digital-innovation-and-analytics": {
+  "fit": "Senior level, finance domain match",
+  "gap": "Dynamics focus, analytics title, potential mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://werkenbijhetkadaster.nl/vacatures/senior-java-softwareontwikkelaar-omgevingswet-1352246/": {
+  "fit": "Senior Java backend role matching location",
+  "gap": "Dutch language required, government sector, legacy stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://werkenbijhetkadaster.nl/vacatures/medior-senior-software-engineer-kss-1358081/": {
+  "fit": "Senior backend possible",
+  "gap": "Likely Dutch required, no visa info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.tno.nl/en/careers/vacancies/2026/07/senior-process-engineer-die-attach/": {
+  "fit": "none",
+  "gap": "Hardware/semiconductor role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.tno.nl/en/careers/vacancies/2026/08/medior-system-engineer/": {
+  "fit": "mid-level role",
+  "gap": "senior level, stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.brunel.net/en/jobs/contract-manager-cr-298772": {
+  "fit": "none",
+  "gap": "Wrong function, seniority, location",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.bendingspoons.com/positions/6ace4e547cbcd6cf9947b5b0": {
+  "fit": "none",
+  "gap": "seniority too low",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.brunel.net/en/jobs/head-of-quality-assurance-cr-308715": {
+  "fit": "none",
+  "gap": "role mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://career.sigma.software/vacancy/middle-senior-devops-engineer-13/": {
+  "fit": "DevOps, Python, Netherlands",
+  "gap": "Backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://career.sigma.software/vacancy/senior-scala-developer-7/": {
+  "fit": "Senior backend role, Netherlands location",
+  "gap": "Missing Java/Kafka, Scala focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://luscii.recruitee.com/o/senior-cloud-engineer-3": {
+  "fit": "cloud, devops, microservices, Java background",
+  "gap": "limited core backend development",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.brunel.net/en/jobs/procurement-lead-cr-307808": {
+  "fit": "none",
+  "gap": "wrong role, no tech match",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.tno.nl/en/careers/vacancies/2026/08/senior-process-engineer-lithography/": {
+  "fit": "none",
+  "gap": "wrong function, location, no visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://luscii.recruitee.com/o/cloud-engineer-tech-lead": {
+  "fit": "Senior cloud/backend, Java, AWS",
+  "gap": "Limited Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/purestorage/jobs/8158848": {
+  "fit": "Kubernetes, cloud, backend experience",
+  "gap": "Architect focus, storage specialization",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://luscii.recruitee.com/o/senior-aws-platform-engineer": {
+  "fit": "Platform, AWS, cloud, senior",
+  "gap": "Limited Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/celonis/jobs/8173111003?gh_jid=8173111003": {
+  "fit": "AI platform, Java experience",
+  "gap": "Senior/lead title, consulting focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/celonis/jobs/8204772003?gh_jid=8204772003": {
+  "fit": "AI platform, enterprise experience",
+  "gap": "consulting focus, not pure engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/housinganywhere/jobs/8223140003": {
+  "fit": "Leadership role, not senior engineer",
+  "gap": "Manager title, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/tebi/2f75e6e9-43a0-4bd7-b4a8-7d648f8148ff": {
+  "fit": "AI/ML, backend, Java, cloud expertise",
+  "gap": "hospitality domain, limited AI engineering experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/celonis/jobs/7539051003?gh_jid=7539051003": {
+  "fit": "Enterprise AI, architecture",
+  "gap": "Principal title, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/Lemonade/250f4be5-c5e0-4973-bc12-c9682d40ed8d": {
+  "fit": "Java microservices event-driven AI focus",
+  "gap": "None",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/tebi/44666d09-157c-473c-b713-1d1b8ae7b0cb": {
+  "fit": "Strong fintech/startup alignment, right location, right seniority.",
+  "gap": "Requires full-stack contributions, not purely backend.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.mews.com/en/careers/jobs/5035201101?gh_jid=5035201101": {
+  "fit": "Strong fintech and backend architecture alignment.",
+  "gap": "Title is Staff Engineer; Puneet is Senior.",
+  "by": "gemini-3.1-flash-lite"
  }
 }

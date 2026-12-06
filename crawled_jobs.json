@@ -1502,6 +1502,20 @@
     "last_seen": "2026-12-06"
   },
   {
+    "company": "KPMG Staffing B.V.",
+    "job_title": "Senior Consultant Agentic AI Engineer",
+    "location": "Netherlands",
+    "careers_url": "https://www.werkenbijkpmg.nl/en/vacancies",
+    "job_url": "https://www.werkenbijkpmg.nl/en/vacancies",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via KPMG lunr JSON.",
+    "first_seen": "2026-05-28",
+    "last_seen": "2026-12-06"
+  },
+  {
     "company": "Van Lanschot Kempen N.V.",
     "job_title": "Fullstack Engineer iOS \u2014 Client and AI Analytics",
     "location": "Amsterdam",
@@ -2085,21 +2099,6 @@
     "relocation_support": null,
     "date_posted": null,
     "notes": "Via Workday API.",
-    "first_seen": "2026-05-28",
-    "last_seen": "2026-12-06",
-    "stale": true
-  },
-  {
-    "company": "KPMG Staffing B.V.",
-    "job_title": "Senior Consultant Agentic AI Engineer",
-    "location": "Netherlands",
-    "careers_url": "https://www.werkenbijkpmg.nl/en/vacancies",
-    "job_url": "https://www.werkenbijkpmg.nl/en/vacancies",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via KPMG lunr JSON.",
     "first_seen": "2026-05-28",
     "last_seen": "2026-12-06",
     "stale": true
