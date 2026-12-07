@@ -3198,5 +3198,35 @@
   "fit": "Right role type, relevant backend/platform work",
   "gap": "Junior/Medior title, lacks target company prestige",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=073c4d7a63f7c67b": {
+  "fit": "cloud, pipelines, Java experience",
+  "gap": "lacks Java focus, data engineering depth",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=18b2b5ceeb6eff20": {
+  "fit": "Strong GCP/DevOps skills, remote Netherlands client",
+  "gap": "Part-time contract role not his preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=194c5f0087f6a0c1": {
+  "fit": "Backend Java experience lacking",
+  "gap": "Requires .NET, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/169136": {
+  "fit": "Senior backend, finance, Java",
+  "gap": "VP title, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4472769398": {
+  "fit": "none",
+  "gap": "frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a7e12272f72cd684": {
+  "fit": "low backend relevance",
+  "gap": "PLC focus, no Java",
+  "by": "groq gpt-oss-120b"
  }
 }
