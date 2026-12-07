@@ -2173,5 +2173,220 @@
   "fit": "Senior level in the Netherlands location",
   "gap": "PHP and Vue.js tech stack mismatch",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=c2ddc12c5d282ee7": {
+  "fit": "AI/ML interest",
+  "gap": "Backend focus, lacks Java emphasis",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498099252": {
+  "fit": "Partial overlap with platform engineering skills",
+  "gap": "Consultancy role, likely requires Dutch language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498094449": {
+  "fit": "Matches cloud, Kubernetes, and CI/CD expertise",
+  "gap": "DevOps focus lacks development depth; consulting role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=607daccbac22c137": {
+  "fit": "Netherlands location",
+  "gap": "Wrong tech stack, seniority, and language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497738789": {
+  "fit": "none",
+  "gap": "frontend focus, junior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4418158996": {
+  "fit": "Matches desired location and general engineering function",
+  "gap": "No job description; title potentially too junior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498512195": {
+  "fit": "Matches technical profile and location",
+  "gap": "Company reputation and stack details unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498518818": {
+  "fit": "C# experience",
+  "gap": "Not senior Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497526905": {
+  "fit": "Based in the Netherlands",
+  "gap": "Wrong tech stack, fullstack role, not backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4474778357": {
+  "fit": "Netherlands location",
+  "gap": "Mismatch in domain, role type, and stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482093540": {
+  "fit": "Backend possible, Java/Kafka experience",
+  "gap": "Includes frontend, unclear visa support",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495714165": {
+  "fit": "Located in Netherlands, uses software engineering skills.",
+  "gap": "Full-stack is not his backend/platform focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497821978": {
+  "fit": "Located in the Netherlands",
+  "gap": "Full stack role mismatch, not backend focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497626927": {
+  "fit": "backend experience",
+  "gap": "Dutch required, full stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497188197": {
+  "fit": "Located in the Netherlands",
+  "gap": "Fullstack .NET, not Java; wrong seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495183524": {
+  "fit": "Located in Netherlands, major banking company.",
+  "gap": "Requires fullstack; Puneet focuses on backend/platform.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497653894": {
+  "fit": "Senior backend Java possible",
+  "gap": "Potential Dutch requirement, visa uncertainty",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494594552": {
+  "fit": "Netherlands location aligns with current residence.",
+  "gap": "Full-stack role deviates from backend specialization.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497638303": {
+  "fit": "None",
+  "gap": "Dutch language required, full stack role mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496710026": {
+  "fit": "Role matches target job type",
+  "gap": "Junior/mid-level focus likely, lacks seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496132107": {
+  "fit": "backend Java experience",
+  "gap": "full-stack, possible Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494137177": {
+  "fit": "Netherlands-based location",
+  "gap": "Requires Dutch, fullstack role, lacks backend focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494816636": {
+  "fit": "Located in Netherlands, backend engineering skills",
+  "gap": "Primary stack is .NET, not Java/Python",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496368104": {
+  "fit": "Based in Netherlands, right tech hub",
+  "gap": "Missing job description makes assessment impossible",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495981868": {
+  "fit": "backend Java experience",
+  "gap": "full stack/payroll focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495970723": {
+  "fit": "None",
+  "gap": "Fullstack role with TypeScript, not backend focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496342792": {
+  "fit": "Matches primary Java language backend skills",
+  "gap": "Fullstack/Angular is outside preferred role scope",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=874b93185bc95ecb": {
+  "fit": "Java Springboot experience",
+  "gap": "Oracle focus, govt sector",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496745887": {
+  "fit": "None",
+  "gap": "PHP tech stack mismatch, not engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496599595": {
+  "fit": "Senior backend experience",
+  "gap": "Full stack, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d4d86dd4dbd2a398": {
+  "fit": "Matches technical stack and seniority.",
+  "gap": "Public sector, likely requires Dutch language fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=46aec401337c3f92": {
+  "fit": "Strong Java/Python backend and AI stack match",
+  "gap": "Dutch language required and lower seniority level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=917b5377e57fa0a8": {
+  "fit": "AI/ML, Python",
+  "gap": "lacks testing experience, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=17a9cfb3ad69220f": {
+  "fit": "Matches backend stack and seniority level",
+  "gap": "Heavy frontend focus and Dutch language used",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=60669ea081c745a0": {
+  "fit": "Strong technical stack and role alignment.",
+  "gap": "Requires Dutch fluency and government sector constraints.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=70f413500f956201": {
+  "fit": "Matches AI/ML skills and banking domain",
+  "gap": "QA-focused role contradicts software engineering goals",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=49a33bde60a61b80": {
+  "fit": "Netherlands-based role",
+  "gap": "Pure mobile role; candidate seeks backend/platform",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c4c7d5e48cf742d6": {
+  "fit": "Strong AI/ML engineering and backend skills match",
+  "gap": "Forward deployed role involves client-facing requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=59647a353403d101": {
+  "fit": "Strong Java and AI-native stack match",
+  "gap": "Heavy frontend requirement and consulting agency model",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f60c76204b1ccefe": {
+  "fit": "Uses Kotlin/Java skills.",
+  "gap": "Pure mobile role; Puneet targets backend/platform.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=27c54c00a20efb59": {
+  "fit": "Matches technical stack and location.",
+  "gap": "Principal title and management focus mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1907bcb701a34ef6": {
+  "fit": "Java and Spring Boot stack alignment",
+  "gap": "Dutch language required; government sector constraints",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f8bb9b9746d08e7f": {
+  "fit": "Matches technical stack and location.",
+  "gap": "Consultancy model and likely Dutch requirement.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
