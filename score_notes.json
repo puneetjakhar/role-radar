@@ -1848,5 +1848,65 @@
   "fit": "Java tech stack matches profile requirements",
   "gap": "Government jobs usually require Dutch fluency/citizenship",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4473279798": {
+  "fit": "Platform engineering background",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498050956": {
+  "fit": "Senior backend Java, cloud, Kafka",
+  "gap": "unknown visa sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4474347599": {
+  "fit": "Java backend senior role",
+  "gap": "limited job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498131231": {
+  "fit": "Backend Java, cloud experience",
+  "gap": "Requires .Net fullstack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497602682": {
+  "fit": "Backend Java/cloud experience",
+  "gap": "Insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4464476703": {
+  "fit": "Java backend role",
+  "gap": "seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497180101": {
+  "fit": "Senior Java backend role",
+  "gap": "Potential visa, location, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496666460": {
+  "fit": "Senior backend possible",
+  "gap": "no stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489440822": {
+  "fit": "Java backend experience",
+  "gap": "Senior level, mid-level role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496121250": {
+  "fit": "Senior backend role, Python matches",
+  "gap": "Company tier uncertain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497115850": {
+  "fit": "Backend Java role, Netherlands location",
+  "gap": "Unclear tech stack, no details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497665846": {
+  "fit": "C# experience, senior level",
+  "gap": "Java focus, not preferred company",
+  "by": "groq gpt-oss-120b"
  }
 }
