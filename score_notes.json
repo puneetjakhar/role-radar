@@ -2723,5 +2723,55 @@
   "fit": "Technical stack matches AI/LLM requirements",
   "gap": "Requires Dutch language fluency",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498090766": {
+  "fit": "senior backend role",
+  "gap": "title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499251410": {
+  "fit": "Senior SWE seniority",
+  "gap": "Unclear tech stack, domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498086949": {
+  "fit": "backend engineering",
+  "gap": "PHP/Symfony not in stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496444522": {
+  "fit": "Location matches",
+  "gap": "Wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499228611": {
+  "fit": "Backend Java experience",
+  "gap": "Insufficient role details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499236774": {
+  "fit": "Kotlin matches, location nearby",
+  "gap": "Unclear seniority, limited stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496446760": {
+  "fit": "Senior backend Java/Kafka match",
+  "gap": "insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499260175": {
+  "fit": "Java backend experience",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6a15bab48b654ae5": {
+  "fit": "Java backend, cloud experience",
+  "gap": "possible seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497534238": {
+  "fit": "Matches Java/Kotlin backend stack and local region",
+  "gap": "Description missing; consultancy likely requires Dutch language",
+  "by": "gemini-3.5-flash"
  }
 }

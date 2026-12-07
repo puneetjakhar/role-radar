@@ -1516,20 +1516,6 @@
     "last_seen": "2026-12-07"
   },
   {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Global Investment Research, Software Engineer, Agentic Systems, Associate, Singapore\nSingapore\n\u00b7Vice President",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/163530",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-09-04",
-    "last_seen": "2026-12-07"
-  },
-  {
     "company": "KPMG Staffing B.V.",
     "job_title": "Senior Consultant Agentic AI Engineer",
     "location": "Netherlands",
@@ -2088,6 +2074,21 @@
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-07"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "Global Investment Research, Software Engineer, Agentic Systems, Associate, Singapore\nSingapore\n\u00b7Vice President",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/163530",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-09-04",
+    "last_seen": "2026-12-07",
+    "stale": true
   },
   {
     "company": "Adyen N.V.",
