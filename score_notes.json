@@ -2878,5 +2878,50 @@
   "fit": "Senior SWE in Rotterdam, strong location match",
   "gap": "Missing job description details to confirm stack",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498405857": {
+  "fit": "Senior role, preferred company",
+  "gap": "C++ focus, stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4480029908": {
+  "fit": "Backend Java experience",
+  "gap": "SAP focus, not senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.hellofresh.com/global/en/job/8437361?gh_jid=8437361": {
+  "fit": "backend Java, not network",
+  "gap": "network focus, lacks infra experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ef8f0c4e934443a4": {
+  "fit": "Senior Java, backend, strong experience",
+  "gap": "no cloud/Kafka details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496722551": {
+  "fit": "Senior backend unclear",
+  "gap": "Dutch required, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=51d659c2bf403ce0": {
+  "fit": "architecture focus",
+  "gap": "not backend engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499267539": {
+  "fit": "Backend Java experience",
+  "gap": "Data focus, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496469985": {
+  "fit": "Backend/cloud experience",
+  "gap": "DevOps focus, not primary role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ec92e021ad68d12": {
+  "fit": "Observability stack experience",
+  "gap": "Limited Java/backend focus",
+  "by": "groq gpt-oss-120b"
  }
 }
