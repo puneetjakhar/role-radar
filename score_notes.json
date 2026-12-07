@@ -3228,5 +3228,50 @@
   "fit": "low backend relevance",
   "gap": "PLC focus, no Java",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496473924": {
+  "fit": "Cloud infrastructure focus",
+  "gap": "Not backend Java, senior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499402911": {
+  "fit": "Senior backend experience",
+  "gap": "Principal title, likely no visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c4d8b230dc91e85a": {
+  "fit": "Senior backend engineering",
+  "gap": "Full-stack/UI focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498439792": {
+  "fit": "Azure cloud, Java experience",
+  "gap": "Limited backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/183356": {
+  "fit": "Finance domain, Java backend",
+  "gap": "Senior level, associate title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498898945": {
+  "fit": "Java backend, cloud, microservices",
+  "gap": "Lead title may be too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486158133": {
+  "fit": "Senior backend experience, Java/Kafka stack",
+  "gap": "Tech Lead title may be too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4374801427": {
+  "fit": "none",
+  "gap": "Wrong tech stack, senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496152126": {
+  "fit": "AI role match in local Amsterdam area",
+  "gap": "Missing job description details and unknown visa support",
+  "by": "gemini-3.5-flash"
  }
 }
