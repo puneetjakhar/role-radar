@@ -1818,5 +1818,30 @@
   "fit": "Matches Senior role, Java stack, and location.",
   "gap": "Company not preferred, description missing, ambiguous fit.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4483102667": {
+  "fit": "Matches company, role, location, and tech stack",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482744209": {
+  "fit": "Software Engineering role in the Netherlands",
+  "gap": "Dutch title suggests likely Dutch language requirement",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498149481": {
+  "fit": "Matches Java backend and location preference",
+  "gap": "Public sector, likely requires Dutch language fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489440822": {
+  "fit": "Matches backend focus and location",
+  "gap": "Too junior for his experience level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4463006433": {
+  "fit": "Seniority and technical alignment in Netherlands.",
+  "gap": "Title is Staff level, which is excluded.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
