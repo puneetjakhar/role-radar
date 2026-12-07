@@ -1698,5 +1698,125 @@
   "fit": "Matches technical cloud/data engineering skills",
   "gap": "Data engineering focus, Dutch language implied",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4475087142": {
+  "fit": "C# experience",
+  "gap": "Full stack, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498538646": {
+  "fit": "Matches Senior title and backend/Python stack",
+  "gap": "Domain leans toward data/analytics rather than engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4478993376": {
+  "fit": "Matches senior backend engineering title and location",
+  "gap": "Company lacks detail and prestige; location regional",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497304279": {
+  "fit": "Matches role type and seniority requirements.",
+  "gap": "Company is not on target list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490485217": {
+  "fit": "C# experience, backend role",
+  "gap": "Java focus, .Net specialization",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4471997399": {
+  "fit": "Senior backend, Java, cloud stack",
+  "gap": "Visa sponsorship unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497143113": {
+  "fit": "none",
+  "gap": "frontend focus, no visa sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4480648217": {
+  "fit": "Senior backend Java role",
+  "gap": "unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4354854127": {
+  "fit": "AI platform experience",
+  "gap": "Full stack focus, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496293292": {
+  "fit": "Senior backend, Java, cloud",
+  "gap": "Data warehousing focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4382056961": {
+  "fit": "Backend/DevOps experience",
+  "gap": "C++ focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494151813": {
+  "fit": "Strong match for Senior AI/ML role",
+  "gap": "Salesforce not in preferred company list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496930463": {
+  "fit": "Matches seniority, location, and AI focus",
+  "gap": "Full stack requirement contradicts backend preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495986368": {
+  "fit": "Senior level, Netherlands location.",
+  "gap": "Full-stack role is outside core expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494526403": {
+  "fit": "Matches senior seniority and Java stack",
+  "gap": "Target companies list mismatch, generic domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496352189": {
+  "fit": "Located in the Netherlands",
+  "gap": "Primary focus is frontend, not backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7d57d487f8d29438": {
+  "fit": "Relevant location in Netherlands.",
+  "gap": "Embedded/hardware focus mismatch for backend specialist.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4467559210": {
+  "fit": "Matches location and seniority level",
+  "gap": "Full stack, Node.js focus mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7d54fcf16b579857": {
+  "fit": "AI/ML stack relevance, SaaS product development",
+  "gap": "Full stack requirement, lower seniority, Dutch description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498172711": {
+  "fit": "Matches backend and engineering domain",
+  "gap": "Title too senior, exceeds desired role level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498507598": {
+  "fit": "Matches backend focus and location preference",
+  "gap": "Lead title is too senior/management oriented",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497186175": {
+  "fit": "Matches Java backend skill set",
+  "gap": "Missing information; lacks senior-level career progression",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497669235": {
+  "fit": "Senior level, location match, Elasticsearch expertise",
+  "gap": "PHP tech stack mismatch; wrong primary focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496256182": {
+  "fit": "Matches Senior role, Java stack, and location.",
+  "gap": "Company not preferred, description missing, ambiguous fit.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
