@@ -1373,5 +1373,185 @@
   "fit": "Role aligns with backend seniority and location",
   "gap": "Insufficient job description to confirm technical stack",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498014838": {
+  "fit": "Seniority and tech stack potentially relevant",
+  "gap": "Lead title is likely too senior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b652f51dd8bd2676": {
+  "fit": "Matches backend stack and modernization scope",
+  "gap": "Requires frontend (Angular) and non-preferred domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496662795": {
+  "fit": "Senior backend/cloud role",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496332799": {
+  "fit": "Preferred company, relevant role, correct stack match",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=766795ea21dd58ce": {
+  "fit": "Local role in Rotterdam, engineering domain.",
+  "gap": "Stack (Fortran/C++) and domain mismatch significantly.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496773303": {
+  "fit": "Python backend matches",
+  "gap": "Front-end focus, not senior Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f7ee398c91772f4f": {
+  "fit": "Matches software engineering role title",
+  "gap": "Embedded/PLC focus, requires Dutch, low salary",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d12e461ab8740f8f": {
+  "fit": "Software engineer role",
+  "gap": "Requires Dutch, unrelated domain, low seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=db9f2fa03f557446": {
+  "fit": "none",
+  "gap": "domain and stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=2c09ab53a671f20a": {
+  "fit": "Software engineering role, Netherlands based",
+  "gap": "Embedded/C++ focus mismatch, lacks robotics experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=cec3e9ec82b779cc": {
+  "fit": "Matches Netherlands location and engineering context.",
+  "gap": "PLC/Field service is not backend software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1612a0b39cd0bbbe": {
+  "fit": "Senior backend experience",
+  "gap": "Test-focused, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9e69506ab15ce9c5": {
+  "fit": "Software engineer role in the Netherlands",
+  "gap": "Consultancy role lacks technical depth and seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=463f5c107ceea42f": {
+  "fit": "Software engineering role in the Netherlands",
+  "gap": "Academic/scientific domain, likely under-leveled, non-industry focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dee30254ff7ba78a": {
+  "fit": "Java cloud backend",
+  "gap": "Staff level too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=99649883b93a78b9": {
+  "fit": "Netherlands-based, engineering role, Python expertise.",
+  "gap": "Demcon requires Dutch; Medior level; embedded/hardware focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b56bf9949416d716": {
+  "fit": "Cloud-native, backend, and platform experience relevant.",
+  "gap": "Heavy frontend requirement and lower seniority level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1146a5a2e95c47d9": {
+  "fit": "Strong alignment on platform engineering and stack",
+  "gap": "Local-only constraint and lower tier company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b66fad3ffbccfb52": {
+  "fit": "Technical Python skills match",
+  "gap": "Dutch fluency required, wrong tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d8fb8938a214ddaf": {
+  "fit": "Located in the Netherlands",
+  "gap": "Mobile/Android focus violates core role preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=462231685306bae0": {
+  "fit": "Netherlands location",
+  "gap": "Embedded/Linux/C role conflicts with Java/backend stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a384509c9738f67f": {
+  "fit": "Strong background in backend and observability",
+  "gap": "Requires Rust; not in Puneet's tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=33734df5393df982": {
+  "fit": "Software engineering role in the Netherlands",
+  "gap": "Dutch language, wrong stack (PHP), level too junior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a37569b06d5eb2dd": {
+  "fit": "Right seniority level and cloud platform experience",
+  "gap": "Dutch language required, full-stack, wrong tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e517999c830a1ec7": {
+  "fit": "Engineering title",
+  "gap": "Requires Dutch fluency, PLC stack, industrial domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496116964": {
+  "fit": "Matches target role type and location",
+  "gap": "Company not listed; unclear role details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b4199c3d89e7edc5": {
+  "fit": "Strong match for Platform and AI expertise",
+  "gap": "Dutch language required in job description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496115970": {
+  "fit": "Matches senior backend engineer job title",
+  "gap": "Likely requires Dutch, small non-target company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498532519": {
+  "fit": "Matches backend focus and location preference",
+  "gap": "Company not on preferred list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488830943": {
+  "fit": "Matches backend focus and tech stack",
+  "gap": "Retail domain less innovative than targets",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1cce05ddc6722da7": {
+  "fit": "Netherlands-based role",
+  "gap": "Pure QA role, wrong seniority, Dutch required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4455890559": {
+  "fit": "Located in Rotterdam, compatible tech stack.",
+  "gap": "Junior role significantly below his seniority level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9ac970f6ebef5611": {
+  "fit": "Netherlands-based location",
+  "gap": "Pure mobile/frontend role; wrong tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1085bac896e2e2d3": {
+  "fit": "Matches C# and Azure stack preferences",
+  "gap": "Junior role, significant seniority and salary mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=103c693e2fd7bb39": {
+  "fit": "Matches backend and API development experience",
+  "gap": "Dutch language required; requires full-stack work",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9b337e7f56c10f44": {
+  "fit": "None",
+  "gap": "Mobile focus, Dutch requirement, leadership title.",
+  "by": "gemini-3.1-flash-lite"
  }
 }

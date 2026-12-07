@@ -1908,6 +1908,58 @@
     "last_seen": "2026-12-07"
   },
   {
+    "company": "Rabobank Nederland",
+    "job_title": "Junior DevOps Engineer AI Platform \u2013 Early Career Program IT",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Junior-DevOps-Engineer-AI-Platform---Early-Career-Program-IT_JR_00148807",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-07"
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Lead AI Engineer | AI Log Parser (AIDI)",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Lead-AI-Engineer---AI-Log-Parser--AIDI-_JR_00147773",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-11-24",
+    "last_seen": "2026-12-07"
+  },
+  {
+    "company": "Vanderlande Industries B.V.",
+    "job_title": "Senior Layout Engineer",
+    "location": "Veghel, Netherlands",
+    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
+    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Senior-Layout-Engineer_JR38431-2",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-07"
+  },
+  {
+    "company": "Vanderlande Industries B.V.",
+    "job_title": "Senior Controls Support Engineer",
+    "location": "Veghel, Netherlands",
+    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
+    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Senior-Controls-Support-Engineer_JR37720-2",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-07"
+  },
+  {
     "company": "Tebi B.V.",
     "job_title": "Senior AI Engineer",
     "location": "Amsterdam",
@@ -2165,34 +2217,6 @@
     "stale": true
   },
   {
-    "company": "Rabobank Nederland",
-    "job_title": "Junior DevOps Engineer AI Platform \u2013 Early Career Program IT",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Junior-DevOps-Engineer-AI-Platform---Early-Career-Program-IT_JR_00148807",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-06",
-    "stale": true
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Lead AI Engineer | AI Log Parser (AIDI)",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Lead-AI-Engineer---AI-Log-Parser--AIDI-_JR_00147773",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-11-24",
-    "last_seen": "2026-12-06",
-    "stale": true
-  },
-  {
     "company": "Vinted Netherlands B.V.",
     "job_title": "Lead Site Reliability Engineer, Object Storage",
     "location": "Amsterdam",
@@ -2416,20 +2440,6 @@
     "stale": true
   },
   {
-    "company": "Vanderlande Industries B.V.",
-    "job_title": "Senior Layout Engineer",
-    "location": "Veghel, Netherlands",
-    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
-    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Senior-Layout-Engineer_JR38431-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-02",
-    "last_seen": "2026-12-04",
-    "stale": true
-  },
-  {
     "company": "Rabobank Nederland",
     "job_title": "Medior AI & Data Platform Engineer\u00a0",
     "location": "Utrecht Croeselaan 18",
@@ -2635,20 +2645,6 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-03",
-    "stale": true
-  },
-  {
-    "company": "Vanderlande Industries B.V.",
-    "job_title": "Senior Controls Support Engineer",
-    "location": "Veghel, Netherlands",
-    "careers_url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
-    "job_url": "https://vanderlande.wd3.myworkdayjobs.com/job/Veghel-Netherlands/Senior-Controls-Support-Engineer_JR37720-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
     "stale": true
   },
