@@ -2828,5 +2828,45 @@
   "fit": "Matches location and seniority level.",
   "gap": "Likely requires Dutch fluency for healthcare domain.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4ebf3e7341ddaf4e": {
+  "fit": "Java, cloud, senior backend",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6cfc96c6af3be1c4": {
+  "fit": "DevOps focus, backend microservices",
+  "gap": "Node.js, no Java/Kafka",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1ce1f3c9a2cca5a4": {
+  "fit": "data analysis exposure",
+  "gap": "not engineering, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496461833": {
+  "fit": "AI/ML stack aligns",
+  "gap": "limited domain experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498436233": {
+  "fit": "AI/ML background",
+  "gap": "ML Ops focus, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499255206": {
+  "fit": "AI/ML background, cloud experience",
+  "gap": "Dutch language required, government role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496436941": {
+  "fit": "AI/ML engineering aligns",
+  "gap": "Limited AI experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ef6ae995e3169709": {
+  "fit": "Backend Java experience limited",
+  "gap": "C++/C# focus",
+  "by": "groq gpt-oss-120b"
  }
 }
