@@ -3048,5 +3048,80 @@
   "fit": "Technical domain overlap with cloud services",
   "gap": "Full stack, smaller company, not senior enough",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://career.sigma.software/vacancy/senior-python-ai-engineer/": {
+  "fit": "Matches technical stack and desired seniority",
+  "gap": "Data engineering focus deviates from core backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=848a36646f8433fc": {
+  "fit": "Matches Senior Backend Engineer title.",
+  "gap": "Dutch language required; potential company mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ed146f879c1e1790": {
+  "fit": "Right role level and domain",
+  "gap": "Stack mismatch (.NET focus vs Java/Python)",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496493271": {
+  "fit": "Based in Netherlands, tech-adjacent industry",
+  "gap": "Title too junior, senior experience mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a1d3ab4669d5144c": {
+  "fit": "Software engineer role in Netherlands",
+  "gap": "Requires C#/.NET, Dutch language likely needed",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495704330": {
+  "fit": "Matches technical profile and location.",
+  "gap": "Role level too junior, lacks specific prestige.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497398650": {
+  "fit": "Matches backend focus and location",
+  "gap": "Stack mismatch and overly junior role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491574168": {
+  "fit": "Backend role in the Netherlands",
+  "gap": "Management role rejected; too senior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4464461908": {
+  "fit": "none",
+  "gap": "Embedded role mismatch, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497064336": {
+  "fit": "Based in Netherlands, relevant backend skill set.",
+  "gap": "Technical Lead implies people management, unwanted seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495179246": {
+  "fit": "Matches backend focus and location.",
+  "gap": "Company is smaller than preferred tier.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498571802": {
+  "fit": "Matches Java backend expertise and location",
+  "gap": "Requires fluency in Dutch language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4123154118": {
+  "fit": "Matches role level and Java tech stack",
+  "gap": "Location mismatch, potentially smaller company profile",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1eb576fb8298bf5b": {
+  "fit": "None, strictly outside professional focus",
+  "gap": "Dutch language required, wrong role function",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=788c057224d218be": {
+  "fit": "Matches tech stack, some cloud/engineering overlap",
+  "gap": "Data engineering focus, likely Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
  }
 }
