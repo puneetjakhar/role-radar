@@ -2868,5 +2868,15 @@
   "fit": "Backend Java experience limited",
   "gap": "C++/C# focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=87ff68d18c603a18": {
+  "fit": "Java, microservices, cloud",
+  "gap": "Senior level, lower seniority match",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487692379": {
+  "fit": "Senior SWE in Rotterdam, strong location match",
+  "gap": "Missing job description details to confirm stack",
+  "by": "gemini-3.5-flash"
  }
 }
