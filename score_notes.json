@@ -2818,5 +2818,15 @@
   "fit": "Includes Kubernetes and Python tech stack",
   "gap": "Pure DevOps role, sparse description, location Zwolle",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=de0ec5f522cd4bb9": {
+  "fit": "Uses AI/data analysis skills.",
+  "gap": "Dutch language required, consultancy/data science focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499264595": {
+  "fit": "Matches location and seniority level.",
+  "gap": "Likely requires Dutch fluency for healthcare domain.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
