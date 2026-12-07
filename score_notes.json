@@ -1553,5 +1553,150 @@
   "fit": "None",
   "gap": "Mobile focus, Dutch requirement, leadership title.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Tech-Lead-Consumer-Data_JR_00148356-1": {
+  "fit": "Banking domain aligns with previous experience.",
+  "gap": "Title is leadership; likely requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496783367": {
+  "fit": "Senior SWE backend Java",
+  "gap": "tech stack unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486051546": {
+  "fit": "Senior level aligns",
+  "gap": "Fullstack typescript role outside core expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a7a2ae5d4fb7195a": {
+  "fit": "Matches backend focus and location.",
+  "gap": "Language barrier, too junior, limited career growth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ad57bf74f81706bf": {
+  "fit": "Fintech domain, AI cluster, scalable backend",
+  "gap": "Consultancy model, lower seniority title",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fcb5735d40fe0782": {
+  "fit": "Matches backend and containerization technical requirements",
+  "gap": "Dutch language required, security clearance issues",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489302823": {
+  "fit": "Strong role and location alignment",
+  "gap": "Company not in preferred list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488519533": {
+  "fit": "Matches senior level and Netherlands location.",
+  "gap": "Primary focus is frontend and .NET.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476019317": {
+  "fit": "Matches backend and platform engineering scope",
+  "gap": "Company size, stack, and seniority mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489469449": {
+  "fit": "Strong seniority, tech stack, location match",
+  "gap": "Digital Workplace domain less relevant to experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495930770": {
+  "fit": "Matches Senior SWE role and location",
+  "gap": "Tech stack mismatch, primarily .NET focused consultancy",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4423649756": {
+  "fit": "Strong backend, high performance, scalable system engineering.",
+  "gap": "Optiver culture focuses heavily on C++.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d35db3b2a1f2fb46": {
+  "fit": "Matches technical location and engineering context.",
+  "gap": "QA/Assurance role, not software development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497501248": {
+  "fit": "Matches senior backend level and Netherlands location.",
+  "gap": "Company tier and tech stack clarity lacking.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498815933": {
+  "fit": "Top company, perfect seniority, ideal location match",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492945735": {
+  "fit": "Matches senior backend role and location preferences",
+  "gap": "Company not on preferred list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497532673": {
+  "fit": "Senior level, Netherlands location.",
+  "gap": "Primary stack is .NET, not Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498538602": {
+  "fit": "Matches seniority, location, and backend focus",
+  "gap": "Python is secondary, data focus unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497165236": {
+  "fit": "Matches senior backend role and location",
+  "gap": "Company lacks prestige and tech stack clarity",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489906439": {
+  "fit": "Matches senior backend engineering and location",
+  "gap": "Company tier and tech stack clarity unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489634572": {
+  "fit": "Matches seniority, backend focus, and location.",
+  "gap": "Canonical stack differs from preferred list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489633454": {
+  "fit": "Matches senior backend role and location",
+  "gap": "Primary stack is Java, job focuses Python",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496269628": {
+  "fit": "Matches location and seniority level.",
+  "gap": "Ruby is not in candidate's tech stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4458509014": {
+  "fit": "Matches seniority, backend focus, and location.",
+  "gap": "Company not on preferred list; tech stack unknown.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495976952": {
+  "fit": "Matches location, role level, and tech stack.",
+  "gap": "Company not in preferred list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482117309": {
+  "fit": "Matches location and technical domain expertise",
+  "gap": "Staff title exceeds seniority preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=93fa115c5b66b479": {
+  "fit": "Matches technical stack and AI domain interests.",
+  "gap": "Management duties and title exceed seniority preference.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495937067": {
+  "fit": "Perfect role match, location, and seniority.",
+  "gap": "Company is not on preferred list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ed2eee71ec683dbc": {
+  "fit": "Matches technical cloud/data engineering skills",
+  "gap": "Data engineering focus, Dutch language implied",
+  "by": "gemini-3.1-flash-lite"
  }
 }
