@@ -1818,5 +1818,35 @@
   "fit": "Matches Senior role, Java stack, and location.",
   "gap": "Company not preferred, description missing, ambiguous fit.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493766342": {
+  "fit": "Python backend",
+  "gap": "seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491795737": {
+  "fit": "Backend role, Rotterdam",
+  "gap": ".NET focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495923685": {
+  "fit": "software engineer",
+  "gap": "frontend focus, unclear visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488602081": {
+  "fit": "Senior backend experience",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496784285": {
+  "fit": "C# focus, Rotterdam",
+  "gap": "Java/Python missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6b994e225ef5bfcc": {
+  "fit": "Java tech stack matches profile requirements",
+  "gap": "Government jobs usually require Dutch fluency/citizenship",
+  "by": "gemini-3.1-flash-lite"
  }
 }
