@@ -1978,5 +1978,200 @@
   "fit": "Senior backend Java, cloud, Kafka",
   "gap": "AI focus unclear",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7a04ff9ca51a3d38": {
+  "fit": "Senior level engineering role",
+  "gap": "Dutch language, low-code Mendix platform focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=52cb502f9e6984c2": {
+  "fit": "Software engineering context exists.",
+  "gap": "Dutch language required, Oracle/ETL, government role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497159710": {
+  "fit": "Senior Python backend role",
+  "gap": "Not preferred company",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496791362": {
+  "fit": "Software Engineer role in Rotterdam backend match",
+  "gap": "Missing job description details and tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492569448": {
+  "fit": "Backend role in Netherlands financial sector",
+  "gap": "Likely requires Dutch, lower technical complexity",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496944179": {
+  "fit": "Matches senior level, location, and backend focus.",
+  "gap": "Primary stack is .NET, not Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497226634": {
+  "fit": "Matches location and seniority level.",
+  "gap": "Wrong tech stack (PHP/Laravel), backend focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495820562": {
+  "fit": "Senior backend Java experience",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4385021242": {
+  "fit": "Target company, ideal backend domain and location",
+  "gap": "Staff level title, empty description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4446003399": {
+  "fit": "Top company, relevant domain and tech stack",
+  "gap": "Staff level title exceeds preferred seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496297194": {
+  "fit": "Senior backend, Java likely",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4463006433": {
+  "fit": "Java cloud stack at top tech company",
+  "gap": "Sr Staff level is too senior",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496124934": {
+  "fit": "Matches location and technical level.",
+  "gap": "Title is too senior, management role expected.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4463392490": {
+  "fit": "Software engineer in Rotterdam tech stack unknown",
+  "gap": "Missing job description missing tech stack details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4464853803": {
+  "fit": "Matches AI/ML focus and technical stack",
+  "gap": "Staff title is a major mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4438195985": {
+  "fit": "Senior SWE in Netherlands, infrastructure domain",
+  "gap": "Requires Rust experience, not in tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4490743977": {
+  "fit": "Matches platform engineering expertise and location.",
+  "gap": "Technical Lead title leans toward management/people leadership.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498522041": {
+  "fit": "AI/ML, backend focus",
+  "gap": "lacks clear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4454274124": {
+  "fit": "Top tier company, relevant domain, location match",
+  "gap": "Title is Staff Engineer, exceeds preferred seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4440109939": {
+  "fit": "Matches location and technical seniority expectations",
+  "gap": "Title is too senior for candidate preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4351889039": {
+  "fit": "AI platform experience",
+  "gap": "Principal level, full stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497161561": {
+  "fit": "Senior Software Engineer title in Netherlands",
+  "gap": "No job description and recruitment agency posting",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4487864602": {
+  "fit": "Matches location and core seniority level.",
+  "gap": "Title range includes rejected Staff/Principal levels.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497699923": {
+  "fit": "AI/ML, backend expertise",
+  "gap": "Architect title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4354768030": {
+  "fit": "Relevant AI/ML technology stack.",
+  "gap": "Title exceeds desired seniority; full stack role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494885234": {
+  "fit": "Senior backend Java experience",
+  "gap": "Title too senior, possible Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496272724": {
+  "fit": "Senior SWE title in target location Netherlands",
+  "gap": "No job description available to verify stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496763673": {
+  "fit": "Matches target AI Engineer role title",
+  "gap": "Unknown visa support and remote location",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496762579": {
+  "fit": "Backend Java possible",
+  "gap": "Senior role unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=84e2a6da4502d055": {
+  "fit": "Includes software prototyping",
+  "gap": "Robotics role, Dutch language, wrong tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496631732": {
+  "fit": "Java senior role",
+  "gap": "Too senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=123bb43ed8615538": {
+  "fit": "Includes platform and AI architecture concepts",
+  "gap": "Requires Dutch language and manager level architect",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498883661": {
+  "fit": "Based in the Netherlands",
+  "gap": "PHP/Frontend stack match, missing Java/Python backend",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=e8d7b6916a9849f3": {
+  "fit": "Rotterdam location and backend integrations",
+  "gap": "Dutch language required and JavaScript focused stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4452831252": {
+  "fit": "Location match, software development role",
+  "gap": "Full stack focus, missing description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497391068": {
+  "fit": "Software engineering role in the Netherlands",
+  "gap": "Full stack title, unknown tech, nan description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496132213": {
+  "fit": "Matches software engineering background in Netherlands",
+  "gap": "Lead title may involve unwanted management duties",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497806837": {
+  "fit": "Based in Netherlands, product engineering role",
+  "gap": "Full Stack focus, missing detailed job description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498516986": {
+  "fit": "Senior level in the Netherlands location",
+  "gap": "PHP and Vue.js tech stack mismatch",
+  "by": "gemini-3.5-flash"
  }
 }
