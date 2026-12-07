@@ -1943,5 +1943,40 @@
   "fit": "Senior level role in Amsterdam location",
   "gap": "Lead title and primary .NET focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4483102667": {
+  "fit": "Senior backend, Java, cloud, fintech",
+  "gap": "visa uncertainty",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498149481": {
+  "fit": "Java backend, senior experience",
+  "gap": "Potential visa/relocation",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496758093": {
+  "fit": "Senior backend role",
+  "gap": ".NET focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482744209": {
+  "fit": "generic software engineer",
+  "gap": "no seniority, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489113946": {
+  "fit": "backend Java experience",
+  "gap": "likely mobile focus, unclear visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4472929810": {
+  "fit": "Senior backend experience",
+  "gap": "Too senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495942613": {
+  "fit": "Senior backend Java, cloud, Kafka",
+  "gap": "AI focus unclear",
+  "by": "groq gpt-oss-120b"
  }
 }
