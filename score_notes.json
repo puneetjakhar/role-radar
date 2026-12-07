@@ -2773,5 +2773,50 @@
   "fit": "Matches Java/Kotlin backend stack and local region",
   "gap": "Description missing; consultancy likely requires Dutch language",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498469137": {
+  "fit": "cloud experience",
+  "gap": "PHP focus, lead title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498469197": {
+  "fit": "Python experience",
+  "gap": "Senior level, medior, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498464062": {
+  "fit": "Java backend role",
+  "gap": "Unclear seniority, limited stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498455121": {
+  "fit": "Senior backend Python role",
+  "gap": "Low company tier, limited info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498464534": {
+  "fit": "Senior Java backend",
+  "gap": "Dutch location, unclear visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498444602": {
+  "fit": "C# experience",
+  "gap": "Not senior, Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498436658": {
+  "fit": "C# backend role",
+  "gap": "Java not primary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499242238": {
+  "fit": "Location match, C# in stack",
+  "gap": "Primary stack mismatch, non-target company",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498453925": {
+  "fit": "Includes Kubernetes and Python tech stack",
+  "gap": "Pure DevOps role, sparse description, location Zwolle",
+  "by": "gemini-3.5-flash"
  }
 }
