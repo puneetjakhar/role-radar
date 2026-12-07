@@ -2968,5 +2968,85 @@
   "fit": "C# experience",
   "gap": "senior level, .NET focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498619122": {
+  "fit": "Senior backend, Java/cloud likely",
+  "gap": "Unclear tech stack, location",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498618267": {
+  "fit": "Matches senior backend role and location",
+  "gap": "Company tier and tech stack not specified",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498436943": {
+  "fit": "Python backend, cloud, relevant experience",
+  "gap": "seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498439761": {
+  "fit": "Python backend experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499252983": {
+  "fit": "Cloud/DevOps aligns",
+  "gap": "Senior backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498091581": {
+  "fit": "Senior platform engineer, Java, cloud",
+  "gap": "Company not preferred",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496483579": {
+  "fit": "Backend experience, cloud tools",
+  "gap": "Title mismatch, devops focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499235744": {
+  "fit": "Java backend experience",
+  "gap": "frontend focus, no visa info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4407962411": {
+  "fit": "Python expertise, local role, backend focus",
+  "gap": "Recruitment agency, potential title downgrade",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497295980": {
+  "fit": "Matches technical interest in Python",
+  "gap": "Too junior level, unclear domain/stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488207793": {
+  "fit": "Matches technical stack and location preference",
+  "gap": "Junior/mid role scope, consulting firm environment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8e498ed48fcf901a": {
+  "fit": "Matches backend development interest",
+  "gap": "Magento stack and seniority mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=99c9d1a39f07ff40": {
+  "fit": "Uses cloud and distributed systems.",
+  "gap": "Junior role, wrong tech stack, domain mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2ced09b09fe50980": {
+  "fit": "Leverages AI/automation skills in local market",
+  "gap": "Heavy legacy ERP focus, not core engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1a745f39c85a7b1b": {
+  "fit": "Software development role exists.",
+  "gap": "Requires Dutch, full-stack/frontend, and lower seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a51852cea999980f": {
+  "fit": "Technical domain overlap with cloud services",
+  "gap": "Full stack, smaller company, not senior enough",
+  "by": "gemini-3.1-flash-lite"
  }
 }
