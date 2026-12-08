@@ -4563,5 +4563,45 @@
   "fit": "Ops focus, some backend",
   "gap": "Not primary Java/backend",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499893517": {
+  "fit": "Senior backend Java/Python match",
+  "gap": "no company tier info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=794f43080285d344": {
+  "fit": "Includes some AI workflow and SQL tasks",
+  "gap": "Support role in Dutch, below seniority level",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497409327": {
+  "fit": "Relevant geography and software engineering nature.",
+  "gap": "Recruitment agency, vague role, limited details.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498687731": {
+  "fit": "Python backend experience",
+  "gap": "seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498401212": {
+  "fit": "Senior platform role aligns",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497445776": {
+  "fit": "backend experience",
+  "gap": "fullstack, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499892354": {
+  "fit": "DevOps, cloud, Kubernetes",
+  "gap": "Not senior backend role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497396753": {
+  "fit": "DevOps focus matches Kubernetes and CI/CD skills",
+  "gap": "Pure DevOps role, no description, non-target domain",
+  "by": "gemini-3.5-flash"
  }
 }
