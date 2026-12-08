@@ -3343,5 +3343,80 @@
   "fit": "AI/ML interest",
   "gap": "Research role, requires PhD",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498425945": {
+  "fit": "Senior SWE title",
+  "gap": "No tech stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496826466": {
+  "fit": "DevOps, cloud, Linux",
+  "gap": "Not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8422c32f46eec51e": {
+  "fit": "none",
+  "gap": "front-end focus, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496812524": {
+  "fit": "Python, Azure, AI/ML experience",
+  "gap": "Less Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496817145": {
+  "fit": "AI/ML, Azure, senior backend",
+  "gap": "title seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499473163": {
+  "fit": "DevOps focus",
+  "gap": "Not senior backend role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4481943297": {
+  "fit": "backend Java/Kafka focus",
+  "gap": "tech stack details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498916543": {
+  "fit": "AI/ML senior role",
+  "gap": "Typescript focus, not core stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4475032247": {
+  "fit": "Java backend experience",
+  "gap": "Senior level not specified",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495810050": {
+  "fit": "Java backend, cloud experience",
+  "gap": "Potential seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498143658": {
+  "fit": "Java backend role",
+  "gap": "Dutch required, no visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7465a146e7cd0617": {
+  "fit": "AI/ML knowledge, Java backend",
+  "gap": "Lacks deep learning, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bd09ed8485d0f673": {
+  "fit": "none",
+  "gap": "wrong function",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e9ec363858af92ae": {
+  "fit": "C# backend experience",
+  "gap": "senior level, medior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=16bc9f0746ec3315": {
+  "fit": "none",
+  "gap": "Not software engineering, different domain",
+  "by": "groq gpt-oss-120b"
  }
 }
