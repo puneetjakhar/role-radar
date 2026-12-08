@@ -4603,5 +4603,50 @@
   "fit": "DevOps focus matches Kubernetes and CI/CD skills",
   "gap": "Pure DevOps role, no description, non-target domain",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500025081": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499870717": {
+  "fit": "backend role",
+  "gap": "Node language mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499855161": {
+  "fit": "Python experience",
+  "gap": "C++ focus, wrong domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=87a7a08f3286af28": {
+  "fit": "Azure data platform experience limited",
+  "gap": "lacks Azure data engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=39939ba260b5cb91": {
+  "fit": "AI/ML experience",
+  "gap": "Dutch required, business focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500004140": {
+  "fit": "Backend experience present",
+  "gap": "Includes frontend, unclear visa support",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499867861": {
+  "fit": "AI/ML interest",
+  "gap": "Not senior backend role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495186434": {
+  "fit": "Based in Netherlands, tech-focused company.",
+  "gap": "Oracle EPM domain mismatch, not backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487873160": {
+  "fit": "Matches location and technical platform background.",
+  "gap": "Role is community/evangelism, not core backend engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
