@@ -5433,5 +5433,15 @@
   "fit": "some cloud experience",
   "gap": "edge focus, not Java",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498601216": {
+  "fit": "Senior backend experience",
+  "gap": "C++ focus, wrong stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4481318386": {
+  "fit": "Senior backend Java, cloud, Kafka",
+  "gap": "limited company info",
+  "by": "groq gpt-oss-120b"
  }
 }
