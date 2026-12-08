@@ -4508,5 +4508,60 @@
   "fit": "Senior backend potential",
   "gap": "Missing stack details",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499877748": {
+  "fit": "Backend role, Netherlands",
+  "gap": ".NET stack, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.bitvavo.com/find-your-role/senior-security-operations-engineer---cyber-defense/ba6f7b39-5213-4f93-97cd-d3d632bfd901": {
+  "fit": "Security ops, not backend",
+  "gap": "Wrong function, no backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4398128699": {
+  "fit": "AI/ML, Java backend",
+  "gap": "Lead architect title, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6dba8f4b03d834c4": {
+  "fit": "AI/ML background",
+  "gap": "Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499885102": {
+  "fit": "AI/ML interest",
+  "gap": "Not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499877746": {
+  "fit": "Azure experience",
+  "gap": "Primary language Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499845072": {
+  "fit": "Senior backend platform role",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497444512": {
+  "fit": "Senior platform role, backend focus",
+  "gap": "Missing stack details, unknown company",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499850163": {
+  "fit": "cloud/DevOps experience",
+  "gap": "not backend senior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496445489": {
+  "fit": "Senior backend/platform alignment, Java/Kafka experience",
+  "gap": "Company size unknown, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498689761": {
+  "fit": "Ops focus, some backend",
+  "gap": "Not primary Java/backend",
+  "by": "groq gpt-oss-120b"
  }
 }
