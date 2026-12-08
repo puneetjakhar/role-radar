@@ -3488,5 +3488,120 @@
   "fit": "Senior backend matches seniority",
   "gap": "C#/.NET focus, not Java",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496813532": {
+  "fit": "AI interest, Java experience",
+  "gap": "mid-level, JavaScript focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499232359": {
+  "fit": "AI/ML interest",
+  "gap": "backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=880b81f6f0db4859": {
+  "fit": "Data pipelines experience",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=84dac9ae6662efe1": {
+  "fit": "AI/ML experience, Java backend background",
+  "gap": "Lacks .NET/C# expertise, company not target",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9f7aabc27520b180": {
+  "fit": "Java backend experience",
+  "gap": "Full stack .NET, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=91e2d52ae72a9f6f": {
+  "fit": "backend Java expertise",
+  "gap": "frontend React focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ae940cb41bc7f545": {
+  "fit": "Matches AI/ML engineering and platform interest.",
+  "gap": "Requires Dutch fluency, consultancy-style role, location mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7632ec38ef9183e7": {
+  "fit": "None",
+  "gap": "Junior support role, vast career step backward",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6bccbbcb7a285c32": {
+  "fit": "Matches potential data-related process automation skills.",
+  "gap": "Data analysis/reporting focus, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=47a9c96112cb0c0d": {
+  "fit": "High-scale integration infrastructure experience",
+  "gap": "Government role, legacy IBM stack, Dutch required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5a8956a40f4e1100": {
+  "fit": "Strong cloud stack, AI integration alignment",
+  "gap": "Dutch language required, title too junior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3f1e1838a507301c": {
+  "fit": "Relevant tech stack, platform engineering domain.",
+  "gap": "Targeting junior role; overqualified, wrong career level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=848e7a07447c728d": {
+  "fit": "Cloud and automation focus in Netherlands",
+  "gap": "Dutch language requirement and infrastructure operational focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=6863374d83bca9de": {
+  "fit": "Strong cloud, Kubernetes, and backend expertise",
+  "gap": "Role is customer-facing support, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=673e6042473ad399": {
+  "fit": "Strong match for platform and AI skills",
+  "gap": "Banking domain culture differs from tech firms",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8944bd7dce480e7a": {
+  "fit": "Matches location and sector.",
+  "gap": "Non-engineering role, Dutch language required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1be2c80acd1bf2a8": {
+  "fit": "Strong Java and DevOps skills match.",
+  "gap": "Requires full stack; too architect/senior focused.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499264847": {
+  "fit": "Relevant platform engineering and cloud skills",
+  "gap": "Primarily infrastructure focused, not core backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499262908": {
+  "fit": "Matches platform engineering skillset and location",
+  "gap": "Company size/tier mismatch, role too narrow",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498445577": {
+  "fit": "Location and relevant platform engineering experience",
+  "gap": "Title is DevOps, prefers Backend/SWE roles",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497396753": {
+  "fit": "Location matches, DevOps skills relevant",
+  "gap": "Targeted role is SWE, not DevOps",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498469189": {
+  "fit": "Matches Senior level and cloud expertise",
+  "gap": "Title is DevOps, lacks domain/tech details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497196404": {
+  "fit": "DevOps experience matches platform engineering skillset",
+  "gap": "Recruitment agency role, lacks clear technical depth",
+  "by": "gemini-3.1-flash-lite"
  }
 }
