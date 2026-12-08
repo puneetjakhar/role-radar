@@ -5443,5 +5443,50 @@
   "fit": "Senior backend Java, cloud, Kafka",
   "gap": "limited company info",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499073163": {
+  "fit": "Matches location, domain, and backend stack",
+  "gap": "Technical Lead role implies management responsibilities",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500070408": {
+  "fit": "backend experience",
+  "gap": "full-stack, no visa info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493886639": {
+  "fit": "AI/ML experience",
+  "gap": "Full-stack, possible Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487876023": {
+  "fit": "AI/ML focus",
+  "gap": "Senior backend mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497389924": {
+  "fit": "Senior backend role",
+  "gap": "Lacks Java/Kafka focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496465656": {
+  "fit": "AI/ML stack experience",
+  "gap": "senior title unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499273345": {
+  "fit": "Matches backend coding requirement in Netherlands",
+  "gap": "Quantitative focus differs from backend platform engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497732038": {
+  "fit": "Senior DB role",
+  "gap": "Wrong stack, Dutch likely required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498845538": {
+  "fit": "Python proficiency and local location.",
+  "gap": "Role is configuration focused, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
