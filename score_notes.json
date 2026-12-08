@@ -3313,5 +3313,35 @@
   "fit": "none",
   "gap": "wrong domain, senior title",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=73c7e0668740e6bf": {
+  "fit": "backend Java focus",
+  "gap": "embedded hardware required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d8bbaddbff4d9085": {
+  "fit": "AI/ML, Java, cloud, senior",
+  "gap": "Limited AI-specific experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=32860de4018ffbd5": {
+  "fit": "Senior Java backend, platform focus",
+  "gap": "Limited cloud/Kafka experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497520840": {
+  "fit": "Java backend role matches",
+  "gap": "limited job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4475076553": {
+  "fit": "Golang backend role",
+  "gap": "Java focus missing, domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=408c3b4c67b8e534": {
+  "fit": "AI/ML interest",
+  "gap": "Research role, requires PhD",
+  "by": "groq gpt-oss-120b"
  }
 }
