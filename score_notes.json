@@ -3408,5 +3408,45 @@
   "fit": "C# backend experience",
   "gap": "Medior level, Dutch required",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496847361": {
+  "fit": "Senior backend Java, cloud, Kafka",
+  "gap": "Security focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499800319": {
+  "fit": "Senior SWE backend Java cloud",
+  "gap": "stack details unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=dea51fe7ad2aad3e": {
+  "fit": "cloud backend experience",
+  "gap": "operations support, non-Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499278430": {
+  "fit": "DevOps, cloud, Kubernetes",
+  "gap": "Not backend focus, possible Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498557375": {
+  "fit": "Senior Java backend match",
+  "gap": "limited tech stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497396875": {
+  "fit": "Senior backend match",
+  "gap": "lacks detailed stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482754828": {
+  "fit": "Senior Java, cloud, backend focus",
+  "gap": "Consultant title, possible client work",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bd09ed8485d0f673": {
+  "fit": "none",
+  "gap": "wrong function, no tech stack",
+  "by": "groq gpt-oss-120b"
  }
 }
