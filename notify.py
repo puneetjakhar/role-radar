@@ -23,7 +23,8 @@ SCORE_FILE    = os.path.join(BASE_DIR, 'score_cache.json')
 NOTES_FILE    = os.path.join(BASE_DIR, 'score_notes.json')   # url -> {fit, gap, by}; marks AI-scored jobs
 DAILY_FILE     = os.path.join(BASE_DIR, 'daily_sent.json')   # {last: YYYY-MM-DD, Amsterdam date}
 DAILY_AT       = (20, 30)                                    # Amsterdam local time, DST-aware
-BACKFILL_LIMIT = int(os.environ.get('BACKFILL_LIMIT', '40'))
+BACKFILL_LIMIT = int(os.environ.get('BACKFILL_LIMIT', '20'))
+BACKFILL_SECONDS = 240
 
 sys.path.insert(0, BASE_DIR)
 import llm_score
@@ -432,6 +433,7 @@ def backfill_scores(all_jobs):
     if not todo:
         return
     print(f'Backfilling AI scores: {min(len(todo), BACKFILL_LIMIT)} of {len(todo)} jobs without one...')
+    llm_score.stop_after(BACKFILL_SECONDS)   # keep the hourly run short; the rest waits for the next run
     score_jobs_parallel(todo[:BACKFILL_LIMIT])
     _save_score_cache()
 
@@ -461,6 +463,7 @@ def daily_if_due(all_jobs, seen):
 def main():
     daily_mode = '--daily' in sys.argv or '--daily-if-due' in sys.argv
     _load_score_cache()
+    llm_score.stop_after(300)   # AI-score for at most 5 min; anything left gets a rule score now, AI next run
     all_jobs = load_all_jobs()
     if not all_jobs:
         print('No jobs found')

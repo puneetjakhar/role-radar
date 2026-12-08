@@ -29,7 +29,7 @@ def _check(r, name):
     low = body.lower()
     if r.status_code in (401, 403) or 'credit balance' in low or 'api key not valid' in low:
         raise _Off(f'{name}: {r.status_code} {body[:120]}')
-    if r.status_code == 429 and ('per day' in low or 'perday' in low or 'daily' in low or 'rpd' in low):
+    if r.status_code == 429 and any(k in low for k in ('per day', 'perday', 'daily', 'rpd', 'per_day')):
         raise _Off(f'{name}: daily quota used up')
     if r.status_code in (429, 500, 502, 503, 504, 529):
         raise _Busy(f'{name}: {r.status_code}')
@@ -90,7 +90,16 @@ _off: set = set()
 _next_ok: dict = {}       # label -> earliest time the provider may be called again
 RATE_LIMIT_WAIT = 20      # after a 429
 OVERLOAD_WAIT = 300       # after a 503/5xx: capacity problems last minutes, not seconds
-MAX_WAIT = 150            # per job: give up (rule score, retried next run) after this long
+MAX_WAIT = 30             # per job: give up (rule score, retried next run) after this long
+STRIKES_OFF = 3           # consecutive 429s that mean the quota is gone for today
+_strikes: dict = {}
+_stop_at = None           # wall-clock budget; after it every call returns (None, None)
+
+
+def stop_after(seconds):
+    """Stop calling providers after this many seconds (used to bound the backfill)."""
+    global _stop_at
+    _stop_at = time.time() + seconds
 
 
 def available() -> bool:
@@ -123,6 +132,8 @@ def _claim():
 
 def ask_json(system, user):
     deadline = time.time() + MAX_WAIT
+    if _stop_at is not None:
+        deadline = min(deadline, _stop_at)
     while time.time() < deadline:
         got = _claim()
         if got is None:
@@ -132,7 +143,9 @@ def ask_json(system, user):
             continue
         label, key, call = got
         try:
-            return _parse(call(key, system, user)), label
+            out = _parse(call(key, system, user)), label
+            _strikes[label] = 0
+            return out
         except _Off as e:
             with _lock:
                 if label not in _off:
@@ -141,6 +154,13 @@ def ask_json(system, user):
         except (_Busy, requests.RequestException) as e:
             wait = RATE_LIMIT_WAIT if '429' in str(e) else OVERLOAD_WAIT
             with _lock:
+                if '429' in str(e):
+                    _strikes[label] = _strikes.get(label, 0) + 1
+                    if _strikes[label] >= STRIKES_OFF:
+                        if label not in _off:
+                            print(f'  ⚠ {label}: {STRIKES_OFF} rate limits in a row, quota likely used up: off for this run')
+                        _off.add(label)
+                        continue
                 _next_ok[label] = max(_next_ok.get(label, 0), time.time() + wait)
             print(f'  ⚠ {str(e)[:120]}: pausing {label} {wait}s')
         except (ValueError, KeyError, IndexError) as e:
