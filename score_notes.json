@@ -5413,5 +5413,35 @@
   "fit": "Matches domain and location preferences.",
   "gap": "Forward Deployed role is consulting-heavy, not pure engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499884008": {
+  "fit": "Cloud/DevOps experience aligns",
+  "gap": "Lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498457378": {
+  "fit": "cloud, Java, Kubernetes experience",
+  "gap": "backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497732038": {
+  "fit": "Oracle development focus",
+  "gap": "Wrong tech stack, likely Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493886639": {
+  "fit": "Matches AI skills and location",
+  "gap": "Full-stack focus is not preferred role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4477136099": {
+  "fit": "Fintech domain, AI interest",
+  "gap": "Limited AI/ML engineering experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499890074": {
+  "fit": "Right location and seniority level",
+  "gap": "Data engineering role outside primary expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
