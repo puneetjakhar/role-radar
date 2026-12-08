@@ -5413,5 +5413,25 @@
   "fit": "Matches domain and location preferences.",
   "gap": "Forward Deployed role is consulting-heavy, not pure engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f906f661759b9495": {
+  "fit": "Senior backend, architecture focus",
+  "gap": "Unclear tech stack, lead title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495306075": {
+  "fit": "AI/ML interest, Java background",
+  "gap": "Full-stack, not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499473163": {
+  "fit": "DevOps, cloud experience",
+  "gap": "Not senior backend, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4455533968": {
+  "fit": "some cloud experience",
+  "gap": "edge focus, not Java",
+  "by": "groq gpt-oss-120b"
  }
 }
