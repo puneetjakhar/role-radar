@@ -4798,5 +4798,220 @@
   "fit": "Strong platform engineering and cloud background.",
   "gap": "KPN often requires Dutch language fluency.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499029365": {
+  "fit": "Senior backend Java experience",
+  "gap": "Lead title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4429731907": {
+  "fit": "none",
+  "gap": "Wrong tech stack, wrong role, potential language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500017424": {
+  "fit": "Senior engineering role in the Netherlands",
+  "gap": "Likely Dutch required, industrial domain mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499888108": {
+  "fit": "Senior level, Netherlands based.",
+  "gap": "IAM domain niche; likely requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dbb640659555bf09": {
+  "fit": "Java backend experience",
+  "gap": "Entry level, mismatched seniority and stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d0ae7b58f34259af": {
+  "fit": "None",
+  "gap": "Wrong domain, mechanical engineering focus, Dutch required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498443310": {
+  "fit": "Matches Senior SWE title and location.",
+  "gap": "Agency role, description missing, low-tier company.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499016831": {
+  "fit": "Senior backend Java/cloud",
+  "gap": "Lead title may be too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/AI-Engineer-for-GenAI-Assistants-within-Customer-Service_JR_00148895-1": {
+  "fit": "Matches technical stack and AI/ML interest.",
+  "gap": "Dutch language fluency likely required at Rabobank.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Tech-Lead--Workforce-Intelligence_JR_00148907": {
+  "fit": "Matches Dutch location preference",
+  "gap": "Tech Lead role, potentially management-heavy, Dutch context",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499008232": {
+  "fit": "Senior backend experience",
+  "gap": ".NET focus, fullstack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497407563": {
+  "fit": "Located in Netherlands, senior title.",
+  "gap": "Embedded/firmware focus, not Puneet's backend stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4464792014": {
+  "fit": "Matches Senior Software Engineer title",
+  "gap": "Embedded/hardware focus lacks Puneet's cloud/backend expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8179443": {
+  "fit": "Product role, not engineering",
+  "gap": "No software engineering focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Medior-Senior-Front-End-Engineer_JR_00148116-1": {
+  "fit": "None",
+  "gap": "Pure frontend role and likely Dutch requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490652686": {
+  "fit": "Matches senior backend role and Netherlands location",
+  "gap": "Lack of company/stack details, potential language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=13d6286d5eb71602": {
+  "fit": "Relevant seniority level for technical architecture.",
+  "gap": "OutSystems focus, NGO sector, lacks engineering depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=47754e7abd99d85c": {
+  "fit": "Senior AI/backend with Python",
+  "gap": "Full-stack, Vue.js required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499005942": {
+  "fit": "Python experience aligns well",
+  "gap": "Role is too junior for senior engineer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482458841": {
+  "fit": "Strong technical background, Amsterdam location",
+  "gap": "Title implies management/leadership level, 'Lead' is risky",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4420925703": {
+  "fit": "Matches technical stack and Java expertise",
+  "gap": "Tech Lead role implies management responsibilities",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497310210": {
+  "fit": "Matches location and technical seniority level",
+  "gap": "Architect title is too senior for Puneet",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497185709": {
+  "fit": "Relevant technical experience and local location",
+  "gap": "Architect title exceeds targeted individual contributor seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497626189": {
+  "fit": "Netherlands-based role",
+  "gap": "Salesforce/CRM focus not aligned with backend expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9e30fc7b204f56f0": {
+  "fit": "Netherlands-based location",
+  "gap": "Pure QA role, incorrect seniority, likely Dutch-speaking",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497658590": {
+  "fit": "AI/ML tech stack aligns with goals",
+  "gap": "Lead title implies management, small unknown company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496116047": {
+  "fit": "Matches senior backend Java seniority.",
+  "gap": "Requires frontend React, full-stack focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4447001673": {
+  "fit": "Senior level and Netherlands based",
+  "gap": "Primary stack is .NET, not Java/Python",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ac4408bd52bf743": {
+  "fit": "Strong match for AI/LLM agent experience.",
+  "gap": "Heavy data engineering focus; Dutch language likely.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489608308": {
+  "fit": "Matches platform engineering skill set.",
+  "gap": "Requires Dutch citizenship/fluency for defense projects.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497614465": {
+  "fit": "Relevant location and cloud expertise",
+  "gap": "Role is too infrastructure-focused and niche",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496817145": {
+  "fit": "Matches technical stack and platform engineering experience",
+  "gap": "Consultancy role at Akkodis, not target company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492153118": {
+  "fit": "Matches technical location and engineering focus",
+  "gap": "Consulting role often lacks desired product focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499236512": {
+  "fit": "DevOps/cloud skills align with background",
+  "gap": "Targeting senior software engineering, not DevOps roles",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498453441": {
+  "fit": "Matches technical expertise in platform engineering",
+  "gap": "Company not preferred, role scope limited",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498252960": {
+  "fit": "platform engineering skills overlap",
+  "gap": "public sector requires Dutch language fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498109548": {
+  "fit": "Platform engineering relevance",
+  "gap": "Dutch language required; government role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497612599": {
+  "fit": "Matches DevOps and cloud technical expertise",
+  "gap": "Target role is backend/software engineering, not DevOps",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495186219": {
+  "fit": "Cloud engineering experience aligns with platform interests",
+  "gap": "Outsourcing consultancy role, not product-focused, low salary",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490441113": {
+  "fit": "Strong fintech domain and cloud experience",
+  "gap": "DevOps role leans away from software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498469189": {
+  "fit": "Strong cloud and Kubernetes platform expertise",
+  "gap": "Role focus is DevOps, not Software Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4391767519": {
+  "fit": "Strong cloud, Kubernetes, and platform experience.",
+  "gap": "DevOps focus instead of software engineering role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498445577": {
+  "fit": "Relevant platform/cloud expertise and seniority",
+  "gap": "Role leans towards DevOps, not backend software",
+  "by": "gemini-3.1-flash-lite"
  }
 }
