@@ -5278,5 +5278,140 @@
   "fit": "Matches Rotterdam location, AI expertise, engineering focus",
   "gap": "AI Engineer title deviates from core backend preference",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497604264": {
+  "fit": "Senior backend architecture",
+  "gap": "Title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499272520": {
+  "fit": "Matches primary Java language and seniority level.",
+  "gap": "Company is not a priority target.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a5b98ced3a973ee3": {
+  "fit": "Strong cloud and infrastructure experience match.",
+  "gap": "Wrong function; focuses on security/admin, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497465470": {
+  "fit": "Matches primary Java stack and location",
+  "gap": "Ambiguous role, likely contracting/recruitment agency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4486400490": {
+  "fit": "Backend/Java experience",
+  "gap": "Title seniority, data focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487900041": {
+  "fit": "Matches backend focus and location.",
+  "gap": "Wrong tech stack; preference is Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4454556154": {
+  "fit": "none",
+  "gap": "non-technical senior lead",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4472539183": {
+  "fit": "AI focus, senior backend experience",
+  "gap": "Lead title, likely managerial",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498423715": {
+  "fit": "Netherlands-based location",
+  "gap": "Lead title, Dutch language implied, not backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4481943297": {
+  "fit": "Senior backend, Java, finance, cloud stack",
+  "gap": "visa sponsorship unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4447073343": {
+  "fit": "Senior backend experience",
+  "gap": "no stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490693689": {
+  "fit": "Matches seniority, location, and AI interest.",
+  "gap": "Heavy ML focus, lacks production platform engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484488648": {
+  "fit": "Matches interest in AI and LLM integration.",
+  "gap": "Data Science role, agency, not backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496121883": {
+  "fit": "Matches AI/ML interest and location",
+  "gap": "Domain mismatch, PostNL typically requires Dutch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497528647": {
+  "fit": "Matches technical interest in AI/ML engineering",
+  "gap": "Consultancy role, potentially lacks product engineering depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497398173": {
+  "fit": "Matches target AI engineering role preferences.",
+  "gap": "Consultancy role, potentially less product engineering focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498261318": {
+  "fit": "Matches AI/ML interest and senior level.",
+  "gap": "None",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497395951": {
+  "fit": "Matches AI/ML interest and location",
+  "gap": "Company not preferred, missing job description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482440372": {
+  "fit": "Matches seniority, location, and AI/ML interest.",
+  "gap": "Role focus is ML, not general backend.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4472520993": {
+  "fit": "Matches AI/ML skills and seniority level",
+  "gap": "Consulting environment often requires Dutch language fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5e0a60c83977c92d": {
+  "fit": "Financial domain relevance",
+  "gap": "Purely data analyst/analytics role, not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497633070": {
+  "fit": "Matches AI/ML interest and location",
+  "gap": "Role title ambiguity, likely not backend focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4458203276": {
+  "fit": "Matches AI/ML interest and cloud stack",
+  "gap": "Likely Data Science focus, lacks engineering depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498536657": {
+  "fit": "Matches AI/ML interest and technical stack",
+  "gap": "Data Engineering focus, recruitment agency role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499232359": {
+  "fit": "Matches AI skills and seniority requirements.",
+  "gap": "Lack of job description prevents full assessment.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487006740": {
+  "fit": "Matches AI/ML expertise and seniority level",
+  "gap": "Consultancy role, less product-focused than preferred",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499001618": {
+  "fit": "Matches domain and location preferences.",
+  "gap": "Forward Deployed role is consulting-heavy, not pure engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
