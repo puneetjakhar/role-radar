@@ -4453,5 +4453,60 @@
   "fit": "Matches cloud/infrastructure domain interests.",
   "gap": "Too junior; system admin role, not engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499831930": {
+  "fit": "backend Java experience",
+  "gap": "full stack, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f164bf6b93ae465d": {
+  "fit": "none",
+  "gap": "hardware manufacturing focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497429218": {
+  "fit": "Backend experience present",
+  "gap": "Full-stack, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499855281": {
+  "fit": "none",
+  "gap": "seniority, junior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496464648": {
+  "fit": "backend experience",
+  "gap": "frontend focus, possible Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487692428": {
+  "fit": "Backend Java possible",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://career.sigma.software/vacancy/senior-go-developer-10/": {
+  "fit": "Go focus, not Java",
+  "gap": "Missing Java/Kafka stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c6bab750645346de": {
+  "fit": "Java Spring backend senior role",
+  "gap": "lead title may exceed seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497433951": {
+  "fit": "AI/ML interest",
+  "gap": "Backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489977667": {
+  "fit": "Senior backend, Java, cloud, AI interest",
+  "gap": "Limited AI/ML engineering experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499821997": {
+  "fit": "Senior backend potential",
+  "gap": "Missing stack details",
+  "by": "groq gpt-oss-120b"
  }
 }
