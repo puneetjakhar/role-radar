@@ -3488,5 +3488,140 @@
   "fit": "Senior backend matches seniority",
   "gap": "C#/.NET focus, not Java",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4446532263": {
+  "fit": "none",
+  "gap": "frontend role, no Java backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=880b81f6f0db4859": {
+  "fit": "Senior level and data engineering alignment.",
+  "gap": "Requires Dutch fluency, not an engineering role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=84dac9ae6662efe1": {
+  "fit": "Matches Senior title and AI interest.",
+  "gap": "Dutch language required, C#/.NET stack mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9f7aabc27520b180": {
+  "fit": "Includes C# backend development",
+  "gap": "Dutch language description and fullstack focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=91e2d52ae72a9f6f": {
+  "fit": "backend Java, no React",
+  "gap": "requires React, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d023529567a7fa09": {
+  "fit": "Netherlands location, AI tools and C# experience",
+  "gap": "Heavy React frontend focus and .NET primary",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498156927": {
+  "fit": "Right location and seniority level",
+  "gap": "Mobile role, not backend or platform engineering",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=632a542462d1aa1d": {
+  "fit": "none",
+  "gap": "Sales role and Dutch language required",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=c61e5f29035bf54e": {
+  "fit": "Senior backend role with Kubernetes and Azure",
+  "gap": "Dutch language listing and primary .NET focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=95b8f982fd8a7b6b": {
+  "fit": "Location match in Rotterdam",
+  "gap": "Dutch mandatory, Lead role, .NET focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=f2e702d0b9566831": {
+  "fit": "Platform engineering role based in The Hague",
+  "gap": "Fixed-term public sector role, unaligned tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=9501518e1b07c084": {
+  "fit": "Backend role with .NET component",
+  "gap": "Dutch language required, low salary, stack mismatch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=6d0d71a6b12ac391": {
+  "fit": "Uses C# .NET and DevOps practices",
+  "gap": "Dutch posting, Sitecore CMS focus, wrong stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=d34fd8ba6901baf9": {
+  "fit": "none",
+  "gap": "Non-engineering business development role in Dutch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=caec389c92f941b8": {
+  "fit": "Senior C# and .NET backend development experience",
+  "gap": "Dutch language listing and primary .NET focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d24bbe3d189138f": {
+  "fit": "Platform engineer role with Kubernetes and AI",
+  "gap": "Dutch language fluency likely required",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=549a66030f6e59a3": {
+  "fit": "Based in Netherlands",
+  "gap": "IT sysadmin role requiring Dutch language fluency",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=c2ff15dc9441b2f6": {
+  "fit": "Matches infrastructure/cloud engineering skill set",
+  "gap": "Too much focus on IT/Sysadmin, not development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6bccbbcb7a285c32": {
+  "fit": "Matches data analysis interest.",
+  "gap": "Data analyst role, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5a8956a40f4e1100": {
+  "fit": "Matches cloud engineering skills and tech stack.",
+  "gap": "Medior title, agency model, potential language barrier.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=47a9c96112cb0c0d": {
+  "fit": "None, technical mismatch with DataPower stack",
+  "gap": "Dutch language required, public sector legacy stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ae940cb41bc7f545": {
+  "fit": "Matches AI/ML engineering and platform skills",
+  "gap": "Dutch language required, consultancy/agency nature",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=688ccd723e73b569": {
+  "fit": "Technical engineering role in security space.",
+  "gap": "Dutch language required, niche security domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1103f5111fd19780": {
+  "fit": "Location is in the Netherlands.",
+  "gap": "Manufacturing/process engineering role, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9a9c2d14a62a1efe": {
+  "fit": "Infrastructure and cloud context match.",
+  "gap": "Network engineering focus, likely requires Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2ba4c5b281e5cede": {
+  "fit": "Engineering context in a Dutch company.",
+  "gap": "Not a software engineering role; manufacturing focused.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=74330904ccbfd2cd": {
+  "fit": "none",
+  "gap": "Wrong domain and Dutch language required",
+  "by": "gemini-3.5-flash"
  }
 }

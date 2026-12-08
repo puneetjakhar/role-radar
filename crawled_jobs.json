@@ -1894,32 +1894,6 @@
     "last_seen": "2026-12-08"
   },
   {
-    "company": "Rabobank Nederland",
-    "job_title": "Junior DevOps Engineer AI Platform \u2013 Early Career Program IT",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Junior-DevOps-Engineer-AI-Platform---Early-Career-Program-IT_JR_00148807",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-08"
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "DevOps Engineer C Squad Alpha",
-    "location": "Utrecht Leidseveer 50",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Leidseveer-50/DevOps-Engineer-C-Squad-Alpha_JR_00148611-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08"
-  },
-  {
     "company": "Tebi B.V.",
     "job_title": "Senior AI Engineer",
     "location": "Amsterdam",
@@ -2072,6 +2046,34 @@
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-08"
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Junior DevOps Engineer AI Platform \u2013 Early Career Program IT",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Junior-DevOps-Engineer-AI-Platform---Early-Career-Program-IT_JR_00148807",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-08",
+    "stale": true
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "DevOps Engineer C Squad Alpha",
+    "location": "Utrecht Leidseveer 50",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Leidseveer-50/DevOps-Engineer-C-Squad-Alpha_JR_00148611-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stale": true
   },
   {
     "company": "Vinted Netherlands B.V.",
