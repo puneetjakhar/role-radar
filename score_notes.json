@@ -3448,5 +3448,45 @@
   "fit": "none",
   "gap": "wrong function, no tech stack",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=39296f5b0ab386d2": {
+  "fit": "Senior backend focus",
+  "gap": "Unclear tech stack, healthcare domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d44cc2059a993df4": {
+  "fit": "none",
+  "gap": "FPGA, hardware focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492929534": {
+  "fit": "C++ focus, senior level",
+  "gap": "People lead, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495810050": {
+  "fit": "Java backend, cloud, senior-level",
+  "gap": "seniority unclear, company tier",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e22c8a402fb9d274": {
+  "fit": "Senior Java backend",
+  "gap": "Requires .NET, Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=070f3e629ed1e89c": {
+  "fit": "none",
+  "gap": "backend focus, not QA",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4021f76f682289b9": {
+  "fit": "C# experience, AI interest",
+  "gap": "Java focus, not .NET primary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=987048088de62f53": {
+  "fit": "Senior backend matches seniority",
+  "gap": "C#/.NET focus, not Java",
+  "by": "groq gpt-oss-120b"
  }
 }
