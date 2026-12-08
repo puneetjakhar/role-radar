@@ -4,7 +4,10 @@ Score jobs via an LLM (llm_score.py: Claude if funded, else free Gemini/Groq), d
 
 Modes:
   python notify.py            -- email new jobs found since last run (runs every hour)
-  python notify.py --daily    -- email full 24h summary report (runs at 12pm NL)
+  python notify.py --daily    -- email full 24h summary report now (manual)
+  python notify.py --daily-if-due -- send the 24h report once a day at 20:30 Amsterdam time:
+                                     a run between 19:45 and 20:30 waits for 20:30, a later run
+                                     the same evening sends it if it has not gone out yet
 """
 import html, json, os, sys, smtplib, threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -18,6 +21,8 @@ LINKEDIN_FILE = os.path.join(BASE_DIR, 'linkedin_jobs.json')
 SEEN_FILE     = os.path.join(BASE_DIR, 'seen_jobs.json')
 SCORE_FILE    = os.path.join(BASE_DIR, 'score_cache.json')
 NOTES_FILE    = os.path.join(BASE_DIR, 'score_notes.json')   # url -> {fit, gap, by}; marks AI-scored jobs
+DAILY_FILE     = os.path.join(BASE_DIR, 'daily_sent.json')   # {last: YYYY-MM-DD, Amsterdam date}
+DAILY_AT       = (20, 30)                                    # Amsterdam local time, DST-aware
 BACKFILL_LIMIT = int(os.environ.get('BACKFILL_LIMIT', '40'))
 
 sys.path.insert(0, BASE_DIR)
@@ -430,10 +435,31 @@ def backfill_scores(all_jobs):
     score_jobs_parallel(todo[:BACKFILL_LIMIT])
     _save_score_cache()
 
+def daily_if_due(all_jobs, seen):
+    """Send the daily report once per Amsterdam day at DAILY_AT (or the first run after it)."""
+    import time
+    from zoneinfo import ZoneInfo
+    now = datetime.now(ZoneInfo('Europe/Amsterdam'))
+    today = now.date().isoformat()
+    if _load_json(DAILY_FILE).get('last') == today:
+        print(f'Daily report already sent today ({today})')
+        return
+    target = now.replace(hour=DAILY_AT[0], minute=DAILY_AT[1], second=0, microsecond=0)
+    if now < target - timedelta(minutes=45):
+        print(f'Daily report not due yet (due {target:%H:%M} Amsterdam, now {now:%H:%M})')
+        return
+    if now < target:
+        wait = (target - now).total_seconds()
+        print(f'Waiting {wait / 60:.0f} min to send the daily report at {target:%H:%M} Amsterdam')
+        time.sleep(wait)
+    run_daily(all_jobs, seen)
+    with open(DAILY_FILE, 'w') as f:
+        json.dump({'last': today, 'sent_at': datetime.now(timezone.utc).isoformat()}, f)
+
 # ── Main ───────────────────────────────────────────────────────────────────────
 
 def main():
-    daily_mode = '--daily' in sys.argv
+    daily_mode = '--daily' in sys.argv or '--daily-if-due' in sys.argv
     _load_score_cache()
     all_jobs = load_all_jobs()
     if not all_jobs:
@@ -442,7 +468,9 @@ def main():
 
     seen = load_seen()
 
-    if daily_mode:
+    if '--daily-if-due' in sys.argv:
+        daily_if_due(all_jobs, seen)
+    elif daily_mode:
         run_daily(all_jobs, seen)
     else:
         seen = run_hourly(all_jobs, seen)

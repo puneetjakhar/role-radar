@@ -1,7 +1,8 @@
 name: Hourly Daytime Job Crawl + Notify
 
 # Times are UTC (GitHub cron has no DST). Calibrated for Amsterdam summer (CEST = UTC+2).
-# Hourly ~08:00-21:00 CEST plus one at 00:00 CEST (midnight). 14:00 CEST run also sends daily 24h summary.
+# Hourly ~08:00-21:00 CEST plus one at 00:00 CEST (midnight). Daily 24h summary: 20:30 Amsterdam
+# time, sent by whichever run is due (see the daily step), not by a fixed cron.
 # In winter (CET = UTC+1) local times shift one hour earlier.
 # Required GitHub Secrets:
 #   GMAIL_APP_PASSWORD  = Gmail App Password
@@ -13,9 +14,9 @@ name: Hourly Daytime Job Crawl + Notify
 
 on:
   schedule:
-    - cron: '19 6-11,13-19 * * *'  # hourly ~08:00-21:00 CEST, minus 14:00 (handled below), offset :19: new jobs email
+    - cron: '19 6-11,13-19 * * *'  # hourly ~08:00-21:00 CEST, minus 14:00 (separate line), offset :19: new jobs email
     - cron: '19 22 * * *'          # 00:00 CEST (Amsterdam midnight): new jobs email
-    - cron: '19 12 * * *'          # 14:00 CEST: new jobs email + daily 24h summary
+    - cron: '19 12 * * *'          # 14:00 CEST: new jobs email
   workflow_dispatch:
     inputs:
       daily:
@@ -104,11 +105,17 @@ jobs:
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
           DASHBOARD_URL: https://puneetjakhar.github.io/nl-jobs-dashboard/
 
-      - name: Send daily 24h summary (12:00 UTC = 14:00 CEST)
-        if: >
-          github.event.schedule == '19 12 * * *' ||
-          (github.event_name == 'workflow_dispatch' && github.event.inputs.daily == 'true')
-        run: python notify.py --daily
+      # Daily 24h summary at 20:30 Amsterdam time (DST-aware, see notify.py daily_if_due).
+      # Every run checks: the ~20:00 run waits until 20:30 and sends; if that run is missing,
+      # the next run that evening sends it. daily_sent.json stops a second send.
+      # Manual dispatch with daily=true sends immediately.
+      - name: Send daily 24h summary (20:30 Amsterdam time)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.daily }}" = "true" ]; then
+            python notify.py --daily
+          else
+            python notify.py --daily-if-due
+          fi
         env:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -137,7 +144,7 @@ jobs:
         run: |
           git config user.email "github-actions@github.com"
           git config user.name "GitHub Actions"
-          git add crawled_jobs.json linkedin_jobs.json job-search.html seen_jobs.json score_cache.json score_notes.json || true
+          git add crawled_jobs.json linkedin_jobs.json job-search.html seen_jobs.json score_cache.json score_notes.json daily_sent.json || true
           git diff --staged --quiet || git commit -m "chore: job data $(date -u +%Y-%m-%dT%H:%M)Z"
           git pull --no-rebase -X ours --no-edit origin main
           git push
