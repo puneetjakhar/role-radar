@@ -5013,5 +5013,100 @@
   "fit": "Relevant platform/cloud expertise and seniority",
   "gap": "Role leans towards DevOps, not backend software",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498606856": {
+  "fit": "Senior backend experience",
+  "gap": "Dutch only, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499241690": {
+  "fit": "Matches AI/ML interest and location",
+  "gap": "Full stack focus conflicts with backend preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4475014977": {
+  "fit": "Matches seniority and location.",
+  "gap": "Full stack, consultancy role, domain mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485224072": {
+  "fit": "Matches Rotterdam location preference",
+  "gap": "Requires Dutch, Angular/Frontend focus, Government",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496826466": {
+  "fit": "Strong overlap with platform engineering skills",
+  "gap": "Company size/tier and tech stack match unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4475080402": {
+  "fit": "Aligns with platform and AI interests",
+  "gap": "Dutch language required and DevOps focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4435689555": {
+  "fit": "Matches AI/ML interest and technical stack",
+  "gap": "Description is missing, potentially requires local language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497184796": {
+  "fit": "Matches technical profile and location.",
+  "gap": "Recruitment agency job, role details missing.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=09886f07d6159d74": {
+  "fit": "Strong AI/Engineering technical background alignment",
+  "gap": "Requires Dutch fluency and consultancy focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9c1f6cb7f9e8f26a": {
+  "fit": "Technical R&D context",
+  "gap": "Junior role, mechanical/industrial focus, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5df25c202b7cce49": {
+  "fit": "Matches AI/ML engineering interest and location",
+  "gap": "Computer vision specialization diverges from backend/platform expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0fe3d7e10875d656": {
+  "fit": "Matches AI/ML interest and location.",
+  "gap": "Requires Dutch, mechatronics expertise, wrong engineering domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3640ad4ba7839268": {
+  "fit": "Matches technical interest in AI and LLMs",
+  "gap": "Consulting focus vs core software engineering role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498689735": {
+  "fit": "Matches target role and location",
+  "gap": "Insufficient information, company not in preference list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499852719": {
+  "fit": "Relevant technical stack, local Amsterdam location",
+  "gap": "Founding Engineer implies potential scope/seniority mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=efec626f049fc04e": {
+  "fit": "Location match, some overlapping AI interest",
+  "gap": "Data Science role, management/leadership focus, consulting",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500005450": {
+  "fit": "Matches AI/ML skills and seniority level",
+  "gap": "Banking domain, potentially legacy tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499883110": {
+  "fit": "Right seniority level and location",
+  "gap": "Forward deployed role lacks clear technical fit",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496452879": {
+  "fit": "AI/ML interest matches, location ideal",
+  "gap": "Forward deployed roles often involve intense travel",
+  "by": "gemini-3.1-flash-lite"
  }
 }
