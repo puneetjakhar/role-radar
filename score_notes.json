@@ -3343,5 +3343,25 @@
   "fit": "AI/ML interest",
   "gap": "Research role, requires PhD",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b7b34ca9c4abd363": {
+  "fit": "Java backend experience",
+  "gap": "seniority, entry-level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b1bae14c4d6e5702": {
+  "fit": "Java backend, cloud-native",
+  "gap": "DevOps title, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487900913": {
+  "fit": "senior backend leadership",
+  "gap": "staff title, DXP focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8422c32f46eec51e": {
+  "fit": "none",
+  "gap": "front-end focus, Dutch required",
+  "by": "groq gpt-oss-120b"
  }
 }
