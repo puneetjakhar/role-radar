@@ -3848,5 +3848,150 @@
   "fit": "Strong alignment with Kubernetes and Platform skills",
   "gap": "Academic environment lacks target industry prestige",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5205ea94d0c83c83": {
+  "fit": "Senior backend, Java/C#, finance experience",
+  "gap": "C# primary focus, not main language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=60c219b83ecd4214": {
+  "fit": "Matches AI interest and hardware-software integration.",
+  "gap": "Junior-focused, Dutch language, wrong tech stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d639340fcf3a0a6f": {
+  "fit": "Matches location and cloud infrastructure exposure",
+  "gap": "Wrong role, requires Dutch, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=90a978e461d5a1b8": {
+  "fit": "Fintech AI backend role in Netherlands",
+  "gap": "Primary stack C# rather than Java",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497403481": {
+  "fit": "cloud, Kubernetes, Docker",
+  "gap": "not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496488079": {
+  "fit": "Relevant technical stack, location match.",
+  "gap": "Role too operations-focused, missing senior engineering depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=898285e841cdf419": {
+  "fit": "none",
+  "gap": "wrong role seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=27fe57264c53100a": {
+  "fit": "C# backend, AI, finance",
+  "gap": "Primary Java, lead title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4483556694": {
+  "fit": "Matches AI platform and senior engineer goals",
+  "gap": "Located in Eindhoven, possibly outside remote range",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496462519": {
+  "fit": "Strong platform engineering and Kubernetes alignment",
+  "gap": "Consultancy role, less focus on product engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499267440": {
+  "fit": "Matches AI/Platform engineering role and expertise.",
+  "gap": "Recruitment agency role; potentially unstable contract.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4447001677": {
+  "fit": "Matches Platform Engineering and stack expertise",
+  "gap": "Dutch language fluency usually required at InfoSupport",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495514567": {
+  "fit": "Matches platform engineering and tech stack expertise.",
+  "gap": "Company size and location may lack impact.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497684477": {
+  "fit": "Fits platform engineering, AI infrastructure, and banking",
+  "gap": "Description missing, exact stack and sponsorship unconfirmed",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4487917818": {
+  "fit": "Matches expertise in platform engineering and stack",
+  "gap": "Enschede location far from Rotterdam",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496671917": {
+  "fit": "Matches technical profile and AI focus.",
+  "gap": "Consultancy roles often require Dutch language skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4486857782": {
+  "fit": "Matches senior level and platform engineering role",
+  "gap": "Consultancy model, potential lack of visa support",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496723142": {
+  "fit": "Matches Senior Platform Engineer career goals",
+  "gap": "Company is not a preferred tier employer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495186657": {
+  "fit": "Matches location and platform engineering skills",
+  "gap": "DevOps title, less focus on backend development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497634269": {
+  "fit": "Alignment with cloud and platform engineering skills",
+  "gap": "Title mismatch, service-oriented culture, lack of seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495187853": {
+  "fit": "Matches platform engineering background and location",
+  "gap": "Conclusion is local consultancy, often requires Dutch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=096cbad34cc6a46e": {
+  "fit": "Platform engineering ambition aligns with expertise.",
+  "gap": "Heavy legacy Windows/VMware focus, low tech match.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9d7ac043d0411e80": {
+  "fit": "Located in Rotterdam",
+  "gap": "Medior SysAdmin role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494825711": {
+  "fit": "Matches cloud/infrastructure/DevOps skill set",
+  "gap": "Role is DevOps, not Software Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a0cf1f6ce7826e85": {
+  "fit": "Based in Netherlands, utilizes AI-enabled systems.",
+  "gap": "Role is implementation/config, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498460351": {
+  "fit": "Right seniority and cloud engineering focus",
+  "gap": "Company lacks strong technical profile reputation",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496474867": {
+  "fit": "Matches Senior title, cloud/platform expertise.",
+  "gap": "EIFFEL is consulting; prefers product engineering roles.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496488359": {
+  "fit": "Senior engineering role, relevant tech stack",
+  "gap": "Consultancy role, lacks detail, potential Dutch req",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4447009261": {
+  "fit": "Netherlands-based, relevant cloud and platform skills",
+  "gap": "Managed services focus, potential career pivot",
+  "by": "gemini-3.1-flash-lite"
  }
 }
