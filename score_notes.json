@@ -3273,5 +3273,45 @@
   "fit": "AI role match in local Amsterdam area",
   "gap": "Missing job description details and unknown visa support",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499221828": {
+  "fit": "none",
+  "gap": "wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Leidseveer-50/DevOps-Engineer-C-Squad-Alpha_JR_00148611-1": {
+  "fit": "DevOps experience aligns loosely",
+  "gap": "Not backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498438963": {
+  "fit": "C# Azure backend",
+  "gap": "Wrong language, fullstack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498463264": {
+  "fit": "none",
+  "gap": ".NET stack, fullstack focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498485196": {
+  "fit": "none",
+  "gap": "wrong tech stack, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496490097": {
+  "fit": "some DevOps, unclear tech",
+  "gap": "lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499274406": {
+  "fit": "some cloud/devops experience",
+  "gap": "not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4346515250": {
+  "fit": "none",
+  "gap": "wrong domain, senior title",
+  "by": "groq gpt-oss-120b"
  }
 }
