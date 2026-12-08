@@ -5443,5 +5443,20 @@
   "fit": "Right location and seniority level",
   "gap": "Data engineering role outside primary expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496813532": {
+  "fit": "AI/ML, Java background",
+  "gap": "Mid-level, JavaScript focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498625057": {
+  "fit": "none",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498153212": {
+  "fit": "Backend experience",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
  }
 }
