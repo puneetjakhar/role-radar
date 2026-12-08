@@ -4418,5 +4418,40 @@
   "fit": "Matches AI/ML skill set and location",
   "gap": "Startup stability, unclear tech stack requirements",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c53b624fb6802010": {
+  "fit": "none",
+  "gap": "different tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498682529": {
+  "fit": "Software engineering lead in the Netherlands",
+  "gap": "Lead title likely requires management or Dutch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498698001": {
+  "fit": "Java Software Engineer role in Netherlands",
+  "gap": "Missing job description details and unknown visa support",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4494887187": {
+  "fit": "Matches technical stack and location preference",
+  "gap": "Consultancy model, potential Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490105391": {
+  "fit": "Matches platform, cloud, and AI skills.",
+  "gap": "Company size, potential consulting nature.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489792930": {
+  "fit": "Platform engineering role matching cloud DevOps background",
+  "gap": "Missing description and potential Dutch language requirements",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=3df7c6fcea843a70": {
+  "fit": "Matches cloud/infrastructure domain interests.",
+  "gap": "Too junior; system admin role, not engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
