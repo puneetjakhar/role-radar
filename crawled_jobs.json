@@ -1192,6 +1192,19 @@
     "last_seen": "2026-12-09"
   },
   {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Software System Architect, AI Factory Management",
+    "location": "Netherlands, Remote",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-05-28",
+    "last_seen": "2026-12-09"
+  },
+  {
     "company": "Datadog Netherlands B.V.",
     "job_title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
     "location": "Denmark, Remote; Sweden, Remote; The Netherlands, Remote; United Kingdom, Remote",
@@ -1455,6 +1468,34 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-10-13",
+    "last_seen": "2026-12-09"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "VP Americas SRE Lead - Global Banking & Markets\nNew York\u00b7United States\n\u00b7Vice President",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/180981",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "Platform Engineer, Global Banking & Markets, Electronic Trading\nNew York\u00b7United States\n\u00b7Associate",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/180700",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-08-17",
     "last_seen": "2026-12-09"
   },
   {
@@ -2005,36 +2046,6 @@
     "stale": true
   },
   {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "VP Americas SRE Lead - Global Banking & Markets\nNew York\u00b7United States\n\u00b7Vice President",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/180981",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
-    "stale": true
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Platform Engineer, Global Banking & Markets, Electronic Trading\nNew York\u00b7United States\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/180700",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-08-17",
-    "last_seen": "2026-12-09",
-    "stale": true
-  },
-  {
     "company": "Rabobank Nederland",
     "job_title": "Tech Lead Consumer Data",
     "location": "Utrecht Croeselaan 18",
@@ -2371,20 +2382,6 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-09-23",
-    "last_seen": "2026-12-09",
-    "stale": true
-  },
-  {
-    "company": "NVIDIA Netherlands B.V.",
-    "job_title": "Senior Software System Architect, AI Factory Management",
-    "location": "Netherlands, Remote",
-    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-    "job_url": "https://nvidia.wd5.myworkdayjobs.com/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-05-28",
     "last_seen": "2026-12-09",
     "stale": true
   },
