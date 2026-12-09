@@ -5683,5 +5683,15 @@
   "fit": "Uses Databricks platform, analytics-focused.",
   "gap": "Business analyst role, not software engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497924239": {
+  "fit": "Azure cloud experience",
+  "gap": "Junior level, not senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497923250": {
+  "fit": "cloud, Java, backend",
+  "gap": "junior level",
+  "by": "groq gpt-oss-120b"
  }
 }
