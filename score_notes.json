@@ -5628,5 +5628,35 @@
   "fit": "generic engineering role",
   "gap": "unclear stack, seniority mismatch",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9fce98864d0e957a": {
+  "fit": "some tech curiosity",
+  "gap": "lacks Java focus, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499834014": {
+  "fit": "none",
+  "gap": "Data Scientist, not engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498205889": {
+  "fit": "AI/ML senior role",
+  "gap": "limited backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495769909": {
+  "fit": "AI/ML focus, senior experience",
+  "gap": "stack details unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496476195": {
+  "fit": "DevOps, cloud experience",
+  "gap": "Not backend, senior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491401842": {
+  "fit": "AI/ML focus, backend experience",
+  "gap": "non‑preferred company, unknown visa sponsorship",
+  "by": "groq gpt-oss-120b"
  }
 }
