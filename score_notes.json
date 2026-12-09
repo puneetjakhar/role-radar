@@ -5803,5 +5803,130 @@
   "fit": "Backend Java experience",
   "gap": "Senior level, location, unclear role",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497948250": {
+  "fit": "Java backend senior role",
+  "gap": "limited description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=af3abb33aeebd97c": {
+  "fit": "Technical role in the Netherlands",
+  "gap": "Role is Medior, .NET focused, Dutch language assumed",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500236859": {
+  "fit": "Matches engineering seniority and AI/ML interest.",
+  "gap": "Domain mismatch; lacks specialized computer vision experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=eb83bd3b86a38de0": {
+  "fit": "Uses C# and AI tooling",
+  "gap": "Junior level role and Dutch language description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500233977": {
+  "fit": "Python background and Netherlands location",
+  "gap": "Data Science ML focus rather than backend engineering",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4342826470": {
+  "fit": "Senior backend experience",
+  "gap": "Unclear role, visa unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496458507": {
+  "fit": "Technical role in Netherlands with relevant skillset",
+  "gap": "Forward deployed requires high client interaction",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4481416355": {
+  "fit": "Fintech domain, relevant location, strong background",
+  "gap": "Solutions Engineer role is not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.booking.com/booking/jobs/30234": {
+  "fit": "Target company, ideal role, Netherlands location",
+  "gap": "Missing job description to confirm stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4493987949": {
+  "fit": "Location match",
+  "gap": "Insufficient job description, potential scope mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480679880": {
+  "fit": "Senior engineering background",
+  "gap": "Requires Russian, customer support focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498167742": {
+  "fit": "Matches AI skills and senior engineering level.",
+  "gap": "Role is client-facing/solutions, not backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480693538": {
+  "fit": "Senior engineer role in AI and Finance domain",
+  "gap": "Consulting focus and missing specific tech details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498248915": {
+  "fit": "Matches AI/ML focus and Senior level expectation",
+  "gap": "Cybersecurity domain is new to candidate",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495769908": {
+  "fit": "AI/ML focus, senior level",
+  "gap": "Unclear stack, seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497515791": {
+  "fit": "AI solution focus matches Puneet AI interest",
+  "gap": "Missing description and specific technical stack details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495708403": {
+  "fit": "Senior technical role in Netherlands",
+  "gap": "Hardware/HPC focus mismatches software backend experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498123715": {
+  "fit": "AI/ML focus aligns with interest",
+  "gap": "Junior title is below seniority requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498182176": {
+  "fit": "Not backend senior role",
+  "gap": "Focuses on solutions engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495781376": {
+  "fit": "Data & AI domain based in Netherlands",
+  "gap": "Missing description, non-standard FDE role, location mismatch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4487005780": {
+  "fit": "Senior technical role in Netherlands",
+  "gap": "Adesso is consulting; role is client-facing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497331698": {
+  "fit": "None",
+  "gap": "Wrong role type, language requirement mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495709118": {
+  "fit": "none",
+  "gap": "Lithuanian language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489489958": {
+  "fit": "Tech-adjacent role in the Netherlands",
+  "gap": "Solutions Engineering is not core software development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495411135": {
+  "fit": "AI/ML focus aligns with interests",
+  "gap": "Too junior; requires senior/staff level",
+  "by": "gemini-3.1-flash-lite"
  }
 }

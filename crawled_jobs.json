@@ -657,6 +657,19 @@
   },
   {
     "company": "Booking.com B.V.",
+    "job_title": "Senior Software Engineer I",
+    "location": "Amsterdam, Netherlands",
+    "careers_url": "https://jobs.booking.com/booking/jobs?location=Netherlands&woe=12&regionCode=NL&stretchUnit=MILES&stretch=25&categories=Engineering",
+    "job_url": "https://jobs.booking.com/booking/jobs/30234",
+    "visa_support": null,
+    "relocation_support": true,
+    "date_posted": "2026-12-09",
+    "notes": "Via iCIMS/Jibe API.",
+    "first_seen": "2026-10-02",
+    "last_seen": "2026-12-09"
+  },
+  {
+    "company": "Booking.com B.V.",
     "job_title": "Full Stack Software Engineer I",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://jobs.booking.com/booking/jobs?location=Netherlands&woe=12&regionCode=NL&stretchUnit=MILES&stretch=25&categories=Engineering",
