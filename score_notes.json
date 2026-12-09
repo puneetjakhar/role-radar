@@ -6578,5 +6578,140 @@
   "fit": "Matches AI/ML interest and location.",
   "gap": "Company not listed; unclear seniority/stack match.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=990adcdd2d5f328d": {
+  "fit": "Backend Java experience",
+  "gap": "Go language, different domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499382150": {
+  "fit": "Matches senior role, location, and seniority level.",
+  "gap": "Elsevier not on preferred company list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1c77753169720279": {
+  "fit": "None",
+  "gap": "Wrong function, engineering field, and language requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499370708": {
+  "fit": "Platform engineering skills match well",
+  "gap": "Dutch language likely required for state company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bd1998b4b84f7049": {
+  "fit": "Senior role, cloud automation",
+  "gap": "Lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497998192": {
+  "fit": "Platform engineering matches technical background",
+  "gap": "Orange Quarter is a recruitment agency, not employer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8b04303e8a615915": {
+  "fit": "Senior backend/cloud platform match",
+  "gap": "Limited AI/ML focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=725046ea6f1f8316": {
+  "fit": "AI/LLM interest overlaps with existing skillset",
+  "gap": "Requires Dutch language, junior seniority, suboptimal role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496287495": {
+  "fit": "Backend Java role",
+  "gap": "Potential Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495593761": {
+  "fit": "Matches technical stack and location preference.",
+  "gap": "Role is too junior for candidate's seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4383939093": {
+  "fit": "Relevant stack, strong domain expertise matches",
+  "gap": "Title is SRE, focus shift from development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490821197": {
+  "fit": "Matches ML/Ops and location requirements.",
+  "gap": "Government jobs usually require Dutch citizenship/fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498135578": {
+  "fit": "AI/ML interest",
+  "gap": "Backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489439249": {
+  "fit": "Matches target AI/ML engineering role preference",
+  "gap": "Missing job details, company reputation unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4481265081": {
+  "fit": "Relevant fintech domain and location match",
+  "gap": "Title is too junior; role is pre-sales",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494526404": {
+  "fit": "Matches seniority, location, and primary tech stack.",
+  "gap": "Company lacks prestige and specific tech scale.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497327446": {
+  "fit": "Matches AI/ML interest and senior engineering profile",
+  "gap": "Traditional corporate environment, potentially limited tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480966832": {
+  "fit": "Matches cloud engineering and platform stack",
+  "gap": "Itility is consultancy; potential cultural mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495171966": {
+  "fit": "Good match for platform engineering seniority",
+  "gap": "Company not in preferred tier",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492189491": {
+  "fit": "Matches location and cloud expertise.",
+  "gap": "Targeting young professionals; role is too junior.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487931208": {
+  "fit": "none",
+  "gap": "Staff title, agency recruiter, no stack match",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496709214": {
+  "fit": "Matches AI/ML skills and seniority level.",
+  "gap": "Unknown company stability, startup nature.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496278495": {
+  "fit": "Matches technical AI/ML engineering skillset",
+  "gap": "Description is missing, company scope unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496618836": {
+  "fit": "Relevant cloud and DevOps stack experience",
+  "gap": "DevOps role, not backend software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495790934": {
+  "fit": "Matches Senior Platform Engineer experience and location.",
+  "gap": "Recruiter role, OpenShift specific, platform niche.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496296057": {
+  "fit": "Matches target Platform Engineer role in Netherlands",
+  "gap": "Company not in preferred list, low visibility",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499262908": {
+  "fit": "Matches platform engineering skillset and location.",
+  "gap": "Role too narrow; likely lacks scale/tech scope.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
