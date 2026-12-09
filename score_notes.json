@@ -6438,5 +6438,145 @@
   "fit": "Platform engineering role exists",
   "gap": "Low-code/Mendix is not his tech stack",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_054151/Platform-Engineer": {
+  "fit": "Senior platform role, Java/backend",
+  "gap": "no description, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7ca34a86bd0a77bf": {
+  "fit": "No alignment with software engineering career path.",
+  "gap": "Requires Dutch, PLC skills, not a fit.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9054884153f68497": {
+  "fit": "Netherlands-based, relevant cloud stack",
+  "gap": "Role is Data/BI, not Backend Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=37ce04cce783bcda": {
+  "fit": "Software engineer role",
+  "gap": "Frontend role, Dutch culture/language requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500296678": {
+  "fit": "some infrastructure experience",
+  "gap": "wrong role, limited stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499353426": {
+  "fit": "Matches Platform Engineering and cloud expertise",
+  "gap": "Consultancy role; not a direct product company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497980525": {
+  "fit": "Java backend experience",
+  "gap": "Fullstack role, frontend required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0d8aec1897c359a4": {
+  "fit": "Strong AI/LLM stack and cloud alignment",
+  "gap": "Role is Data Science, not Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.brunel.net/en/jobs/data-engineer-pr-309032": {
+  "fit": "Netherlands based, senior role relevance",
+  "gap": "Data engineering focus, lacks software engineering alignment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6c527e8827603b06": {
+  "fit": "Technical cloud infrastructure alignment",
+  "gap": "Dutch language required; security focus mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4467722154": {
+  "fit": "DevOps, cloud, Kubernetes",
+  "gap": "Not backend focus, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fae64a4a162ed1f0": {
+  "fit": "Based in Netherlands, tech-adjacent role.",
+  "gap": "Junior-mid level, focus on IT infrastructure support.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488958189": {
+  "fit": "Right location and seniority level",
+  "gap": "Consulting focus, low-code platform alignment mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490298727": {
+  "fit": "AI/ML focus, Java experience",
+  "gap": "Limited backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494871752": {
+  "fit": "Matches seniority, fintech domain, and location.",
+  "gap": "ML focus requires heavy Python/AI expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488244361": {
+  "fit": "AI/ML skills align with background.",
+  "gap": "Lead title implies management/leadership beyond target scope.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4437296052": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494861866": {
+  "fit": "Matches technical focus on automation and AI",
+  "gap": "Company size and role scope unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496640310": {
+  "fit": "Matches AI/ML interest and senior level",
+  "gap": "Company size/tier is unclear and less prestigious",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496775623": {
+  "fit": "Matches cloud, Kubernetes, and DevOps skillset.",
+  "gap": "DevOps role differs from target backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496649030": {
+  "fit": "Cloud, Kubernetes experience",
+  "gap": "Not senior backend role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494872755": {
+  "fit": "Cloud and platform skills align well",
+  "gap": "Consultancy role, not a core backend focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496614908": {
+  "fit": "Matches target role and location",
+  "gap": "Consultancy firm, potentially requires Dutch language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496757551": {
+  "fit": "AI/ML interest, backend experience",
+  "gap": "lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497188695": {
+  "fit": "Strong AI/ML and cloud stack match",
+  "gap": "Consulting role, less product-focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494888152": {
+  "fit": "Matches Java stack and location requirements.",
+  "gap": "Consultancy role, lacks engineering depth/target company prestige.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494870508": {
+  "fit": "AI/ML, Java experience",
+  "gap": "Lead title, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496629112": {
+  "fit": "Matches AI/ML interest and location.",
+  "gap": "Company not listed; unclear seniority/stack match.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
