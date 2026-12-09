@@ -5558,5 +5558,35 @@
   "fit": "Senior role, Netherlands location",
   "gap": "Unclear tech stack, role description",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=590bb6583f354d44": {
+  "fit": "Senior backend engineering",
+  "gap": "TypeScript stack, possible Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=64b1825d9b9e1dd5": {
+  "fit": "Python backend, AI focus",
+  "gap": "Senior level, medior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489653043": {
+  "fit": "Python, Kubernetes, senior level",
+  "gap": "Missing Java, Golang mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499868723": {
+  "fit": "Cloud, Kubernetes, Docker experience",
+  "gap": "Not backend engineering focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4455537980": {
+  "fit": "cloud/devops experience",
+  "gap": "lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499231534": {
+  "fit": "cloud/devops experience",
+  "gap": "not backend focus",
+  "by": "groq gpt-oss-120b"
  }
 }
