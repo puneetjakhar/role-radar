@@ -6293,5 +6293,150 @@
   "fit": "none",
   "gap": "different domain, non-software",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500293458": {
+  "fit": "Senior Java backend role",
+  "gap": "limited job description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=873fb9a84bd2a603": {
+  "fit": "Strong tech stack and domain relevance.",
+  "gap": "Role is too senior (Staff level).",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500261134": {
+  "fit": "Matches senior backend role and location",
+  "gap": "Smaller company, less specialized tech stack relevance",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499358413": {
+  "fit": "Senior Backend role in Amsterdam targeting domain infrastructure",
+  "gap": "Missing job description details to confirm stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=a8774f49ae81a5f6": {
+  "fit": "Java/Kotlin backend senior role",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4484056416": {
+  "fit": "Matches location and seniority level only.",
+  "gap": "Purely frontend/React role; not backend/platform.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d10c3a16a104ea76": {
+  "fit": "Matches technical focus on AI engineering",
+  "gap": "Dutch language required and non-tech-focused domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0fcd94de9b07320f": {
+  "fit": "Platform/CI/CD focus aligns with experience.",
+  "gap": "Title is DevOps, domain is industrial engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497974459": {
+  "fit": "DevOps focus, cloud experience",
+  "gap": "Not backend engineering, senior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497983153": {
+  "fit": "Leverages DevOps and cloud skills",
+  "gap": "Title/focus mismatch, vague job details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497965131": {
+  "fit": "Matches AI/ML platform engineer role type",
+  "gap": "Likely requires Dutch fluency, limited scale company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497982015": {
+  "fit": "Java engineer role in the Netherlands",
+  "gap": "Full stack focus and missing job description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4465783395": {
+  "fit": "Java, cloud, DevOps match",
+  "gap": "limited domain info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4433159973": {
+  "fit": "Matches primary Java stack and location",
+  "gap": "Consultancy role, lacks clear seniority/project scope",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=05649f9750895a67": {
+  "fit": "Software engineering background",
+  "gap": "Requires Embedded C++ and GUI development",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=f367568e3687b82f": {
+  "fit": "Matches domain interest in finance sector.",
+  "gap": "Wrong seniority, job function, and language requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ca2a97d19e9b05a8": {
+  "fit": "none",
+  "gap": "Hardware engineering role, wrong field entirely.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491160629": {
+  "fit": "Matches platform engineering and seniority level",
+  "gap": "Retail domain and potential Dutch language preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4458221746": {
+  "fit": "Matches AI interest and engineering seniority.",
+  "gap": "Recruitment agency, vague description, AI focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=af11c7c5f8e375af": {
+  "fit": "Matches interest in AI/ML and pipelines",
+  "gap": "Data engineering focus, likely Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1398cddae6546f1e": {
+  "fit": "Technical data skills are utilized",
+  "gap": "Marketing focused, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491196036": {
+  "fit": "Senior engineering role in the Netherlands",
+  "gap": "HPC domain shift, lacks specific infrastructure stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497962156": {
+  "fit": "Matches platform engineering experience and stack.",
+  "gap": "SRE focus is different from backend software.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4437555163": {
+  "fit": "Matches technical stack and location preference",
+  "gap": "DevOps focus diverges from target software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491160368": {
+  "fit": "Located in Amsterdam",
+  "gap": "Requires German, Solutions Engineering not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498469546": {
+  "fit": "Matches senior engineering level and location.",
+  "gap": "Forward deployed is consultative, not backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497111982": {
+  "fit": "Matches location and AI/ML engineering interest",
+  "gap": "Founding engineer usually implies excessive ambiguity",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494885235": {
+  "fit": "Matches platform engineering skillset and seniority",
+  "gap": "Consultancy role often requires Dutch fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494873518": {
+  "fit": "Platform engineering role exists",
+  "gap": "Low-code/Mendix is not his tech stack",
+  "by": "gemini-3.1-flash-lite"
  }
 }
