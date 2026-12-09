@@ -5503,5 +5503,60 @@
   "fit": "Data engineering focus",
   "gap": "Requires Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499082207": {
+  "fit": "AI/ML integration experience",
+  "gap": "GenAI focus, unclear backend match",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9fcee4bf941613a0": {
+  "fit": "Matches technical experience and location preference.",
+  "gap": "Requires Dutch fluency; Data Analyst role is misaligned.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f00870ed26d50ea9": {
+  "fit": "none",
+  "gap": "support role, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b8363acc1ce9151c": {
+  "fit": "none",
+  "gap": "different domain, engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a2a99c46a976cf42": {
+  "fit": "none",
+  "gap": "leadership focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498096445": {
+  "fit": "AI/ML backend experience",
+  "gap": "senior level unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497628690": {
+  "fit": "AI/ML focus, Java/Python background",
+  "gap": "company unknown, limited details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498180891": {
+  "fit": "banking domain, Azure, cloud",
+  "gap": "MLOps focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498556996": {
+  "fit": "ML integration",
+  "gap": "Mechatronics, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495786101": {
+  "fit": "AI/ML focus",
+  "gap": "seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498145257": {
+  "fit": "Senior role, Netherlands location",
+  "gap": "Unclear tech stack, role description",
+  "by": "groq gpt-oss-120b"
  }
 }
