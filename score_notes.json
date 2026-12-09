@@ -6113,5 +6113,110 @@
   "fit": "Backend platform engineering, Java, cloud",
   "gap": "Company tier, limited info",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b4c45976f80f251c": {
+  "fit": "AI Platform Engineer matching AI interest",
+  "gap": "Dutch language required throughout description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=3780631d7cfd6743": {
+  "fit": "AI/Automation focus aligns with skill set",
+  "gap": "Dutch fluency required, too small/non-tech focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491171334": {
+  "fit": "Platform, cloud, Kubernetes experience",
+  "gap": "Company not top-tier",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491758792": {
+  "fit": "Software engineer role in Netherlands location",
+  "gap": "Full stack focus and missing description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4360995073": {
+  "fit": "Matches AI/ML interest and senior engineering level.",
+  "gap": "Company is not on preferred list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498625057": {
+  "fit": "none",
+  "gap": "Dutch language required, fullstack role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497618935": {
+  "fit": "AI/ML interest",
+  "gap": "mobile focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490697540": {
+  "fit": "Matches AI engineering interest and location",
+  "gap": "Title/focus leans more research than engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4463235672": {
+  "fit": "Matches AI skills and local location preference.",
+  "gap": "AI Solutions role is less backend focused.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496813532": {
+  "fit": "Matches interest in AI/Agentic systems.",
+  "gap": "Medior level, incorrect primary tech stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493639950": {
+  "fit": "some backend relevance",
+  "gap": "role mismatch, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4475067944": {
+  "fit": "Matches AI/ML interest and technical stack",
+  "gap": "Consultancy role, potentially lacks product-focused engineering depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490901360": {
+  "fit": "AI domain interest in Amsterdam location",
+  "gap": "Principal title, Data Science focus not engineering",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498189847": {
+  "fit": "software engineering",
+  "gap": "domain mismatch, research focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498153212": {
+  "fit": "Software engineering role title",
+  "gap": "Dutch language likely required, not senior level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496457560": {
+  "fit": "Matches AI/ML interest and location",
+  "gap": "Product focus may differ from backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497409145": {
+  "fit": "none",
+  "gap": "C, embedded, automotive",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496804280": {
+  "fit": "Netherlands location matches",
+  "gap": "Role is QA/Testing focused, not development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495757273": {
+  "fit": "Located in the Netherlands",
+  "gap": "Wrong stack, wrong seniority, PHP not preferred",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496803340": {
+  "fit": "none",
+  "gap": "automation focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499887616": {
+  "fit": "Senior engineering role, relevant tech stack match",
+  "gap": "Shift towards Ops/DevOps over pure backend engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
