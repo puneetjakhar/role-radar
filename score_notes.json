@@ -6028,5 +6028,90 @@
   "fit": "Backend experience",
   "gap": "Visa sponsorship unclear",
   "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vanlanschotkempen.com/en-nl/vacancies/full-stack-software-engineer---,-d-,net-and-angular": {
+  "fit": "Java backend experience",
+  "gap": "Requires .NET, Angular, Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500245591": {
+  "fit": "Netherlands location",
+  "gap": "Wrong primary language, role, and stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497951308": {
+  "fit": "Java developer role based in Netherlands",
+  "gap": "Full stack title, missing description and stack details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500271018": {
+  "fit": "Matches backend/core software engineering focus",
+  "gap": "Undefined role, potentially small local agency/consultancy",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f76c4a7bd0d5498c": {
+  "fit": "AWS, cloud, Java experience",
+  "gap": "Backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500249856": {
+  "fit": "Matches platform engineering skills and location.",
+  "gap": "Company size and role scope unclear.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500264237": {
+  "fit": "Right role level and relevant tech stack",
+  "gap": "Harnham is a recruiter, not the employer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500262058": {
+  "fit": "Matches AI/ML skills and engineering seniority",
+  "gap": "Company size and role scope unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500254109": {
+  "fit": "Matches Java and Python backend developer skills",
+  "gap": "IAM focus, sparse description, unknown visa support",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4491178633": {
+  "fit": "Java backend at Adyen",
+  "gap": "Senior title mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491193060": {
+  "fit": "Software engineer role in the Netherlands",
+  "gap": "R&D embedded focus, missing description, location",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4464790928": {
+  "fit": "Software engineering background",
+  "gap": "Tooling focus, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499339077": {
+  "fit": "Senior backend Java, cloud, Kafka match",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/28789": {
+  "fit": "Target company, ML engineering role, Netherlands location",
+  "gap": "No description, potential data science vs engineering focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4314617996": {
+  "fit": "Senior backend experience",
+  "gap": "Potential seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8e1f07d220bfabc4": {
+  "fit": "none",
+  "gap": "stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4471924391": {
+  "fit": "Backend platform engineering, Java, cloud",
+  "gap": "Company tier, limited info",
+  "by": "groq gpt-oss-120b"
  }
 }
