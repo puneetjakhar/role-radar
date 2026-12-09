@@ -5698,5 +5698,110 @@
   "fit": "backend experience",
   "gap": "junior level, no visa info",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499323408": {
+  "fit": "Java backend role matches core technical stack",
+  "gap": "Description missing, location requires commute, recruiter posting",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497929115": {
+  "fit": "Backend Java senior role",
+  "gap": "Location, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499335035": {
+  "fit": "Senior Backend role in Netherlands",
+  "gap": "Go primary language and missing description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=27b092a85d63e70c": {
+  "fit": "Uses Databricks, Python, SQL, and CI/CD",
+  "gap": "Dutch language description, analytics/data focus, non-backend",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4491050707": {
+  "fit": "Backend Java role, good location",
+  "gap": "Unclear tech stack, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=3e4b283be225d33b": {
+  "fit": "Backend Java focus",
+  "gap": "Microsoft workplace, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=44c14205961f08b7": {
+  "fit": "Netherlands location and data AI innovation focus",
+  "gap": "Research role focus rather than backend platform engineering",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=1c9ca76794303e21": {
+  "fit": "Data pipeline and cloud infrastructure overlap",
+  "gap": "Dutch language listing and data engineering focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499890074": {
+  "fit": "Data engineering, Rotterdam",
+  "gap": "Not backend Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499302969": {
+  "fit": "Senior engineering role in Netherlands with AI focus",
+  "gap": "Deep learning hardware focus vs backend system expertise",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498179205": {
+  "fit": "AI Engineer title matches interest",
+  "gap": "Missing description and non-tech location",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4476198850": {
+  "fit": "Data platform, backend experience",
+  "gap": "Consulting/training focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497921304": {
+  "fit": "AI and data engineering aligns with skills",
+  "gap": "Consulting context and missing job description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4494000055": {
+  "fit": "Software Engineer II matching tech stack and location",
+  "gap": "Missing job description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4489026179": {
+  "fit": "Location match in Rotterdam",
+  "gap": "Staff level, full-stack, missing job details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499865926": {
+  "fit": "senior backend experience",
+  "gap": "role unclear, possible non-Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492420787": {
+  "fit": "Data platform engineering fits backend distributed background",
+  "gap": "Missing description, data platform focus may skew non-Java",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4493910425": {
+  "fit": "none",
+  "gap": "hardware/field focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498569035": {
+  "fit": "none",
+  "gap": "seniority too low",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490043221": {
+  "fit": "Software engineering role in Netherlands",
+  "gap": "Recruitment agency post with no job description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4488549233": {
+  "fit": "Backend Java experience",
+  "gap": "Senior level, location, unclear role",
+  "by": "groq gpt-oss-120b"
  }
 }
