@@ -6218,5 +6218,50 @@
   "fit": "Senior engineering role, relevant tech stack match",
   "gap": "Shift towards Ops/DevOps over pure backend engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=094d9e07a74d73c1": {
+  "fit": "Java backend, cloud, Kubernetes",
+  "gap": "Go focus, less Java experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ced89fd1bdd1485e": {
+  "fit": "Backend ops experience",
+  "gap": "Stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500270522": {
+  "fit": "cloud/Kubernetes experience",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499337907": {
+  "fit": "Matches technical stack and location",
+  "gap": "Staff title exceeds seniority preferences",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499287307": {
+  "fit": "Backend Java microservices, cloud experience",
+  "gap": "Not senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497932861": {
+  "fit": "Cloud experience, Java background",
+  "gap": "Not backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500253734": {
+  "fit": "Platform role, Java likely",
+  "gap": "Unclear tech stack, visa unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500265704": {
+  "fit": "AI/ML focus, senior level",
+  "gap": "Limited AI engineering experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499340722": {
+  "fit": "AI/ML stack",
+  "gap": "Data Scientist, Dutch required",
+  "by": "groq gpt-oss-120b"
  }
 }
