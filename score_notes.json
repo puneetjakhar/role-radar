@@ -5488,5 +5488,20 @@
   "fit": "Python proficiency and local location.",
   "gap": "Role is configuration focused, not software engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4477136099": {
+  "fit": "AI/ML integration experience",
+  "gap": "Limited AI focus, backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e7a2385230c065b3": {
+  "fit": "Linux/Docker experience",
+  "gap": "Domain mismatch, support focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=18a987efe4f83301": {
+  "fit": "Data engineering focus",
+  "gap": "Requires Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
