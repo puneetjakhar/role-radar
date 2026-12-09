@@ -5663,5 +5663,20 @@
   "fit": "none",
   "gap": "requires Dutch, .NET focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4476290576": {
+  "fit": "Backend microservices experience",
+  "gap": ".NET focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499892348": {
+  "fit": "AWS cloud, backend experience",
+  "gap": "Not primary Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497615778": {
+  "fit": "Matches platform engineering and cloud stack",
+  "gap": "Public sector, likely slow process, bureaucratic",
+  "by": "gemini-3.1-flash-lite"
  }
 }
