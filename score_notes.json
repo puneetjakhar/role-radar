@@ -5678,5 +5678,10 @@
   "fit": "Matches platform engineering and cloud stack",
   "gap": "Public sector, likely slow process, bureaucratic",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fe869d67f82b02cf": {
+  "fit": "Uses Databricks platform, analytics-focused.",
+  "gap": "Business analyst role, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
