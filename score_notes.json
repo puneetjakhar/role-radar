@@ -7608,5 +7608,110 @@
   "fit": "Matches technical stack and location",
   "gap": "Role is DevOps, lacks software engineering focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499365979": {
+  "fit": "Cloud, Java experience",
+  "gap": "Limited backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=29933bac66214e38": {
+  "fit": "None",
+  "gap": "Wrong role, requires Finnish, sales focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496328931": {
+  "fit": "Matches DevOps and cloud skill set",
+  "gap": "Dutch language required; government role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b86a81370b2a6f85": {
+  "fit": "none",
+  "gap": "wrong domain, junior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4460949923": {
+  "fit": "Strong Java and stack alignment",
+  "gap": "Role appears junior for 8 YOE",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496355902": {
+  "fit": "Matches senior backend role and location",
+  "gap": "Domain mismatch; high-tech systems vs software platforms",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497168339": {
+  "fit": "Java senior backend",
+  "gap": "lower tier company",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4446728223": {
+  "fit": "Matches location, cloud stack, and seniority level.",
+  "gap": "Role focus is operations-heavy, not backend development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480944922": {
+  "fit": "Strong match for platform engineering and Kubernetes",
+  "gap": "Heavy focus on managed services might differ",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496341901": {
+  "fit": "Azure cloud, Java experience",
+  "gap": "Not senior, vague backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496344787": {
+  "fit": "Matches AI/ML Platform Engineer role perfectly.",
+  "gap": "Company is a consultancy, not product-focused.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496332056": {
+  "fit": "Matches technical profile and cloud expertise.",
+  "gap": "Potential cultural or language friction.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496323707": {
+  "fit": "Matches AI/ML skills and seniority level.",
+  "gap": "Consultancy model may lack product engineering focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498556431": {
+  "fit": "Backend Java possible",
+  "gap": "Unclear tech stack, seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494536681": {
+  "fit": "Matches location and technical platform nature",
+  "gap": "GTM role focuses on sales, not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495910924": {
+  "fit": "Based in Netherlands, backend engineering role",
+  "gap": "Wrong primary tech stack, not target role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495190756": {
+  "fit": "Senior backend/cloud/AI experience",
+  "gap": "AI DevOps focus, not primary role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5635f1fc06348d89": {
+  "fit": "None, essentially a field-based data collection role",
+  "gap": "Not an engineering role; misaligned seniority and focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497500302": {
+  "fit": "None",
+  "gap": "Wrong tech stack, low seniority, irrelevant domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8b80240fd723859f": {
+  "fit": "None",
+  "gap": "Sales role, unrelated to engineering expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495925369": {
+  "fit": "Netherlands location",
+  "gap": "Wrong tech stack, seniority too high",
+  "by": "gemini-3.1-flash-lite"
  }
 }
