@@ -5658,5 +5658,10 @@
   "fit": "AI/ML focus, backend experience",
   "gap": "non‑preferred company, unknown visa sponsorship",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=386999d85f87c759": {
+  "fit": "none",
+  "gap": "requires Dutch, .NET focus",
+  "by": "groq gpt-oss-120b"
  }
 }
