@@ -8873,5 +8873,50 @@
   "fit": "Platform engineering in Netherlands with Cloud stack",
   "gap": "Dutch government role likely requires fluent Dutch",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498378744": {
+  "fit": "Senior backend experience",
+  "gap": "Teamlead title, likely people management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498716590": {
+  "fit": "Java backend, cloud, microservices",
+  "gap": "company not top-tier",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b18493660ab63072": {
+  "fit": "Strong telecom and Python microservices domain match",
+  "gap": "Title is non-senior Software Engineer role",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500654300": {
+  "fit": "Senior AI/ML focus matches interest",
+  "gap": "Limited Java backend emphasis",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491331070": {
+  "fit": "Senior AI/ML with Java/cloud experience",
+  "gap": "Limited AI-specific projects",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4484258754": {
+  "fit": "Senior Java Developer role in Netherlands location",
+  "gap": "Consultancy, public tax domain, potential Dutch requirement",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495816033": {
+  "fit": "C# experience",
+  "gap": "Java focus, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4442744251": {
+  "fit": "ML focus, senior level",
+  "gap": "Staff title, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496751565": {
+  "fit": "none",
+  "gap": "stack mismatch, no Java",
+  "by": "groq gpt-oss-120b"
  }
 }
