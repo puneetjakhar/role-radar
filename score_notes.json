@@ -9568,5 +9568,105 @@
   "fit": "Matches location and seniority requirements.",
   "gap": "Title ambiguous, likely consulting role mismatch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ee9bffd73d992a49": {
+  "fit": "None",
+  "gap": "Wrong domain, no software focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491303624": {
+  "fit": "Senior level, cloud expertise, Netherlands location.",
+  "gap": "Customer Engineer is consultative, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=48f53e29337cae35": {
+  "fit": "AWS cloud technology and senior level match",
+  "gap": "Presales consultative role, not hands-on engineering",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4493671141": {
+  "fit": "Technical domain aligns with background",
+  "gap": "Title exceeds senior level, insufficient company details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499669537": {
+  "fit": "Relevant backend seniority and location",
+  "gap": "Primary stack is .NET not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d37e291222fcbaba": {
+  "fit": "None",
+  "gap": "Domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496370426": {
+  "fit": "Matches technical stack and AI domain interest.",
+  "gap": "Title too junior; potential Dutch language requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497308542": {
+  "fit": "Matches senior backend role and location.",
+  "gap": "Company not preferred; no technical details provided.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495588765": {
+  "fit": "AI, backend experience",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499674042": {
+  "fit": "Based in Netherlands, senior level potential.",
+  "gap": "Fullstack/frontend focus and wrong tech stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=31b92862b3cb9733": {
+  "fit": "Strong stack match, platform engineering experience.",
+  "gap": "Heavy focus on data/ETL vs backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495098115": {
+  "fit": "Senior backend experience",
+  "gap": "Fullstack focus, possible visa issue",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4465444006": {
+  "fit": "Located in the Netherlands",
+  "gap": "Title is Principal, too senior for Puneet",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2c67807867dabe5c": {
+  "fit": "Strong match with platform engineering and stack.",
+  "gap": "Heavy data engineering focus versus backend focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495596181": {
+  "fit": "Backend Java/Python role matches",
+  "gap": "Unclear tech stack, no details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496274685": {
+  "fit": "Matches target role: Senior Platform Engineer",
+  "gap": "Insufficient job description provided",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=36fa69d11c118fd3": {
+  "fit": "Matches platform engineering background and cloud skills.",
+  "gap": "Requires Dutch fluency and lacks development focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9bef71134230d191": {
+  "fit": "Matches cloud engineering and Python skills.",
+  "gap": "Data engineering focus, lacks scale and tech stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492157007": {
+  "fit": "Senior backend possible",
+  "gap": "unclear role, no stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496266914": {
+  "fit": "Matches senior backend role preference",
+  "gap": "Recruitment agency, lack of descriptive information",
+  "by": "gemini-3.1-flash-lite"
  }
 }
