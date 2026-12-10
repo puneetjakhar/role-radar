@@ -9063,5 +9063,35 @@
   "fit": "Senior Backend role in Netherlands",
   "gap": "Missing description and potential Dutch language barrier",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500820030": {
+  "fit": "Senior backend Java/Kafka match",
+  "gap": "Visa sponsorship unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500698974": {
+  "fit": "Java backend, cloud, microservices",
+  "gap": "visa sponsorship unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500829094": {
+  "fit": "Senior backend, Java, cloud",
+  "gap": "Missing stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500819787": {
+  "fit": "Python backend, senior experience",
+  "gap": "Full-Stack includes frontend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=cff66af8589e54cd": {
+  "fit": "hardware integration role",
+  "gap": "lacks backend Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=08c259066f9a0a8c": {
+  "fit": "Azure, cloud, backend experience",
+  "gap": "Limited Java focus",
+  "by": "groq gpt-oss-120b"
  }
 }
