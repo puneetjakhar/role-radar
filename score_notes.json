@@ -8508,5 +8508,55 @@
   "fit": "Senior backend experience",
   "gap": "Staff title, visa unclear",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b8b268f8a871ea1d": {
+  "fit": "AI prototyping, Python, LLM",
+  "gap": "Limited Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500661179": {
+  "fit": "Java backend experience",
+  "gap": "Junior level, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=045a02a507729a84": {
+  "fit": "senior experience mismatch",
+  "gap": "junior level, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482490469": {
+  "fit": "AI/ML interest",
+  "gap": "Senior title, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488108918": {
+  "fit": "AI/ML role matches target",
+  "gap": "Limited AI/ML depth, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7f96820db0450b06": {
+  "fit": "Java backend experience",
+  "gap": "Dutch required, .NET focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495759564": {
+  "fit": "AI/ML interest",
+  "gap": "backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495304430": {
+  "fit": "Senior backend role, Java/Kafka stack",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495834116": {
+  "fit": "AI/ML integration experience",
+  "gap": "Not senior backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495811952": {
+  "fit": "Python backend, senior experience",
+  "gap": "Potential Dutch requirement, seniority level",
+  "by": "groq gpt-oss-120b"
  }
 }
