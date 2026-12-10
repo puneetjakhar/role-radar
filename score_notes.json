@@ -9093,5 +9093,40 @@
   "fit": "Azure, cloud, backend experience",
   "gap": "Limited Java focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=22a02b1b3af30038": {
+  "fit": "Software engineer role",
+  "gap": "Hardware focus, no Java/cloud",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499655917": {
+  "fit": "Java backend matches",
+  "gap": "Location, seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=94c6c29420e025d3": {
+  "fit": "AI focus, backend",
+  "gap": ".NET stack, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ef9bfbc1326e4933": {
+  "fit": "senior engineering background",
+  "gap": "different domain, no software focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498710246": {
+  "fit": "Senior backend role, Java likely",
+  "gap": "Unclear tech stack, company size",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=47e1f77321ebbee5": {
+  "fit": "AI integration, senior backend, C# experience",
+  "gap": "Java primary, .NET focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8158521": {
+  "fit": "Senior backend experience",
+  "gap": "Leadership title, too senior",
+  "by": "groq gpt-oss-120b"
  }
 }
