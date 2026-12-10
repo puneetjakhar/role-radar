@@ -8668,5 +8668,75 @@
   "fit": "Java backend stack match",
   "gap": "Requires Dutch language fluency and lead title",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=ba5499da231c838a": {
+  "fit": "Java backend experience",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=04f22b323294691c": {
+  "fit": "Java and Spring Boot stack match",
+  "gap": "Junior level role and Dutch language requirement",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=ad06a9132efd5507": {
+  "fit": "Java Spring Boot microservices cloud stack",
+  "gap": "Dutch language required and lower seniority",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=412642be3fcca469": {
+  "fit": "Java Spring microservices cloud",
+  "gap": "Front-end requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=dc95b45d031656e6": {
+  "fit": "Senior level C# engineering aspects",
+  "gap": "Dutch JD, Dynamics 365/Power Platform focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=f6e01afdd54e4b1a": {
+  "fit": "backend Java experience",
+  "gap": "ServiceNow focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=871ccdae0deb9521": {
+  "fit": "AWS tech stack and Netherlands location",
+  "gap": "Pre-sales advisor role, not software engineering",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498396630": {
+  "fit": "Software engineering role based in Netherlands",
+  "gap": "Vague description, potential Dynamics 365/consulting focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ef36d268da1810f": {
+  "fit": "AI/ML integration experience",
+  "gap": "Limited Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4451547955": {
+  "fit": "Senior engineering role in Netherlands",
+  "gap": "Deep learning research focus, wrong functional domain",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4486977610": {
+  "fit": "Python backend, senior experience",
+  "gap": "senior level unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495084783": {
+  "fit": "none",
+  "gap": "wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=269779f795dd1390": {
+  "fit": "Java/Spring, cloud, Kafka",
+  "gap": "Medior level, Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=78fbe65a489827e7": {
+  "fit": "Observability, Elastic, platform experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
  }
 }
