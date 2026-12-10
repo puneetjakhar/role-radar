@@ -9193,5 +9193,55 @@
   "fit": "DevOps focus, not backend",
   "gap": "Lacks Java/backend focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bb1eef879469da93": {
+  "fit": "AI/ML focus, cloud experience",
+  "gap": "leadership seniority, not pure engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4463391194": {
+  "fit": "Based in Netherlands, tech-focused company.",
+  "gap": "Requires audit domain expertise, wrong role focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f0afcd10bc11e81f": {
+  "fit": "Netherlands-based location",
+  "gap": "QA role, likely Dutch required, defense sector",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499682774": {
+  "fit": "Java role, Netherlands",
+  "gap": "Insufficient details, unclear seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491611511": {
+  "fit": "Senior backend possible",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.bendingspoons.com/positions/6b1ae1b9db9d35e0b71a8e72": {
+  "fit": "Senior software engineer",
+  "gap": "Location unclear, no details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4484182274": {
+  "fit": "backend Java/cloud/Kafka",
+  "gap": "seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=dcc54888b42c740d": {
+  "fit": "backend/cloud, SRE overlap",
+  "gap": "focus on reliability, not dev",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499707444": {
+  "fit": "Java backend, cloud, senior",
+  "gap": "company tier unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491886065": {
+  "fit": "Senior Java backend role matches",
+  "gap": "Limited company info, unknown visa support",
+  "by": "groq gpt-oss-120b"
  }
 }
