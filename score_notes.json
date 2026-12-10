@@ -8738,5 +8738,90 @@
   "fit": "Observability, Elastic, platform experience",
   "gap": "Dutch language requirement",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500686462": {
+  "fit": "Python, messaging, cloud experience",
+  "gap": "not senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500676164": {
+  "fit": "cloud, Kubernetes experience",
+  "gap": "not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500660367": {
+  "fit": "AI/ML engineering, Java experience",
+  "gap": "seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500454268": {
+  "fit": "Software engineer title in the Netherlands",
+  "gap": "Missing job description details and tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/177051": {
+  "fit": "Senior backend experience",
+  "gap": "VP title, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/179463": {
+  "fit": "Banking domain, Java experience",
+  "gap": "Senior level, associate title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/173119": {
+  "fit": "Fintech platform engineering in Amsterdam",
+  "gap": "No description and VP title ambiguity",
+  "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/177383": {
+  "fit": "Matches backend Java and banking domain experience",
+  "gap": "Conflicting location and lower seniority level",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4467741600": {
+  "fit": "AI/ML interest, Java background",
+  "gap": "Too senior title, limited AI experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491798942": {
+  "fit": "Target company Booking.com based in Netherlands",
+  "gap": "Junior level role and full stack focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4491879348": {
+  "fit": "Senior Java Backend role in Netherlands matching stack",
+  "gap": "Unknown visa sponsorship status and vague description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=e1111b89188ec50d": {
+  "fit": "AI/ML focus, cloud experience",
+  "gap": "Too senior, principal title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496627211": {
+  "fit": "Senior Cloud Data Platform Engineer in Netherlands",
+  "gap": "Missing job description details and exact stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4479573260": {
+  "fit": "AI/ML engineering aligns",
+  "gap": "Limited stack information",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494204281": {
+  "fit": "Software engineer role in Amsterdam area",
+  "gap": "Missing job description details and stack info",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498174510": {
+  "fit": "Senior Backend role in the Netherlands",
+  "gap": "Node.js focus instead of Java or Python",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=6f3acc0108870dc7": {
+  "fit": "Software engineering role in Netherlands",
+  "gap": "Dutch language job description and fullstack focus",
+  "by": "gemini-3.5-flash"
  }
 }
