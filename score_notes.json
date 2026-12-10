@@ -9668,5 +9668,115 @@
   "fit": "Matches senior backend role preference",
   "gap": "Recruitment agency, lack of descriptive information",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499757801": {
+  "fit": "Senior SWE, Java, cloud stack",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f1d5ccaa39048abd": {
+  "fit": "Netherlands-based location match.",
+  "gap": "Wrong role; non-technical business analysis function.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498784524": {
+  "fit": "Matches platform engineering experience and tech stack.",
+  "gap": "None",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499751868": {
+  "fit": "Matches AI skills and seniority level.",
+  "gap": "Tech Lead title often implies people management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=698007369da885ae": {
+  "fit": "none",
+  "gap": "frontend focus, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492565566": {
+  "fit": "None",
+  "gap": "Fullstack, iOS focused, not backend/platform role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4460996193": {
+  "fit": "Location matches criteria",
+  "gap": "Pure mobile role, not backend or platform",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4477005071": {
+  "fit": "Strong company alignment and relevant data stack.",
+  "gap": "Solutions Architect role differs from target engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495809312": {
+  "fit": "senior backend experience",
+  "gap": "lead title, too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=26c1d53fc83ccb9f": {
+  "fit": "Matches cloud infrastructure and automation interest.",
+  "gap": "IT operations/sysadmin role, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497616673": {
+  "fit": "Matches Java backend and Netherlands location",
+  "gap": "Lack of job details makes assessment unreliable",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c398e0bee88c4e1c": {
+  "fit": "AI/ML, Python, senior role",
+  "gap": "Less backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ab198034c620a28": {
+  "fit": "Strong Java and Spring Boot stack alignment",
+  "gap": "Dutch language required and seniority mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495584813": {
+  "fit": "Matches location and core cloud/platform experience",
+  "gap": "Infrastructure role is not a backend focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1989be274b151a7f": {
+  "fit": "Backend/cloud experience, data tech",
+  "gap": "Data engineering focus, not primary role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f6c6aea3c5dec540": {
+  "fit": "Matches Azure environment and technical interest",
+  "gap": "Requires Dutch language and wrong job function",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4460613377": {
+  "fit": "Matches cloud expertise and platform engineering background",
+  "gap": "Recruitment agency, potentially lacks direct engineering depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497370033": {
+  "fit": "Netherlands location, aligns with cloud expertise",
+  "gap": "Role is DevOps, lacks backend software focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4460974746": {
+  "fit": "Matches location and core DevOps skills",
+  "gap": "Requires fullstack and likely Dutch fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493649539": {
+  "fit": "None",
+  "gap": "Wrong tech stack, seniority, and role type",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494218098": {
+  "fit": "Tech sector company, Netherlands location",
+  "gap": "Full stack role mismatch, limited job info",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498120684": {
+  "fit": "Role aligns with backend engineering skillset",
+  "gap": "Lack of company reputation and role seniority",
+  "by": "gemini-3.1-flash-lite"
  }
 }
