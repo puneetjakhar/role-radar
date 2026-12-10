@@ -9008,5 +9008,60 @@
   "fit": "Cloud, Java, Kubernetes experience",
   "gap": "Limited backend focus, visa unclear",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500677902": {
+  "fit": "none",
+  "gap": "frontend focus, no Java backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500815713": {
+  "fit": "Senior software engineering experience",
+  "gap": "Full stack/frontend focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b12ad21c73a8e2ef": {
+  "fit": "Java backend senior role",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499661468": {
+  "fit": "none",
+  "gap": "Dutch required, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499672445": {
+  "fit": "Python backend experience",
+  "gap": "Senior level, Java/Kafka focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499693004": {
+  "fit": "Senior Python role in Netherlands",
+  "gap": "Unknown visa sponsorship and missing description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499656697": {
+  "fit": "Netherlands location and ML infrastructure overlap",
+  "gap": "MLOps focus and missing description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=31135985a6fbc2de": {
+  "fit": "platform engineering",
+  "gap": "senior leadership title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=446f9ef2c6a62a63": {
+  "fit": "none",
+  "gap": "manager role, lacks data science focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499700136": {
+  "fit": "GCP experience",
+  "gap": "Data engineer focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499683280": {
+  "fit": "Senior Backend role in Netherlands",
+  "gap": "Missing description and potential Dutch language barrier",
+  "by": "gemini-3.5-flash"
  }
 }
