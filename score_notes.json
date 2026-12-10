@@ -8918,5 +8918,55 @@
   "fit": "none",
   "gap": "stack mismatch, no Java",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1709a8f33fede947": {
+  "fit": "Java/Kotlin microservices, cloud",
+  "gap": "medior level, lower seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=afe4cf457fe6d35e": {
+  "fit": "Senior dev, DevOps mindset",
+  "gap": "Frontend focus, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b49a3b1f27c0eca0": {
+  "fit": "Senior Java/Kotlin, microservices, cloud, backend",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0ce8a8dbd4f07f97": {
+  "fit": "Includes C# .NET skills",
+  "gap": "Dutch language required and primary .NET stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=87a70fbdd9cc528f": {
+  "fit": "Senior backend, cloud, Java/Python experience",
+  "gap": "Primary language Golang",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498358283": {
+  "fit": "AI/ML focus, senior backend",
+  "gap": "limited domain experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=344dc57f771ff04d": {
+  "fit": "none",
+  "gap": "Windows focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4462210379": {
+  "fit": "Senior backend role, Java/cloud stack",
+  "gap": "Missing specific tech details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495800401": {
+  "fit": "Senior Java backend, strong stack",
+  "gap": "Potential visa or Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486592995": {
+  "fit": "Java, fintech, banking",
+  "gap": "senior level, possible Dutch requirement",
+  "by": "groq gpt-oss-120b"
  }
 }
