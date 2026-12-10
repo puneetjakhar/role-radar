@@ -9453,5 +9453,120 @@
   "fit": "Engineering role in the Netherlands",
   "gap": "Data engineering is not his core focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=aec0f0ee20b42cf0": {
+  "fit": "Azure, cloud, automation experience",
+  "gap": "backend dev focus, lacks Java/backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e7774fb30c682eaa": {
+  "fit": "Matches platform engineering, cloud, and AI interests",
+  "gap": "Likely lower salary and less product focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f41f40ffe73d06da": {
+  "fit": "AI/ML stack relevance",
+  "gap": "Lead/management role is explicitly excluded",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=31a5aaadfac6c7c1": {
+  "fit": "DevOps exposure",
+  "gap": "Functional focus, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4467742486": {
+  "fit": "Right location and strong backend experience.",
+  "gap": "Principal title and unrelated simulation domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499693117": {
+  "fit": "Matches tech stack and location",
+  "gap": "DevOps focus; description and company relevance missing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476324766": {
+  "fit": "Netherlands location",
+  "gap": "Government role, likely requires Dutch proficiency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4481737309": {
+  "fit": "DevOps experience matches infrastructure skillset",
+  "gap": "Public sector Dutch language requirement likely",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484756372": {
+  "fit": "DevOps experience matches technical stack.",
+  "gap": "Dutch language likely required; public sector role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498751675": {
+  "fit": "Matches location and core cloud skills.",
+  "gap": "DevOps focus; lacks senior development/engineering scope.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4483801495": {
+  "fit": "Matches cloud, Kubernetes, and platform experience.",
+  "gap": "DevOps focus lacks core backend development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488314177": {
+  "fit": "Matches DevOps, cloud, and location.",
+  "gap": "Heavy infra focus, lacks core software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492050592": {
+  "fit": "Matches Senior level and cloud infrastructure expertise.",
+  "gap": "Role focuses on Ops, less on development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492470060": {
+  "fit": "Matches platform engineering skills and location.",
+  "gap": "Role is heavy infrastructure, not software development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491610317": {
+  "fit": "Consultancy model provides professional networking opportunities.",
+  "gap": "Role title ambiguous, lack of specific stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4282843346": {
+  "fit": "Matches AI/ML skill set and location",
+  "gap": "Primary background is backend, not ML engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499670663": {
+  "fit": "Senior level, Cloud/Platform focus, Dutch location",
+  "gap": "Company tier unclear, role potentially platform-heavy",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476925581": {
+  "fit": "Software engineering role, Dutch location",
+  "gap": "Likely requires Dutch, consultancy culture, junior role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491396975": {
+  "fit": "Matches technical profile and platform engineering experience",
+  "gap": "Consultancy roles often require Dutch language proficiency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500652436": {
+  "fit": "Matches location and cloud technology interest",
+  "gap": "Junior role significantly below experience level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492225876": {
+  "fit": "Matches platform engineering experience and location.",
+  "gap": "Thales often requires Dutch/security clearances.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499701134": {
+  "fit": "Matches technical location preference",
+  "gap": "Management role explicitly excluded in preferences",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4457174350": {
+  "fit": "Matches location and seniority requirements.",
+  "gap": "Title ambiguous, likely consulting role mismatch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
