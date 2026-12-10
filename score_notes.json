@@ -8823,5 +8823,55 @@
   "fit": "Software engineering role in Netherlands",
   "gap": "Dutch language job description and fullstack focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498708327": {
+  "fit": "generic software engineer role",
+  "gap": "insufficient seniority/stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=079ec4c1e8f41cea": {
+  "fit": "Java backend expertise align with stack",
+  "gap": "Dutch language likely required; includes Angular frontend",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498398537": {
+  "fit": "Senior cloud platform role",
+  "gap": "Limited Java/Kafka experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500664313": {
+  "fit": "cloud devops experience",
+  "gap": "seniority too low",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4284413550": {
+  "fit": "AI/ML experience, Java backend background",
+  "gap": "ML focus, not primary role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482883684": {
+  "fit": "AI role in the Netherlands region",
+  "gap": "Unknown description and potential non-engineering focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4494338220": {
+  "fit": "Lead developer role in Amsterdam area",
+  "gap": "Client-facing focus and missing technical details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495306100": {
+  "fit": "Senior backend/Java cloud",
+  "gap": "Unclear responsibilities",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494159690": {
+  "fit": "cloud infrastructure experience",
+  "gap": "backend Java focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4480350427": {
+  "fit": "Platform engineering in Netherlands with Cloud stack",
+  "gap": "Dutch government role likely requires fluent Dutch",
+  "by": "gemini-3.5-flash"
  }
 }
