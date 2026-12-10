@@ -8438,5 +8438,75 @@
   "fit": "Strong cloud and infrastructure engineering experience",
   "gap": "Consultancy role, potentially less product engineering focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=83bcd1840587adeb": {
+  "fit": "IT support, release platform",
+  "gap": "No backend, Java, senior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6f7a7d34344d38b4": {
+  "fit": "Strong Java/Cloud background, relevant location",
+  "gap": "Title is Data Engineer, not Backend/Platform",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ed6adef2022d8270": {
+  "fit": "none",
+  "gap": "wrong role, front-end",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=443038110b490740": {
+  "fit": "DevOps focus, some cloud/k8s",
+  "gap": "Lacks backend Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=268afddcb3869204": {
+  "fit": "Matches technical stack and platform engineering focus.",
+  "gap": "Dutch language required; potential lack of visa.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488147838": {
+  "fit": "backend experience present",
+  "gap": "full-stack, likely frontend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495332013": {
+  "fit": "Relevant cloud and platform engineering skills",
+  "gap": "Ops focus drifts from preferred backend roles",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495834805": {
+  "fit": "Java backend, but medior",
+  "gap": "Senior level, location, visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495321552": {
+  "fit": "Right role level and technology domain",
+  "gap": "Company not in stated preference list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9708f20461563066": {
+  "fit": "Matches location only.",
+  "gap": "Non-engineering role, focuses on ERP/Infor M3.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495814948": {
+  "fit": "Java, backend, senior level",
+  "gap": "Possible Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495705637": {
+  "fit": "Senior backend Java/Kotlin match",
+  "gap": "Senior title not specified",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494205388": {
+  "fit": "Senior backend Java/Kafka match",
+  "gap": "no AI/ML focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488071203": {
+  "fit": "Senior backend experience",
+  "gap": "Staff title, visa unclear",
+  "by": "groq gpt-oss-120b"
  }
 }
