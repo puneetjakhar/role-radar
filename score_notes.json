@@ -8278,5 +8278,80 @@
   "fit": "cloud experience",
   "gap": "seniority too low",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488153800": {
+  "fit": "Backend Java experience",
+  "gap": "Full-stack, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d1b7cc0f637a2650": {
+  "fit": "None",
+  "gap": "Hardware QA role mismatch, salary too low",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4233677858": {
+  "fit": "Located in the Netherlands",
+  "gap": "Wrong tech stack, Sitecore CMS focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489444966": {
+  "fit": "Senior level, Java background",
+  "gap": "DevSecOps focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7dad22010e0f0c3c": {
+  "fit": "Strong alignment with cloud/platform engineering skillset",
+  "gap": "Title is Ops-focused, Puneet prefers SWE",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f4d7f43da0b412b8": {
+  "fit": "Technical role in the Netherlands",
+  "gap": "Requires fluent Dutch, wrong job function",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498536719": {
+  "fit": "AI/ML interest, Java background",
+  "gap": "Not backend focus, consultancy role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f6205dcc56cc707e": {
+  "fit": "Data engineering, backend knowledge",
+  "gap": "Limited Java-focused platform role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497196239": {
+  "fit": "ML Engineer aligns with AI interests",
+  "gap": "Missing job description and unknown tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495847732": {
+  "fit": "AI/ML integration experience",
+  "gap": "Senior backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=dbac218d0cc43866": {
+  "fit": "AI/ML, backend experience",
+  "gap": "Research focus, lower seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f68f5100deb1cf3b": {
+  "fit": "DevOps, cloud, Java experience",
+  "gap": "Cobol/PL1, mainframe focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486036243": {
+  "fit": "Senior backend/platform, Java/Kafka stack",
+  "gap": "potential Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486779227": {
+  "fit": "Senior SWE matches target role",
+  "gap": "Unclear tech stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495832656": {
+  "fit": "AI focus, senior backend",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
  }
 }
