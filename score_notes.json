@@ -8203,5 +8203,80 @@
   "fit": "Matches location and general seniority level",
   "gap": "Consultancy roles often differ from product engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a813cbe0091e024b": {
+  "fit": "none",
+  "gap": "Dutch required, .NET stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479847331": {
+  "fit": "Matches location and technical software background",
+  "gap": "Client-facing role deviates from backend engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4442597932": {
+  "fit": "Matches senior level and backend engineering focus",
+  "gap": "Company domain niche; potential language barrier",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4471467582": {
+  "fit": "Senior backend Java experience",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497163634": {
+  "fit": "Cloud/infra experience",
+  "gap": "Not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496336308": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6c806dc6509f07c9": {
+  "fit": "Platform engineering skills are relevant",
+  "gap": "Requires fluent Dutch, heavily focused on operations",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4469685062": {
+  "fit": "Matches location and DevOps skill set.",
+  "gap": "Too focused on niche IAM tools, not SWE.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496017468": {
+  "fit": "Backend platform experience",
+  "gap": "Insufficient role details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=93fae00905d339a7": {
+  "fit": "Matches Java backend experience.",
+  "gap": "Fullstack, frontend-heavy, Dutch-centric healthcare domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479129207": {
+  "fit": "Company is a preferred employer",
+  "gap": "Title too senior, Solutions Engineer is sales-focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497181462": {
+  "fit": "C# experience",
+  "gap": "Fullstack, frontend, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479140297": {
+  "fit": "Senior level, location matches",
+  "gap": "Primary stack .NET, role includes QA",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ec4f851952991c12": {
+  "fit": "Backend Java, cloud, Kafka",
+  "gap": "Ruby, full stack, Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495354151": {
+  "fit": "cloud experience",
+  "gap": "seniority too low",
+  "by": "groq gpt-oss-120b"
  }
 }
