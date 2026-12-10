@@ -9128,5 +9128,45 @@
   "fit": "Senior backend experience",
   "gap": "Leadership title, too senior",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499707503": {
+  "fit": "C# experience",
+  "gap": "Dutch required, not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7e63876e1d1ede37": {
+  "fit": "none",
+  "gap": "different tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500828550": {
+  "fit": "none",
+  "gap": "senior level, wrong stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500845316": {
+  "fit": "AI focus, some relevant tech",
+  "gap": "Unclear seniority, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499706297": {
+  "fit": "none",
+  "gap": "wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492418815": {
+  "fit": "C# role, Java experience",
+  "gap": "Primary stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499666974": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492072979": {
+  "fit": "Java microservices, cloud, backend",
+  "gap": "Tech Lead seniority",
+  "by": "groq gpt-oss-120b"
  }
 }
