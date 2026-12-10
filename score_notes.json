@@ -7893,5 +7893,80 @@
   "fit": "Matches technical interest in AI engineering",
   "gap": "Dutch language required, small non-tech company",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492034003": {
+  "fit": "Senior platform/backend focus",
+  "gap": "Limited description, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.revolut.com/en-US/careers/position/software-engineer-frontend-7b7398f5-93c5-4060-b76b-e83e68e8e64c/": {
+  "fit": "None",
+  "gap": "Frontend role; Puneet is backend specialist",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d3c17a54feaf580": {
+  "fit": "Matches cloud, AI, and platform expertise.",
+  "gap": "Requires Dutch language fluency, agency model mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=05d1398784a01f40": {
+  "fit": "Matches technical stack and AI/DevOps focus.",
+  "gap": "Dutch language fluency likely required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4441460219": {
+  "fit": "senior backend experience",
+  "gap": "full-stack, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4443008794": {
+  "fit": "Matches AI skills and engineering domain",
+  "gap": "Consulting model may conflict with preferences",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4455596012": {
+  "fit": "Matches Senior level and location",
+  "gap": "Solution Engineering is not backend development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4466104126": {
+  "fit": "AI/ML interest, Java background",
+  "gap": "Mid-level title, insufficient seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4452910756": {
+  "fit": "Matches senior level and tech stack expertise.",
+  "gap": "Primarily Python role, Puneet prefers Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488026152": {
+  "fit": "Strong match for senior backend engineering role.",
+  "gap": "Company not on preferred list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496090496": {
+  "fit": "None",
+  "gap": "Wrong domain, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479375263": {
+  "fit": "Matches technical stack and AI interests",
+  "gap": "Title is Staff; Puneet prefers Senior IC",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4470106130": {
+  "fit": "Matches Java stack and Senior seniority",
+  "gap": "Fullstack requirement conflicts with backend preference",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479371246": {
+  "fit": "Senior engineering, Java background",
+  "gap": "ML focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4463610105": {
+  "fit": "AI focus, Java experience",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
  }
 }
