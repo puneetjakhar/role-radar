@@ -9168,5 +9168,30 @@
   "fit": "Java microservices, cloud, backend",
   "gap": "Tech Lead seniority",
   "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.bendingspoons.com/positions/6b1ae1fff11523eacc0005b8": {
+  "fit": "Senior backend unclear",
+  "gap": "No stack info, unknown visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.bendingspoons.com/positions/6b1ae1dadb9d35e0b71a8e76": {
+  "fit": "Senior software engineer",
+  "gap": "Unclear tech stack, location mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1a54f877e88e99c3": {
+  "fit": "backend Java, cloud experience",
+  "gap": "medior level, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c46dbf8292a8e9cf": {
+  "fit": "Senior backend experience",
+  "gap": "Hardware focus, Dutch language, visa uncertainty",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499651941": {
+  "fit": "DevOps focus, not backend",
+  "gap": "Lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
  }
 }
