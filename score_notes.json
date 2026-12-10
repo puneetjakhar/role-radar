@@ -8968,5 +8968,45 @@
   "fit": "Java, fintech, banking",
   "gap": "senior level, possible Dutch requirement",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=069c78c453db9827": {
+  "fit": "backend Java expertise",
+  "gap": "Dutch required, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499688187": {
+  "fit": "senior backend Java",
+  "gap": "title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499675416": {
+  "fit": "Java role",
+  "gap": "no details, location, visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499673215": {
+  "fit": "Senior backend role matches seniority",
+  "gap": "Tech stack not specified",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=76a3843ec6009f10": {
+  "fit": "Java backend experience",
+  "gap": "Dutch required, QA focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499675876": {
+  "fit": "C# experience",
+  "gap": "Java focus, not .NET role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e0741af1ef5e3bd8": {
+  "fit": "none",
+  "gap": "customer success focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499689107": {
+  "fit": "Cloud, Java, Kubernetes experience",
+  "gap": "Limited backend focus, visa unclear",
+  "by": "groq gpt-oss-120b"
  }
 }
