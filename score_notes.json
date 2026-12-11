@@ -12283,5 +12283,120 @@
   "fit": "Matches technical stack and platform engineering focus",
   "gap": "Medior title is too junior for Puneet",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500516242": {
+  "fit": "Java backend experience",
+  "gap": "Limited info, seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=05ec191c0e85047c": {
+  "fit": "Python scripting experience included.",
+  "gap": "Requires Dutch, marketing role, low seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500516490": {
+  "fit": "Matches seniority, location, and backend focus.",
+  "gap": "Company not in preferred list.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5405cfb85e2427d1": {
+  "fit": "backend Java, cloud experience",
+  "gap": "embedded C/C++, safety-critical",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491627959": {
+  "fit": "Cloud focus matches his skillset.",
+  "gap": "Role is for entry-level, not senior level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494914438": {
+  "fit": "Matches AI/ML platform engineering skill set",
+  "gap": "Retail domain and non-tech specialized company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496600543": {
+  "fit": "DevOps, cloud",
+  "gap": "Junior level, no seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495296210": {
+  "fit": "Matches senior level and location",
+  "gap": "Non-tech company, likely Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8e8d8732e8e0b036": {
+  "fit": "Netherlands-based backend/architecture focus",
+  "gap": "Dutch language required, senior architect level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d767052fc2947d2": {
+  "fit": "Automation experience",
+  "gap": "Not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496589960": {
+  "fit": "Matches location and general engineering function",
+  "gap": "Insufficient job description provided to assess stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496328351": {
+  "fit": "Matches infrastructure/cloud skills and location",
+  "gap": "Role too ops-focused, lacks core SWE responsibilities",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496642584": {
+  "fit": "Java role, Netherlands",
+  "gap": "no details, unclear seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493425131": {
+  "fit": "Right seniority and core software engineering",
+  "gap": "Recruitment agency, vague description, data role focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493404770": {
+  "fit": "Local Rotterdam role, platform engineering focus.",
+  "gap": "Web-centric, simulation domain mismatch, potentially less scale.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489587605": {
+  "fit": "cloud/devops experience",
+  "gap": "lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492056497": {
+  "fit": "Netherlands location",
+  "gap": "Primary tech stack mismatch, .NET developer role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=afaba04f5fecd855": {
+  "fit": "Alignment with AI/Cloud interest and location",
+  "gap": "Dutch/English mix, low salary, C# focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495970054": {
+  "fit": "Matches Java stack requirements",
+  "gap": "Insufficient information, vague job board listing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496357477": {
+  "fit": "Backend experience",
+  "gap": "Wrong stack, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=83b95e6390d5bfe1": {
+  "fit": "Backend engineering role in Europe.",
+  "gap": "Wrong primary languages (Rust/Go), low compensation.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d787492a80454e8c": {
+  "fit": "None",
+  "gap": "Hardware/semiconductor role; completely mismatched skillset.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496647129": {
+  "fit": "Matches location and general engineering domain.",
+  "gap": "Title is Staff; explicitly marked not a fit.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
