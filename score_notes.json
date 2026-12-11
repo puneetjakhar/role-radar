@@ -12028,5 +12028,120 @@
   "fit": "Matches location and cloud expertise",
   "gap": "Wrong seniority, title, and role focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b161d2816d73f945": {
+  "fit": "backend Java, cloud experience",
+  "gap": "Windows-focused DevOps",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500164981": {
+  "fit": "Matches location, stack, and seniority level.",
+  "gap": "Full-stack focus diverges from backend expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501523574": {
+  "fit": "Netherlands location matches",
+  "gap": "Title is too senior, language likely required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2d46f43bc1648d3e": {
+  "fit": "None, completely different technical domain.",
+  "gap": "Requires Dutch language and domain mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494905842": {
+  "fit": "none",
+  "gap": "frontend mobile role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4455860487": {
+  "fit": "Matches Senior Software Engineer title and location",
+  "gap": "Infor not a preferred target company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4462777464": {
+  "fit": "Backend role in the Netherlands",
+  "gap": "Seniority mismatch, .NET stack not preferred",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4462761928": {
+  "fit": "C# experience",
+  "gap": ".NET stack, Dutch location",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486055914": {
+  "fit": "Relevant location and engineering role level",
+  "gap": "Primary tech stack mismatch (.NET vs Java)",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476718391": {
+  "fit": "Netherlands location matches.",
+  "gap": "Full stack, .NET, consulting, wrong seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495592581": {
+  "fit": "AI/ML integration experience",
+  "gap": "Senior title missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b208a41224c2a425": {
+  "fit": "None",
+  "gap": "Wrong domain: Embedded C/C++ instead of Backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494645574": {
+  "fit": "Located in Netherlands",
+  "gap": "Mobile role, pure frontend focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489470612": {
+  "fit": "Ops focus, not backend",
+  "gap": "Lacks Java/backend emphasis",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=412a12e8072b3880": {
+  "fit": "Relevant technical stack (Azure/Data/AI/Engineering).",
+  "gap": "Government role likely requires Dutch language fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495379135": {
+  "fit": "None",
+  "gap": "Wrong stack, full-stack, not senior backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493420546": {
+  "fit": "Cloud, backend, Java experience",
+  "gap": "Limited platform focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494609259": {
+  "fit": "Relevant seniority, Python aligns with skillset",
+  "gap": "Description missing; potentially low-tier company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494620306": {
+  "fit": "Relevant location and engineering context",
+  "gap": "Data Engineer role differs from backend expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4383172010": {
+  "fit": "Backend Java experience",
+  "gap": "Full stack, seniority unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494789950": {
+  "fit": "AI/ML engineering alignment",
+  "gap": "Remote work unclear; consultancy environment mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494912068": {
+  "fit": "Matches interest in AI and engineering skills",
+  "gap": "Consultancy role, lacks clear job description details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494649487": {
+  "fit": "Matches technical backend foundation.",
+  "gap": "Data engineering focus not aligned with expertise.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
