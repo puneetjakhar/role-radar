@@ -10723,5 +10723,130 @@
   "fit": "Matches location and senior engineering seniority",
   "gap": "Lack of job description, role is DevOps-focused",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500113719": {
+  "fit": "Senior backend Java experience",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496321538": {
+  "fit": "Senior Java Developer role in Netherlands Randstad",
+  "gap": "Missing job description details and company information",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500129076": {
+  "fit": "Matching location and general engineer title",
+  "gap": "Missing job description details and agency posting",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4501332460": {
+  "fit": "Platform engineering experience",
+  "gap": "DevOps focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499128041": {
+  "fit": "Netherlands location and cloud DevOps skills align",
+  "gap": "Consulting context and data engineering title mismatch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500116378": {
+  "fit": "Backend developer role based in the Netherlands",
+  "gap": "Primary focus on .NET instead of Java",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499677074": {
+  "fit": "Matches Java stack and seniority level",
+  "gap": "Low-tier company, location, salary range too low",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496608022": {
+  "fit": "Senior backend experience",
+  "gap": "Potential Dutch language, lead title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494196051": {
+  "fit": "Cloud and DevOps stack in Randstad location",
+  "gap": "Missing job description details and core Java development",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4493814338": {
+  "fit": "AI Engineer role matches target domain",
+  "gap": "Missing description and unclear tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4485508025": {
+  "fit": "Mid-level backend role",
+  "gap": "Not senior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493499697": {
+  "fit": "Rotterdam location and backend engineering focus",
+  "gap": "Team Lead role involves people management",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4493801472": {
+  "fit": "Standard Software Engineer title in the Netherlands",
+  "gap": "Missing job description to evaluate stack match",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496944806": {
+  "fit": "Senior backend Java",
+  "gap": "Location, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4434143410": {
+  "fit": "Java backend, cloud, Kafka experience",
+  "gap": "limited role details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4478147131": {
+  "fit": "Senior engineering role",
+  "gap": "Not backend, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4478461835": {
+  "fit": "Senior Backend role based in the Netherlands",
+  "gap": "Primary stack is .NET not Java/Python",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4463541510": {
+  "fit": "AI/ML focus, relevant stack",
+  "gap": "unclear seniority, missing details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=096c50484322a14c": {
+  "fit": "Based in Rotterdam",
+  "gap": "IT support role and Dutch description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495270687": {
+  "fit": "AI/Engineeer title match in target location",
+  "gap": "Third-party recruiter consultancy, missing description text",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495256957": {
+  "fit": "Cloud & DevOps experience",
+  "gap": "Not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5c66d8cae68e6945": {
+  "fit": "cloud, Java background",
+  "gap": "security focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495267657": {
+  "fit": "C# experience",
+  "gap": "Not Java, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=61606ea624df2e0b": {
+  "fit": "integration/backend experience",
+  "gap": "Dutch language, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9d6a8b3e46ba6371": {
+  "fit": "backend experience",
+  "gap": "ops focus, no Java/Kafka",
+  "by": "groq gpt-oss-120b"
  }
 }
