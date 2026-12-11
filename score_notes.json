@@ -11803,5 +11803,105 @@
   "fit": "Adyen is a preferred employer",
   "gap": "Salesforce development is outside technical core expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499179141": {
+  "fit": "Matches company tier, AI skills, and location",
+  "gap": "Solutions Engineering is sales-oriented, not pure backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492917916": {
+  "fit": "Senior platform, Java, cloud",
+  "gap": "Company not preferred",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4449865147": {
+  "fit": "Matches technical interest in AI platform engineering",
+  "gap": "Remote work unclear, company size/profile mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494924257": {
+  "fit": "Matches platform engineering and cloud skills.",
+  "gap": "Consulting focus, not core software engineering role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494857833": {
+  "fit": "Cloud, CI/CD, Kubernetes",
+  "gap": "Backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494926322": {
+  "fit": "none",
+  "gap": "Target role is purely mobile development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c202116d6e7d0dc0": {
+  "fit": "Infrastructure and Linux skills align partially",
+  "gap": "Role is too junior/IT-focused, wrong industry",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494942071": {
+  "fit": "DevOps focus, cloud experience",
+  "gap": "Not backend senior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494644573": {
+  "fit": "Matches AI/ML interest and location",
+  "gap": "Description missing; potentially data science focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494636960": {
+  "fit": "Matches AI skills and location preference",
+  "gap": "Role leans towards data science over engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493429313": {
+  "fit": "AI/ML interest",
+  "gap": "Not backend, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494651336": {
+  "fit": "Located in the Netherlands",
+  "gap": "Junior role, wrong seniority, wrong location",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494637910": {
+  "fit": "Location matches.",
+  "gap": "Role is too junior for senior candidate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489464483": {
+  "fit": "Senior level, Netherlands location.",
+  "gap": "Pure frontend focus, not backend/platform engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496579082": {
+  "fit": "Senior backend experience",
+  "gap": "Full stack focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4450748325": {
+  "fit": "Matches tech stack and location",
+  "gap": "Likely too junior; lacks senior title",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4452593062": {
+  "fit": "generic software engineer",
+  "gap": "insufficient details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487004305": {
+  "fit": "Senior backend data infrastructure",
+  "gap": "Tech stack details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494648415": {
+  "fit": "Matches technical stack and location.",
+  "gap": "Consulting role, lacks detail, potentially non-engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496639782": {
+  "fit": "cloud focus, Java background",
+  "gap": "unspecified tech stack, vague",
+  "by": "groq gpt-oss-120b"
  }
 }
