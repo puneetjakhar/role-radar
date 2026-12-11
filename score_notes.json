@@ -9933,5 +9933,105 @@
   "fit": "Location matches",
   "gap": "Role is entry-level; mismatch for senior profile",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495041865": {
+  "fit": "Senior backend role, Java likely",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5c2efbb5e092ce4f": {
+  "fit": "Location match only",
+  "gap": "Sales engineering, not a software engineering role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0fb9d0ed653b4dea": {
+  "fit": "Technical background aligns with platform responsibilities",
+  "gap": "Role is Medior, Dutch language likely required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496541020": {
+  "fit": "DevOps, cloud, Docker",
+  "gap": "Not backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495882746": {
+  "fit": "Matches Senior DevOps platform experience",
+  "gap": "Government/local roles typically require Dutch language fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f45e4d4f5ceb9618": {
+  "fit": "Strong cloud, Kubernetes, and CI/CD stack match.",
+  "gap": "Role is DevOps-focused, less software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=400aa049056678b5": {
+  "fit": "Senior backend leadership",
+  "gap": "Staff title, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496713007": {
+  "fit": "Senior level, Netherlands location, software engineering focus",
+  "gap": "Company size, stack unknown, ambiguous job description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496721059": {
+  "fit": "Backend Java experience",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a94c8b86ed3486e8": {
+  "fit": "Matches infrastructure, cloud, and Kubernetes experience",
+  "gap": "Requires Dutch fluency and government sector role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5f9acf6637d8fbf9": {
+  "fit": "DevOps experience matches",
+  "gap": "Dutch language required, infrastructure focused, public sector",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=234ddb9c6b84ed54": {
+  "fit": "Matches technical stack and platform engineering experience",
+  "gap": "Requires Dutch fluency and government sector role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491386048": {
+  "fit": "senior backend experience",
+  "gap": "staff title, wrong domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4463013568": {
+  "fit": "Right location and seniority level alignment",
+  "gap": "Target role is strictly Senior, not Staff",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495053553": {
+  "fit": "Matches location and seniority level",
+  "gap": "Infrastructure-focused, lacks core Java/AI development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498177693": {
+  "fit": "Java backend experience",
+  "gap": "Full stack, not senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fd13de4f043b07ae": {
+  "fit": "Platform engineering, cloud, automation",
+  "gap": "Microsoft 365 focus, limited Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a18940f86082711f": {
+  "fit": "Matches Java/Spring backend requirements.",
+  "gap": "Role is fullstack; requires Angular/TypeScript focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495534822": {
+  "fit": "AI/ML experience",
+  "gap": "Senior backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493835663": {
+  "fit": "cloud focus, Java experience",
+  "gap": "backend role missing, seniority unclear",
+  "by": "groq gpt-oss-120b"
  }
 }
