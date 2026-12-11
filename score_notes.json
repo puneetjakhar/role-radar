@@ -9758,5 +9758,60 @@
   "fit": "Located in Netherlands, utilizes Java background",
   "gap": "Full stack role mismatch, not target company",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=278720b0fec61e2f": {
+  "fit": "Backend Java experience",
+  "gap": "Data science focus, marketing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6b8ea492914d3338": {
+  "fit": "Strong backend/AI focus, scalable architecture work",
+  "gap": "Fullstack requirement and Dutch language context",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b9d317fe1d86309e": {
+  "fit": "Python, GCP, ML",
+  "gap": "Data science focus, marketing domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499757801": {
+  "fit": "Senior backend role, Java, cloud experience",
+  "gap": "lack of detailed tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499751868": {
+  "fit": "Matches AI skills and seniority level",
+  "gap": "Tech Lead title and AI-heavy focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4460974746": {
+  "fit": "DevOps focus, not senior backend",
+  "gap": "Fullstack role, limited Java/backend match",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498120684": {
+  "fit": "Senior backend possible",
+  "gap": "unclear stack, vague description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4460996193": {
+  "fit": "none",
+  "gap": "mobile focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494202236": {
+  "fit": "none",
+  "gap": "frontend-focused, wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486567483": {
+  "fit": "backend Java experience",
+  "gap": "wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493899340": {
+  "fit": "Backend Java experience",
+  "gap": "Unclear role, possible frontend",
+  "by": "groq gpt-oss-120b"
  }
 }
