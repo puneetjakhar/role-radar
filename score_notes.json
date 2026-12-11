@@ -11103,5 +11103,125 @@
   "fit": "some tech relevance",
   "gap": "pre-sales focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501341936": {
+  "fit": "Senior backend experience",
+  "gap": "Staff title too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501343334": {
+  "fit": "Senior level and Rotterdam location match",
+  "gap": "Full-stack focus contradicts backend engineering profile",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501353545": {
+  "fit": "Matches cloud/platform expertise and location.",
+  "gap": "Likely requires Dutch language, potential role mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f6edd2ecdfeb4680": {
+  "fit": "Engineering role in Netherlands",
+  "gap": "Low-code/consultancy focus, C#/.NET stack mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484991447": {
+  "fit": "Java backend, cloud, microservices",
+  "gap": "Title may be too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4459351316": {
+  "fit": "Relevant location in the Netherlands",
+  "gap": "Data engineering is not his core expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479593249": {
+  "fit": "Matches Netherlands location and engineering background.",
+  "gap": "Solutions Engineering is sales-focused, not backend development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485530867": {
+  "fit": "Senior AI/ML backend engineer",
+  "gap": "Limited AI engineering experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=da0db70e2db18cf2": {
+  "fit": "Matches technical platform and DevOps skills",
+  "gap": "Dutch language required; government sector alignment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495260874": {
+  "fit": "Relevant technical expertise matches.",
+  "gap": "Tech Lead role is too senior/managerial.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497606707": {
+  "fit": "Backend Java, cloud experience",
+  "gap": "Unclear seniority, vague description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495217636": {
+  "fit": "Matches platform engineering and Kubernetes expertise.",
+  "gap": "Dutch government role, likely requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c9aa475a652c49b1": {
+  "fit": "Uses Python and Azure cloud stack.",
+  "gap": "Data engineering/BI focus; not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496046489": {
+  "fit": "Matches location and core backend skillset",
+  "gap": "Company size/tier and tech stack mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497659773": {
+  "fit": "DevOps focus, cloud experience",
+  "gap": "Not senior backend, unclear role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496962003": {
+  "fit": "Matches cloud infrastructure skill set.",
+  "gap": "Local, small company, low relevance to profile.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489648147": {
+  "fit": "Matches AI skill set and location.",
+  "gap": "Likely local, small company, unclear fit.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479979557": {
+  "fit": "backend experience aligns",
+  "gap": "missing specific data platform focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8c4a885afcd29c4b": {
+  "fit": "Right location and seniority level",
+  "gap": "Data engineering focus deviates from backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4465724178": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, likely management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495539307": {
+  "fit": "Right location and relevant platform engineering skills",
+  "gap": "Title is DevOps, lacks backend development focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496599743": {
+  "fit": "Matches technical backend and AI interest",
+  "gap": "Title ambiguity and startup risk concerns",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=73ccf7d3a00d14b5": {
+  "fit": "Location is in Netherlands.",
+  "gap": "Role is ServiceNow consulting, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489110597": {
+  "fit": "Java, cloud, backend",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
  }
 }
