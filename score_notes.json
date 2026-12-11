@@ -10548,5 +10548,65 @@
   "fit": "Strong cloud, Kubernetes, and platform skills match",
   "gap": "Title is DevOps, lacks specific stack details",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496653253": {
+  "fit": "Senior cloud, Java, Kubernetes experience",
+  "gap": "Limited backend focus, unclear domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496963005": {
+  "fit": "Matches backend Java focus.",
+  "gap": "Likely small, local company without global scale.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496647490": {
+  "fit": "Cloud, Java experience",
+  "gap": "Limited backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6b423a27a2882e44": {
+  "fit": "None, completely outside engineering expertise",
+  "gap": "Medior, M365/Helpdesk focused, not backend software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4424561368": {
+  "fit": "platform engineering, possible Java",
+  "gap": "domain mismatch, unclear tech",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496600526": {
+  "fit": "AI/ML background, cloud experience",
+  "gap": "Limited backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495036579": {
+  "fit": "AI/ML interest, finance domain",
+  "gap": "Junior level, not senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4406673050": {
+  "fit": "Java backend, cloud, microservices",
+  "gap": "not senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495276869": {
+  "fit": "Senior level, Java experience",
+  "gap": "Fullstack focus, frontend required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4197067048": {
+  "fit": "Java cloud backend",
+  "gap": "limited details on tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495176110": {
+  "fit": "backend, cloud, platform",
+  "gap": "lead title, product focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fdc4a656284eda77": {
+  "fit": "none",
+  "gap": "seniority, domain mismatch",
+  "by": "groq gpt-oss-120b"
  }
 }
