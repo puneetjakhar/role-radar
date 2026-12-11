@@ -9813,5 +9813,125 @@
   "fit": "Backend Java experience",
   "gap": "Unclear role, possible frontend",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500843994": {
+  "fit": "Python backend role",
+  "gap": "Senior level, Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498298057": {
+  "fit": "Right location and relevant platform engineering skills.",
+  "gap": "Role is SRE focused, not backend software development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498297089": {
+  "fit": "Matches AI/ML interest and location.",
+  "gap": "Role is strategic/physics-focused, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499762335": {
+  "fit": "Python focus, Netherlands location",
+  "gap": "Senior level, specific stack missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498286474": {
+  "fit": "Matches AI skills and location preference",
+  "gap": "Role is strategy-focused, not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493649539": {
+  "fit": "none",
+  "gap": "frontend stack, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=abeece6e7227f037": {
+  "fit": "Engineering role in Netherlands region.",
+  "gap": "Dutch language required, Data Engineering focus mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482284077": {
+  "fit": "Senior level, Netherlands location",
+  "gap": "Full stack role, non-preferred company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495579826": {
+  "fit": "Matches senior backend engineering title and location",
+  "gap": "Insufficient information on company and stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d3c89b5a6f9b0beb": {
+  "fit": "backend Java, no React",
+  "gap": "lacks Java, fullstack frontend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497235385": {
+  "fit": "None",
+  "gap": "Wrong seniority, technology stack, and role type.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=efadabffbe708bf9": {
+  "fit": "Technical engineering work in local region.",
+  "gap": "Requires Dutch language and lower seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493856347": {
+  "fit": "AI/ML experience",
+  "gap": "Medior seniority, not senior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496357216": {
+  "fit": "Senior backend role matches experience level",
+  "gap": "Full stack focus and non-target company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4478671452": {
+  "fit": "Matches location and seniority level.",
+  "gap": "OneStream is a financial platform, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496722085": {
+  "fit": "Based in Netherlands, tech-focused company.",
+  "gap": "Full stack role deviates from backend specialization.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496349140": {
+  "fit": "Senior SWE matches",
+  "gap": "Tech stack unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493896051": {
+  "fit": "Technical engineering role in Netherlands",
+  "gap": "Junior domain, lacks clear stack/seniority alignment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496330959": {
+  "fit": "None, essentially",
+  "gap": "Junior role significantly under-levels seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495439283": {
+  "fit": "technical background",
+  "gap": "pre-sales focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496074629": {
+  "fit": "Netherlands-based, relevant backend/developer technical scope",
+  "gap": "Role title ambiguous, lacks senior engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4453396506": {
+  "fit": "Right seniority and location for tech role",
+  "gap": "Solutions Engineering is customer-facing, not product engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495587798": {
+  "fit": "Backend Java role unclear",
+  "gap": "Insufficient details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4435160878": {
+  "fit": "Location matches",
+  "gap": "Role is entry-level; mismatch for senior profile",
+  "by": "gemini-3.1-flash-lite"
  }
 }
