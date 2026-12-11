@@ -11003,5 +11003,85 @@
   "fit": "Cloud, Kubernetes, Docker",
   "gap": "Not backend focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Tech-Lead-Core-Experience-Platform_JR_00147697-1": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=83c981c49443feef": {
+  "fit": "Python GCP AI greenfield project context",
+  "gap": "Dutch language required and fullstack focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=0fc5302a5e368ff0": {
+  "fit": "Build management and pipeline experience",
+  "gap": "Dutch language required and government role",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=cc6e132f7daa3c4b": {
+  "fit": "Backend Java, cloud, CI/CD",
+  "gap": "Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499156090": {
+  "fit": "Senior SWE in Netherlands fits core profile",
+  "gap": "Missing description, location outside Rotterdam, unknown sponsorship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492135932": {
+  "fit": "Senior role, Rotterdam location",
+  "gap": "C# stack, not Java/Kafka",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4466580395": {
+  "fit": "Data platform engineering at top Amsterdam firm",
+  "gap": "SRE focus rather than pure software development",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4485254383": {
+  "fit": "Location match in the Netherlands",
+  "gap": "Full stack title, missing tech stack context",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4484991389": {
+  "fit": "Ops focus, not backend",
+  "gap": "Dutch required, SRE",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4481112818": {
+  "fit": "Senior level role in the Netherlands",
+  "gap": "Fullstack focus and missing job description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496957128": {
+  "fit": "Java backend senior role",
+  "gap": "Relocation/visa unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4463863104": {
+  "fit": "Backend platform focus, Java, cloud",
+  "gap": "Missing stack details, unclear visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495406110": {
+  "fit": "DevOps, cloud, Kubernetes",
+  "gap": "Not backend focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493495936": {
+  "fit": "some technical background",
+  "gap": "role mismatch, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4387934282": {
+  "fit": "Location match, strong Kubernetes background",
+  "gap": "Lead title, agency recruiter, no description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496626716": {
+  "fit": "Platform Engineer, Java, cloud, microservices",
+  "gap": "insufficient job details",
+  "by": "groq gpt-oss-120b"
  }
 }
