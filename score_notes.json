@@ -12143,5 +12143,145 @@
   "fit": "Matches technical backend foundation.",
   "gap": "Data engineering focus not aligned with expertise.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6d07180b78ef3e51": {
+  "fit": "none",
+  "gap": "non-engineering role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500501865": {
+  "fit": "Right seniority and backend focus",
+  "gap": "Staff title risk; potentially irrelevant company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501348689": {
+  "fit": "Right location and tech stack alignment",
+  "gap": "Title is too senior, excludes management roles",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500837140": {
+  "fit": "Matches Senior title and Netherlands location",
+  "gap": "Primary stack is .NET, not Java/Python",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.werkendoejebij.nl/vacatures/tech-lead-identity-authentication-400981": {
+  "fit": "Senior backend experience",
+  "gap": "Tech lead title, possible Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fac6d270d9ce6227": {
+  "fit": "Technical backend role in Netherlands",
+  "gap": "Medior level; below Puneet's seniority and expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500269572": {
+  "fit": "Based in the Netherlands.",
+  "gap": "Data Science is explicitly excluded.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500197614": {
+  "fit": "AI/ML integration, strong backend experience",
+  "gap": "Research focus, scientist title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498093668": {
+  "fit": "Netherlands-based backend role",
+  "gap": "Primary stack is .NET, not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4486851149": {
+  "fit": "Relevant location and technology industry experience.",
+  "gap": "Commercial role, not core software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4383267328": {
+  "fit": "Java, cloud, AI experience",
+  "gap": "Architect focus, Amsterdam location",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=3da31164e3f7ede8": {
+  "fit": "Matches AI/Engineering stack and senior level",
+  "gap": "Language barrier risk; e-commerce domain mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4453076963": {
+  "fit": "Location is in the Netherlands.",
+  "gap": "Irrelevant role, likely non-software engineering focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=de8cfad8bb92a4d4": {
+  "fit": "Java API backend",
+  "gap": "Junior seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494495767": {
+  "fit": "Matches seniority and backend focus",
+  "gap": "PHP tech stack mismatch; wrong primary language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494604504": {
+  "fit": "Senior Backend role in the Netherlands",
+  "gap": "PHP tech stack mismatch; wrong primary languages",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2b0dde2951476400": {
+  "fit": "none",
+  "gap": "frontend focus, no Java backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=34f55ca8c09e9b80": {
+  "fit": "Technical domain, Netherlands location",
+  "gap": "QA/Verification role mismatch, likely Dutch-speaking",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f922468b4cbe07e5": {
+  "fit": "Matches infrastructure, cloud, and DevOps background.",
+  "gap": "Role is infra-focused, not backend software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2e91d6ee89394f72": {
+  "fit": "Matches technical stack and platform engineering experience",
+  "gap": "Dutch language proficiency likely expected by NN",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494790700": {
+  "fit": "cloud, Kubernetes, Docker expertise",
+  "gap": "backend focus missing, devops title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482217298": {
+  "fit": "Matches senior platform engineering and location",
+  "gap": "Company not in preferred list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=51ec653a11920abb": {
+  "fit": "None, completely outside target engineering profile.",
+  "gap": "IT infrastructure role, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3de383baade8a437": {
+  "fit": "Java backend API",
+  "gap": "Junior level, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4473786649": {
+  "fit": "Strong match for Platform Engineering and stack",
+  "gap": "Staff level title exceeds preferred seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493875620": {
+  "fit": "Matches AI skills and local location",
+  "gap": "Consultancy model differs from product engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493815223": {
+  "fit": "Java backend senior role",
+  "gap": "Lead title, temporary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496375251": {
+  "fit": "Matches technical stack and platform engineering focus",
+  "gap": "Medior title is too junior for Puneet",
+  "by": "gemini-3.1-flash-lite"
  }
 }
