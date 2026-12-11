@@ -10928,5 +10928,80 @@
   "fit": "Senior backend experience",
   "gap": "Staff title, SRE focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500119607": {
+  "fit": "Senior backend experience",
+  "gap": "Full stack, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.brunel.net/en/jobs/as-build-coordinator-cr-308988": {
+  "fit": "none",
+  "gap": "Non-tech role, wrong domain, wrong experience level",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=743d8fb0ffb7f3ca": {
+  "fit": "Based in the Netherlands",
+  "gap": "Requires Dutch language and embedded C development",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4501325291": {
+  "fit": "senior backend experience",
+  "gap": "teamlead title, data focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500114959": {
+  "fit": "Located in the Netherlands",
+  "gap": "Mobile Android role instead of backend",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4501339470": {
+  "fit": "Backend experience present",
+  "gap": "Full stack, likely frontend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501334519": {
+  "fit": "Location match in Rotterdam",
+  "gap": "Requires Dutch language and junior level",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500133300": {
+  "fit": "AI/ML experience",
+  "gap": "Principal title, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500119653": {
+  "fit": "AI/ML focus, senior backend experience",
+  "gap": "Limited info, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4297749031": {
+  "fit": "Java/backend experience",
+  "gap": "fullstack, frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501312926": {
+  "fit": "Python backend, relocation possible",
+  "gap": "Not senior, visa unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492166969": {
+  "fit": "Matches cloud infrastructure and DevOps technical stack",
+  "gap": "Missing job description details and non-target company",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4484548018": {
+  "fit": "AI/ML experience, Java background",
+  "gap": "AI focus, finance domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479981461": {
+  "fit": "cloud and devops experience",
+  "gap": "backend focus missing, security emphasis",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491258798": {
+  "fit": "Cloud, Kubernetes, Docker",
+  "gap": "Not backend focus",
+  "by": "groq gpt-oss-120b"
  }
 }
