@@ -11368,5 +11368,125 @@
   "fit": "Alignment with AI and Cloud engineering domains",
   "gap": "Likely requires Dutch fluency for government agency",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499165444": {
+  "fit": "Backend Java experience missing",
+  "gap": "C++ focus, lead title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6fac64bb598d65d5": {
+  "fit": "Strong platform skills, cloud stack, local role.",
+  "gap": "KPN culture differs from target tech product firms.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500130861": {
+  "fit": "Matches AI/ML interest and location",
+  "gap": "Lack of job description prevents accurate assessment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499138433": {
+  "fit": "Senior backend/Java experience",
+  "gap": "Unclear responsibilities, location",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8476439": {
+  "fit": "Top-tier fintech company, senior engineering level",
+  "gap": "Primary stack is C++, not Java/Python",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4475188199": {
+  "fit": "Platform engineer, Java/cloud experience",
+  "gap": "Missing detailed tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479835648": {
+  "fit": "Matches Kubernetes and cloud engineering skills",
+  "gap": "Likely requires Dutch, niche company size",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4477130766": {
+  "fit": "Matches Rotterdam location and backend focus",
+  "gap": "Full-stack requirement and agency domain mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494699039": {
+  "fit": "Relevant technical domain (AI/ML).",
+  "gap": "Apprentice title is too junior for senior.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4330917067": {
+  "fit": "none",
+  "gap": "lead, Power Platform focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4478198811": {
+  "fit": "Matches target role title and seniority.",
+  "gap": "Company not on preferred list, minimal info.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494674659": {
+  "fit": "Software engineering role in the Netherlands",
+  "gap": "Junior/mid title, vague requirements, small company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496600353": {
+  "fit": "Senior SWE title",
+  "gap": "no stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4484229389": {
+  "fit": "None",
+  "gap": "Fullstack/Frontend focus, mismatched tech stack, local role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493442477": {
+  "fit": "Netherlands-based location",
+  "gap": "Wrong primary language, role type, and seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494948486": {
+  "fit": "Observability aligns with his stack",
+  "gap": "No clear seniority or domain details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479548960": {
+  "fit": "Matches Senior Platform Engineer role target",
+  "gap": "Likely requires Dutch fluency/security clearance",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494658718": {
+  "fit": "High-tier company, relevant location",
+  "gap": "Role is client-facing, lacks backend engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494938454": {
+  "fit": "AI/ML focus, senior engineer",
+  "gap": "Limited Java/backend emphasis",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ea6b329d3044acf3": {
+  "fit": "Technical role in the Netherlands",
+  "gap": "Dutch language, citizenship, and clearance required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=62abb12f1689b50a": {
+  "fit": "Matches backend focus and cloud environment",
+  "gap": "Tech stack mismatch, heavy emphasis on .NET/frontend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496601656": {
+  "fit": "Matches senior backend engineer job title",
+  "gap": "Recruitment agency job, potentially low-tier company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4367192401": {
+  "fit": "Cloud, Kubernetes experience",
+  "gap": "Not backend focus, title mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494951021": {
+  "fit": "Based in Netherlands",
+  "gap": "Primary stack is Java, not .Net",
+  "by": "gemini-3.1-flash-lite"
  }
 }
