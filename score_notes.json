@@ -11083,5 +11083,25 @@
   "fit": "Platform Engineer, Java, cloud, microservices",
   "gap": "insufficient job details",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=716d6faa596e1d89": {
+  "fit": "Senior platform, Java/cloud experience",
+  "gap": "stack details unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499139746": {
+  "fit": "Platform role, Java possible",
+  "gap": "Unclear tech stack, location",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=acd1acdda5313a5f": {
+  "fit": "Python, integration experience",
+  "gap": "lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4470936025": {
+  "fit": "some tech relevance",
+  "gap": "pre-sales focus",
+  "by": "groq gpt-oss-120b"
  }
 }
