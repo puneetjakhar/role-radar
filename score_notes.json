@@ -11903,5 +11903,130 @@
   "fit": "cloud focus, Java background",
   "gap": "unspecified tech stack, vague",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d3154eab2365cb08": {
+  "fit": "backend Java, cloud, Kafka",
+  "gap": "senior level, Vue front‑end",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ed5693352dc4fe96": {
+  "fit": "Excellent role match, AI/Platform stack alignment.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2c3d1bea9c0e88d7": {
+  "fit": "Matches backend integration experience",
+  "gap": "Heavy focus on iOS, Angular, and C#.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500188289": {
+  "fit": "Matches platform engineering skills and location",
+  "gap": "Company size, potential tech stack misalignment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=df3bce8f74a220ae": {
+  "fit": "Senior platform, cloud/Kubernetes, Java background",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=edf486cd8db64894": {
+  "fit": "Perfect stack match, AI engineering, senior level.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485834958": {
+  "fit": "Matches cloud/infrastructure stack skills",
+  "gap": "DevOps title, missing job description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491619721": {
+  "fit": "DevOps, cloud, automation",
+  "gap": "Not backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494647262": {
+  "fit": "Matches AI/ML skill set and engineering focus",
+  "gap": "Company is not a top-tier target",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494947096": {
+  "fit": "Matches AI engineering and technical stack",
+  "gap": "Data science role outside preferred engineering scope",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494652144": {
+  "fit": "AI/ML focus",
+  "gap": "Senior backend missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487249675": {
+  "fit": "none",
+  "gap": "Mobile role mismatch, target is backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4452586929": {
+  "fit": "Matches location and technical platform engineering skills",
+  "gap": "Forward deployed role often requires client facing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494640309": {
+  "fit": "Senior backend Java role",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494640203": {
+  "fit": "Matches target role and seniority perfectly.",
+  "gap": "Company is consultancy, not a product company.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494649403": {
+  "fit": "Matches technical location preference",
+  "gap": "Title is management; Puneet avoids management roles",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494643546": {
+  "fit": "AI/ML focus, matches tech interests",
+  "gap": "Not backend senior, different title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0e1049dca8cce8fd": {
+  "fit": "Netherlands based, backend focus components exist.",
+  "gap": "Full stack, non-tech company, ambiguous stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=306b0db6b6e4075a": {
+  "fit": "Matches cloud stack and AI interest",
+  "gap": "Data engineering focus, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494914388": {
+  "fit": "Matches Senior Platform Engineer experience and stack",
+  "gap": "Company not on preferred list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494633222": {
+  "fit": "Java backend, cloud, microservices expertise",
+  "gap": "Security focus, limited job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4197059918": {
+  "fit": "Strong cloud, Kubernetes, and CI/CD skills",
+  "gap": "DevOps focus; ChipSoft often requires Dutch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494643217": {
+  "fit": "Cloud/Platform engineering matches Puneet's skillset",
+  "gap": "Missing job details, potentially small company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4399993337": {
+  "fit": "cloud/devops experience",
+  "gap": "infra focus, seniority mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494633374": {
+  "fit": "Matches location and cloud expertise",
+  "gap": "Wrong seniority, title, and role focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
