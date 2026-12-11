@@ -162,7 +162,7 @@
     "visa_support": null,
     "relocation_support": null,
     "date_posted": "2026-08-17",
-    "description": "Job Application for Staff Engineer - Banking Products at Adyen Staff Engineer - Banking Products Amsterdam Apply This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Opportunity As a Staff Engineer in Banking, you\u2019ll contribute in a game-changing way to build, release, grow and scale Adyen\u2019s banking products, such as Bank Accounts, Payouts, and Liquidity management, defining how our customers hold and manage their finances. These products are strategic and heavily influential to the future success of Adyen. We\u2019re in a pivotal moment to shape the technical foundation, execution strategy, and product capabilities and innovation in a truly global fashion. You\u2019ll partner closely with product, commercial leadership, as well as eng leadership both in Banking/Financial Products as well as across Adyen Solutions to grow these products into global solutions\u2014leveraging your engineering expertise, design instincts, and ability to drive resolutions to lead through technical complexity and scale. You will be working across time zones, while playing a technical leadership role with high visibility, global scope, and direct impact on the future of Adyen. What you\u2019ll do Set a new standard on quality, reliability and robustness by driving systematic as well as tactical changes in our engineering systems, attention to design details, and engineering practices. Help the engineering team make long-term optimal technical decisions that lead to scalable and maintainable systems, by doing this yourself as well as coaching others. Be a close partner with our product team to design, define, and shape new product offerings. Be the forefront problem solver to customer problems and needs. Be a pilot in researching and prototyping new product ideas and space. Be a major contributor to foster a culture of engineering excellence, ownership, and collaboration. Be a great mentor and coach to others; make a positive impact on helping others grow their professional skills and career. Who you are You have a proven track record of designing, building, scaling, running large and complex engineering systems. You have a diverse set of learning from past decisions you made, good and bad. You make a team deliver faster and better. You deeply care about customer needs and experience. You take pride in your work not because of the actions you took, but rather the customers\u2019 feedback. You have rich experience and are constantly optimizing for solving the problems with great (cost) efficiency, while balancing sustainability over the long term. You have prior experience with financial infrastructure, ideally in issuing, banking, treasury, and/or embedded finance. You are experienced in coaching and mentoring other engineers, as well as in driving technical discussion to sound conclusion/decision especially when different opinions present. Experience in working cross-functionally, especially across product, engineering, and commercial, is a strong plus. Minimum Qualifications: 10+ years of engineering experience in designing and building software. Prior experience in functioning as a (senior) Staff Engineer / Tech Lead in comparable tech companies, serving organizations of around 30 engineers. Our Diversity, Equity and Inclusion commitments Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you\u2019re from, we welcome you to be your true self at Adyen. Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! What\u2019s next? Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don\u2019t be afraid to let us know if you need more flexibility. This role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles. Cre",
+    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp; For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Opportunity As a Staff Engineer in Banking, you\u2019ll contribute in a game-changing way to build, release, grow and scale Adyen\u2019s banking products, such as Bank Accounts, Payouts, and Liquidity management, defining how our customers hold and manage their finances. These products are strategic and heavily influential to the future success of Adyen. We\u2019re in a pivotal moment to shape the technical foundation, execution strategy, and product capabilities and innovation in a truly global fashion. You\u2019ll partner closely with product, commercial leadership, as well as eng leadership both in Banking/Financial Products as well as across Adyen Solutions to grow these products into global solutions\u2014leveraging your engineering expertise, design instincts, and ability to drive resolutions to lead through technical complexity and scale. You will be working across time zones, while playing a technical leadership role with high visibility, global scope, and direct impact on the future of Adyen. What you\u2019ll do Set a new standard on quality, reliability and robustness by driving systematic as well as tactical changes in our engineering systems, attention to design details, and engineering practices. Help the engineering team make long-term optimal technical decisions that lead to scalable and maintainable systems, by doing this yourself as well as coaching others. Be a close partner with our product team to design, define, and shape new product offerings. Be the forefront problem solver to customer problems and needs. Be a pilot in researching and prototyping new product ideas and space. Be a major contributor to foster a culture of engineering excellence, ownership, and collaboration. Be a great mentor and coach to others; make a positive impact on helping others grow their professional skills and career. Who you are You have a proven track record of designing, building, scaling, running large and complex engineering systems. You have a diverse set of learning from past decisions you made, good and bad. You make a team deliver faster and better. You deeply care about customer needs and experience.&nbsp; You take pride in your work not because of the actions you took, but rather the customers\u2019 feedback. You have rich experience and are constantly optimizing for solving the problems with great (cost) efficiency, while balancing s",
     "notes": "Dept: Development. Via Greenhouse board.",
     "first_seen": "2026-08-17",
     "last_seen": "2026-12-11"
@@ -1055,6 +1055,20 @@
     "last_seen": "2026-12-11"
   },
   {
+    "company": "Takeaway.com Group B.V.",
+    "job_title": "Platform Engineer",
+    "location": "Netherlands",
+    "careers_url": "https://careers.justeattakeaway.com/global/en/c/tech-product-jobs",
+    "job_url": "https://careers.justeattakeaway.com/global/en/job/R_054151/Platform-Engineer",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-11"
+  },
+  {
     "company": "GitLab Netherlands B.V.",
     "job_title": "Senior Solutions Architect - NL",
     "location": "Remote, Netherlands",
@@ -1601,6 +1615,20 @@
     "last_seen": "2026-12-11"
   },
   {
+    "company": "Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek TNO",
+    "job_title": "DevOps Virtualisation Engineer - The Hague/Hybrid\nwerklocatie:\nThe Hague\nwerkenopafstand:\nHybrid\nopleidingsniveau:\nBache",
+    "location": "Netherlands",
+    "careers_url": "https://www.tno.nl/en/careers/vacancies/",
+    "job_url": "https://www.tno.nl/en/careers/vacancies/2026/06/virtualisation-engineer-hague-hybrid/",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-11"
+  },
+  {
     "company": "Brunel Nederland B.V.",
     "job_title": "Head of Quality Assurance\n\nQatar\n\nAcademic Bachelor\n\nNot applicable\n\n* Support and assist the Chief Major Projects Offic",
     "location": "Netherlands",
@@ -1982,21 +2010,6 @@
     "stale": true
   },
   {
-    "company": "Takeaway.com Group B.V.",
-    "job_title": "Platform Engineer",
-    "location": "Netherlands",
-    "careers_url": "https://careers.justeattakeaway.com/global/en/c/tech-product-jobs",
-    "job_url": "https://careers.justeattakeaway.com/global/en/job/R_054151/Platform-Engineer",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
-    "stale": true
-  },
-  {
     "company": "NVIDIA Netherlands B.V.",
     "job_title": "Senior Software System Architect, AI Factory Management",
     "location": "Netherlands, Remote",
@@ -2007,21 +2020,6 @@
     "date_posted": null,
     "notes": "Via Workday API.",
     "first_seen": "2026-05-28",
-    "last_seen": "2026-12-11",
-    "stale": true
-  },
-  {
-    "company": "Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek TNO",
-    "job_title": "DevOps Virtualisation Engineer - The Hague/Hybrid\nwerklocatie:\nThe Hague\nwerkenopafstand:\nHybrid\nopleidingsniveau:\nBache",
-    "location": "Netherlands",
-    "careers_url": "https://www.tno.nl/en/careers/vacancies/",
-    "job_url": "https://www.tno.nl/en/careers/vacancies/2026/06/virtualisation-engineer-hague-hybrid/",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-12-10",
     "last_seen": "2026-12-11",
     "stale": true
   },
