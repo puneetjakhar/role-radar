@@ -11488,5 +11488,65 @@
   "fit": "Based in Netherlands",
   "gap": "Primary stack is Java, not .Net",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8982504002": {
+  "fit": "AI/ML focus, senior experience",
+  "gap": "Not primary backend engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://career.sigma.software/vacancy/middle-devops-engineer-16/": {
+  "fit": "DevOps, cloud, Netherlands location",
+  "gap": "Senior backend focus, lower seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fa6c2a40178d1cab": {
+  "fit": "Senior platform/backend, cloud, Java likely",
+  "gap": "unclear tech stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501335353": {
+  "fit": "Backend experience, lacks specifics",
+  "gap": "Full stack, no description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501377323": {
+  "fit": "Senior backend experience",
+  "gap": "Lead title, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501366778": {
+  "fit": "Java engineer role in South Holland",
+  "gap": "Missing description and potential visa or language issues",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=a5da264c28292ff4": {
+  "fit": "Python/Azure data platform",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501341463": {
+  "fit": "Backend role possible",
+  "gap": "Missing stack/company details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499141196": {
+  "fit": "Senior backend Java, cloud experience",
+  "gap": "Unclear domain, data focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=10948c8a4244dcb9": {
+  "fit": "backend cloud experience",
+  "gap": "data engineering focus, Azure",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500149804": {
+  "fit": "AI/ML engineering aligns",
+  "gap": "Unclear backend responsibilities",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501377118": {
+  "fit": "cloud, Java, microservices, cloud-native",
+  "gap": "unspecified stack, unclear domain",
+  "by": "groq gpt-oss-120b"
  }
 }
