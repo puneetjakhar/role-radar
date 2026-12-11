@@ -10373,5 +10373,75 @@
   "fit": "Matches cloud expertise and seniority level.",
   "gap": "Brain Corp not in preferred company list.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499770963": {
+  "fit": "GCP cloud experience",
+  "gap": "Data engineering focus, not senior backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486768383": {
+  "fit": "Backend engineering experience",
+  "gap": ".NET focus, not senior title",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f281f2385e49ee2f": {
+  "fit": "backend Java experience",
+  "gap": "architect title, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496941821": {
+  "fit": "Senior backend, Java, cloud",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496946612": {
+  "fit": "none",
+  "gap": "PHP, lead, no visa sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496944784": {
+  "fit": "none",
+  "gap": "Wrong stack, language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493820975": {
+  "fit": "backend experience, Java",
+  "gap": "full stack, no visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495015874": {
+  "fit": "AI focus but webapps emphasis",
+  "gap": "Limited backend Java, possible Dutch requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6cef8adeba88a8c8": {
+  "fit": "Java, cloud, Kubernetes match",
+  "gap": "senior level required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=555d17572f6b9c42": {
+  "fit": "AI/ML interest",
+  "gap": "Dutch required, backend focus mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ef1d303ee4c1ac5": {
+  "fit": "AI/ML, cloud, senior level",
+  "gap": "Java/backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493838050": {
+  "fit": "none",
+  "gap": "mobile focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495556265": {
+  "fit": "Senior backend role",
+  "gap": "Possible Dutch requirement, no visa sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=76bd9d982892c9e2": {
+  "fit": "Ops/maintenance, some backend",
+  "gap": "Senior backend, Java focus missing",
+  "by": "groq gpt-oss-120b"
  }
 }
