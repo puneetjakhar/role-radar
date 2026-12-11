@@ -10848,5 +10848,85 @@
   "fit": "backend experience",
   "gap": "ops focus, no Java/Kafka",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fd7661f03113d440": {
+  "fit": "Azure cloud experience",
+  "gap": "Data engineering focus, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bfa117e1733b7c26": {
+  "fit": "Java ecosystem usage",
+  "gap": "QA/testing role and Dutch text",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=0f656ad53196d787": {
+  "fit": "AI/ML, Python, data pipelines",
+  "gap": "medior level, not senior backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501337132": {
+  "fit": "Senior AI role in Randstad Netherlands",
+  "gap": "Missing job description and agency listing",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499119844": {
+  "fit": "some Java/cloud knowledge",
+  "gap": "pre-sales focus, not senior dev",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500109814": {
+  "fit": "Matches cloud and platform skill set.",
+  "gap": "DevOps role, lacks backend software engineering depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499797935": {
+  "fit": "Top company, Netherlands location, strong tech background",
+  "gap": "Solutions Architect role, customer-facing, missing job details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4484996115": {
+  "fit": "Senior Java backend role",
+  "gap": "Company tier lower",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491628704": {
+  "fit": "cloud, automation, Java experience",
+  "gap": "limited backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495284176": {
+  "fit": "AI/ML integration",
+  "gap": "limited backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e3d647e1988aa47b": {
+  "fit": "Backend focus, Java experience",
+  "gap": "C# primary, limited stack match",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479965810": {
+  "fit": "Platform Engineer aligns",
+  "gap": "Stack details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4470418649": {
+  "fit": "senior backend experience",
+  "gap": "fullstack, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4481110875": {
+  "fit": "Senior backend experience",
+  "gap": "Missing role details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495291341": {
+  "fit": "DevOps, cloud, Kubernetes",
+  "gap": "Lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490239469": {
+  "fit": "Senior backend experience",
+  "gap": "Staff title, SRE focus",
+  "by": "groq gpt-oss-120b"
  }
 }
