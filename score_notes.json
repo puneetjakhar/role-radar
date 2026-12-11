@@ -10138,5 +10138,115 @@
   "fit": "Matches technical infrastructure and automation focus.",
   "gap": "Requires Dutch fluency, government role, infrastructure focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499789397": {
+  "fit": "senior backend experience",
+  "gap": "manager title, no visa info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5534daa6cf691c6a": {
+  "fit": "Right role level and location",
+  "gap": "Dutch language required; stack mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497169253": {
+  "fit": "none",
+  "gap": "Low-code platform role lacks engineering complexity",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495527065": {
+  "fit": "Senior platform, Java, cloud, microservices",
+  "gap": "company unknown, limited info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f90ffadcef5d2ee3": {
+  "fit": "None, technical stack is completely different.",
+  "gap": "Requires Dutch, Windows-focus, lacks backend development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489603446": {
+  "fit": "Matches technical complexity and local location",
+  "gap": "Agency role, unclear tech stack, imprecise fit",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495041178": {
+  "fit": "Senior level and location are matches",
+  "gap": "Fullstack role is not preferred",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f4f970ed9fcdda87": {
+  "fit": "Backend Java, no CV expertise",
+  "gap": "Lacks computer vision experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=79181c8dd69af8c4": {
+  "fit": "None",
+  "gap": "Sales role, not engineering; requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487030140": {
+  "fit": "Matches seniority, stack, and local location",
+  "gap": "Company not on preferred list",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bd9c8d6e7ee138b5": {
+  "fit": "data engineering, cloud, Kafka",
+  "gap": "no Java focus, lower seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496374973": {
+  "fit": "Relevant technical scope and location",
+  "gap": "Recruiter agency, unclear role, insufficient description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495085223": {
+  "fit": "Relevant platform engineering and cloud background",
+  "gap": "Company size and role scope unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495526077": {
+  "fit": "AI/ML interest",
+  "gap": "not senior backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493842457": {
+  "fit": "Matches technical profile and location.",
+  "gap": "Lack of description, company tier unknown.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495513545": {
+  "fit": "Matches desired location and general role type",
+  "gap": "Lack of description, likely low-tier agency role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496941592": {
+  "fit": "none",
+  "gap": "Wrong stack, Windows focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d8a84b21abede27": {
+  "fit": "None",
+  "gap": "Public sector, security specialist focus, not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dd65b6c351a45668": {
+  "fit": "Matches cloud and Python technical skills.",
+  "gap": "Wrong role, government sector, likely requires Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e7e37456fc438ab0": {
+  "fit": "Based in Amsterdam with distributed processing",
+  "gap": "Medior level and Ruby on Rails stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=a24c7c05201be9d5": {
+  "fit": "Java/cloud/Kafka experience",
+  "gap": "Limited Golang, ops focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b0e10ce5a4464d82": {
+  "fit": "Matches technical stack (Kubernetes, CI/CD, Microservices)",
+  "gap": "Public sector, likely requires Dutch language fluency",
+  "by": "gemini-3.1-flash-lite"
  }
 }
