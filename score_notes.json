@@ -12633,5 +12633,20 @@
   "fit": "Java/Kotlin, Kafka, senior backend",
   "gap": "May require Dutch language",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4449011661": {
+  "fit": "Backend Java, cloud experience",
+  "gap": "Company not preferred",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4485256366": {
+  "fit": "Java Software Engineer role in Netherlands",
+  "gap": "Defense sector usually requires Dutch citizenship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4489591502": {
+  "fit": "Matches Java backend technical stack",
+  "gap": "Requires Dutch language fluency, not a fit",
+  "by": "gemini-3.1-flash-lite"
  }
 }
