@@ -12578,5 +12578,10 @@
   "fit": "Matches location and platform engineering focus",
   "gap": "Title is too senior and description missing",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9dd36d145702a791": {
+  "fit": "Matches backend and engineering role preference",
+  "gap": "Requires Dutch language fluency",
+  "by": "gemini-3.1-flash-lite"
  }
 }
