@@ -12588,5 +12588,30 @@
   "fit": "Netherlands location matches",
   "gap": "Junior title, wrong seniority, consulting environment",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499148744": {
+  "fit": "AI/ML focus",
+  "gap": "lead title, non‑Java, visa unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501331851": {
+  "fit": "Matches backend and platform engineering expertise",
+  "gap": "Title exceeds target; possible team management requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501581585": {
+  "fit": "Software Engineer title in the Netherlands",
+  "gap": "Missing job description to evaluate stack fit",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500552460": {
+  "fit": "Matches platform engineering skillset.",
+  "gap": "Lack of job description, potential company mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a3ee0273277accd2": {
+  "fit": "Azure integration, SQL, API development",
+  "gap": "Dutch text implies local context, manufacturing domain",
+  "by": "gemini-3.5-flash"
  }
 }
