@@ -12513,5 +12513,10 @@
   "fit": "Rotterdam location and engineering role alignment",
   "gap": "Forward deployed role often client-facing integration",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d916a5d68b639e3": {
+  "fit": "Software engineer role match",
+  "gap": "Dutch language required and government domain",
+  "by": "gemini-3.5-flash"
  }
 }
