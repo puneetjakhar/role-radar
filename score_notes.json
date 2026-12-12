@@ -12623,5 +12623,15 @@
   "fit": "Technical automation and CI/CD environment",
   "gap": "Dutch language required and Windows focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500561247": {
+  "fit": "Matches platform engineering expertise and seniority",
+  "gap": "Company is a recruiter, not product-focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476743712": {
+  "fit": "Java/Kotlin, Kafka, senior backend",
+  "gap": "May require Dutch language",
+  "by": "groq gpt-oss-120b"
  }
 }
