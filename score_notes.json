@@ -12613,5 +12613,15 @@
   "fit": "Azure integration, SQL, API development",
   "gap": "Dutch text implies local context, manufacturing domain",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492963454": {
+  "fit": "none",
+  "gap": "different role, network focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6e31e02f861f8dd3": {
+  "fit": "Technical automation and CI/CD environment",
+  "gap": "Dutch language required and Windows focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
