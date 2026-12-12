@@ -12493,5 +12493,20 @@
   "fit": "Preferred company, matches technical stack and location.",
   "gap": "none",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=37d95189111bc0d7": {
+  "fit": "some data pipeline experience",
+  "gap": "senior level, different domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499173721": {
+  "fit": "Matches Senior level, location, and backend stack",
+  "gap": "Repository team domain alignment is unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501555435": {
+  "fit": "Matches backend software engineering role type.",
+  "gap": "Dutch public sector requires fluent Dutch language.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
