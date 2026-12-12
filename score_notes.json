@@ -12518,5 +12518,10 @@
   "fit": "Software engineer role match",
   "gap": "Dutch language required and government domain",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499517490": {
+  "fit": "AI role location matches Puneet's target area",
+  "gap": "Solutions engineering focus and missing job description",
+  "by": "gemini-3.5-flash"
  }
 }
