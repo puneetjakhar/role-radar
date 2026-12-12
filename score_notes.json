@@ -12523,5 +12523,25 @@
   "fit": "AI role location matches Puneet's target area",
   "gap": "Solutions engineering focus and missing job description",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500150743": {
+  "fit": "AI focus aligns",
+  "gap": "Senior title unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501362854": {
+  "fit": "Matches seniority and tech-heavy background",
+  "gap": "Primary focus is backend, not full-stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500150847": {
+  "fit": "Senior level and Netherlands location match.",
+  "gap": "Wrong tech stack; full-stack focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500158178": {
+  "fit": "Located in Netherlands",
+  "gap": "Junior level, full stack, not Puneet's focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
