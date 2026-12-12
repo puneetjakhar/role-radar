@@ -12583,5 +12583,10 @@
   "fit": "Matches backend and engineering role preference",
   "gap": "Requires Dutch language fluency",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499538140": {
+  "fit": "Netherlands location matches",
+  "gap": "Junior title, wrong seniority, consulting environment",
+  "by": "gemini-3.1-flash-lite"
  }
 }
