@@ -12543,5 +12543,10 @@
   "fit": "Located in Netherlands",
   "gap": "Junior level, full stack, not Puneet's focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500168989": {
+  "fit": "Location and cloud focus match",
+  "gap": "Junior infra role, irrelevant for senior dev",
+  "by": "gemini-3.1-flash-lite"
  }
 }
