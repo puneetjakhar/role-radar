@@ -12548,5 +12548,35 @@
   "fit": "Location and cloud focus match",
   "gap": "Junior infra role, irrelevant for senior dev",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499665628": {
+  "fit": "C# experience",
+  "gap": "not Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499539109": {
+  "fit": "Netherlands location",
+  "gap": "Junior role, wrong seniority, consultancy environment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=71b5793d60d3cd2e": {
+  "fit": "Strong cloud/platform engineering alignment",
+  "gap": "Heavy operational focus, less development/coding",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499524778": {
+  "fit": "AI/ML focus, senior level",
+  "gap": "Data emphasis, consultancy culture",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501586434": {
+  "fit": "Matches location and seniority level",
+  "gap": "Wrong primary language, stack, and domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501547856": {
+  "fit": "Matches location and platform engineering focus",
+  "gap": "Title is too senior and description missing",
+  "by": "gemini-3.1-flash-lite"
  }
 }
