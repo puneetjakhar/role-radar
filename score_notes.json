@@ -15103,5 +15103,45 @@
   "fit": "Matches Kubernetes and Platform Engineering skillset.",
   "gap": "Missing company details/sponsorship/tech stack confirmation.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.bol.com/en/job/lead-engineer-delivery-network-management/": {
+  "fit": "Leadership, Java experience",
+  "gap": "Logistics focus, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=26a7f71277d31a36": {
+  "fit": "AI-focused modernization and platform engineering context",
+  "gap": "Dutch language, stack mismatch, salary, location policy",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502104781": {
+  "fit": "None, zero information provided.",
+  "gap": "No job description provided to evaluate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6224faa30d5cc5ad": {
+  "fit": "Software experience with cloud environments",
+  "gap": "Data engineering focus, Dutch language requirement, underpaid",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502120012": {
+  "fit": "Senior backend Java role at Adyen",
+  "gap": "Unclear specific tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-eng-simulation-hpc-optimization-j00362156": {
+  "fit": "ASML is top IND sponsor in Netherlands",
+  "gap": "Specialized HPC simulation role outside main backend domain",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4384594772": {
+  "fit": "Senior SRE, Java/Kubernetes experience",
+  "gap": "Unclear tech stack, sponsorship details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c42f0bd8fabfaaa4": {
+  "fit": "Large fintech, likely IND sponsor.",
+  "gap": "Full stack, .NET/Angular, lower salary range.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
