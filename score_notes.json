@@ -15143,5 +15143,70 @@
   "fit": "Large fintech, likely IND sponsor.",
   "gap": "Full stack, .NET/Angular, lower salary range.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=74aedc6c254ff399": {
+  "fit": "Java backend experience",
+  "gap": "Research-focused, Python/C++ needed",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501152994": {
+  "fit": "Large fintech, likely visa sponsor",
+  "gap": "Role is Full Stack, candidate is Backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f9c58b8c71c1fbe5": {
+  "fit": "Rotterdam location and Java stack match",
+  "gap": "Dutch language requirement implicit and unclear sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f58d60d335877a52": {
+  "fit": "High-tech engineering environment",
+  "gap": "Dutch language requirement, embedded/low-level C++ stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a2e7d2f0de91dc50": {
+  "fit": "lead engineering experience",
+  "gap": "Dutch fluency, PLC/SCADA focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c83d362bc089ac8a": {
+  "fit": "none",
+  "gap": "sales focus, unrelated tech",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503098325": {
+  "fit": "Backend Java experience",
+  "gap": "Unclear role, likely non‑Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=91a77c7045af41d4": {
+  "fit": "AI experience",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ed9888b98b853efe": {
+  "fit": "none",
+  "gap": "Dutch fluency, field‑work trainee role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.booking.com/booking/jobs/13402": {
+  "fit": "Senior backend experience",
+  "gap": "Full stack, unknown tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490891652": {
+  "fit": "Java expertise missing",
+  "gap": "TypeScript focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492133437": {
+  "fit": "none",
+  "gap": "TypeScript/Node.js focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503069883": {
+  "fit": "none",
+  "gap": "insufficient job details",
+  "by": "groq gpt-oss-120b"
  }
 }
