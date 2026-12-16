@@ -15493,5 +15493,20 @@
   "fit": "Role title matches expertise",
   "gap": "Insufficient information to confirm visa sponsorship",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f4399d9f1b577b94": {
+  "fit": "Senior backend experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0731066046c08a4c": {
+  "fit": "Software role in the Netherlands",
+  "gap": "Hardware/PLC/Controls engineering is outside candidate expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a8fc90f1d4ad6a4b": {
+  "fit": "No alignment with candidate's seniority or stack.",
+  "gap": "OT/PLC industrial automation, Dutch language, MBO level.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
