@@ -15383,5 +15383,65 @@
   "fit": "Software engineer role type",
   "gap": "Insufficient information to verify sponsorship or stack",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502152454": {
+  "fit": "none",
+  "gap": "embedded C/C++ focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/bolcomen/jobs/8928049002": {
+  "fit": "Top tier Dutch sponsor, Java/Platform alignment",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501426931": {
+  "fit": "Right location and senior-level seniority.",
+  "gap": "Title implies management; role details missing.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502138075": {
+  "fit": "The Hague location is convenient.",
+  "gap": "Data engineering focus, lacks necessary backend focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479403309": {
+  "fit": "DevOps, Kubernetes, cloud",
+  "gap": "Unclear tech stack, possible language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4525f37f6fcde7ea": {
+  "fit": "Strong Azure and AI experience matches goals.",
+  "gap": "Consultancy focus, Dutch-centric, lacks depth for Staff.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503244871": {
+  "fit": "Large recognized sponsor, platform engineering experience.",
+  "gap": "Infrastructure focus less on application development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503213398": {
+  "fit": "Known IND sponsor",
+  "gap": "Missing job description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=595cb65a46cb14eb": {
+  "fit": "Azure DevOps match",
+  "gap": "Requires fluent Dutch language",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4493043001": {
+  "fit": "Senior backend role",
+  "gap": "Insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4480787340": {
+  "fit": "Likely IND sponsor, appropriate seniority level",
+  "gap": "Data Engineering role, missing required stack details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492966057": {
+  "fit": "Seniority and location match well.",
+  "gap": "Role focuses on Python, not Java/Spring.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
