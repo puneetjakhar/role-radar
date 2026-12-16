@@ -15508,5 +15508,25 @@
   "fit": "No alignment with candidate's seniority or stack.",
   "gap": "OT/PLC industrial automation, Dutch language, MBO level.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://philips.wd3.myworkdayjobs.com/job/Eindhoven/Senior-Data---AI-Engineer---Agentic-AI_587673-1": {
+  "fit": "AI platform, Java/Python, sponsor",
+  "gap": "Data focus, unknown stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502306058": {
+  "fit": "Role aligns with candidate's AI experience",
+  "gap": "Insufficient information to verify sponsorship or fit",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502192547": {
+  "fit": "Matches AI focus and high-frequency fintech environment",
+  "gap": "ML Engineer role, not Backend/Platform engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491300324": {
+  "fit": "Location match in Netherlands",
+  "gap": "Mobile iOS role, candidate is backend platform",
+  "by": "gemini-3.5-flash"
  }
 }
