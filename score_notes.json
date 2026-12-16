@@ -15268,5 +15268,85 @@
   "fit": "Strong Java/Spring Boot alignment",
   "gap": "Insufficient job details provided",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503016206": {
+  "fit": "Senior backend Java role",
+  "gap": "no description, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c2a57707322cd308": {
+  "fit": "none",
+  "gap": "Junior role, mobile dev, Kotlin requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a29fe34f13190dac": {
+  "fit": "Works in the Netherlands, security/IAM overlap.",
+  "gap": "Dutch language requirement, domain mismatch (Security/PAM).",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0d4a5ed6db407b70": {
+  "fit": "Senior Java backend experience",
+  "gap": "M365/PowerShell focus, salary low",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=61c5f6dc0b2e084b": {
+  "fit": "High-level technical role in Netherlands",
+  "gap": "Requires Dutch fluency and pre-sales/commercial focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9424522d5cb5b5a1": {
+  "fit": "AI-first, high-impact backend engineering role",
+  "gap": "Heavy full-stack requirement and Dutch language context",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=87dcde25a3cfe23d": {
+  "fit": "Large established global company with local entity",
+  "gap": "Role is industrial/manufacturing engineering, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501872755": {
+  "fit": "Java/Spring backend experience",
+  "gap": "Medior level, likely lower salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=071ed64c9fab6f70": {
+  "fit": "AI-first tooling and product engineering focus.",
+  "gap": "Role is product-heavy, not pure engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4e023b7f2abb1d84": {
+  "fit": "High technical proficiency and Dutch location.",
+  "gap": "Front-end/UI focus; Dutch language requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503066971": {
+  "fit": "AI Engineer, Java/Python likely",
+  "gap": "Stack details unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503213874": {
+  "fit": "High seniority level matches candidate expertise",
+  "gap": "Insufficient information to confirm role or visa",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501183194": {
+  "fit": "Netherlands-based, potential for technical alignment.",
+  "gap": "Solutions Engineering is often customer-facing, not backend.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502153749": {
+  "fit": "Senior backend experience",
+  "gap": "Full stack/Front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486049964": {
+  "fit": "Known sponsor, senior AI role, perfect fit.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4414695044": {
+  "fit": "Senior Backend role, matches seniority expectations.",
+  "gap": "Insufficient information, potential sponsorship and stack mismatch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
