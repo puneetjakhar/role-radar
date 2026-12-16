@@ -15348,5 +15348,40 @@
   "fit": "Senior Backend role, matches seniority expectations.",
   "gap": "Insufficient information, potential sponsorship and stack mismatch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=91a127bcda9ae1c0": {
+  "fit": "Python FastAPI, ontology tools",
+  "gap": "Java focus, part-time salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502183081": {
+  "fit": "Strong match for Platform/K8s expertise",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-release-deliver-scanner-patch-tooling-j00362359": {
+  "fit": "ASML is a known HSM sponsor",
+  "gap": "Role focus on tooling/patching, less backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7a1896eec97064b2": {
+  "fit": "No overlap with technical engineering role",
+  "gap": "Business development role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1898c211fd3ea679": {
+  "fit": "none",
+  "gap": "mechanical engineering role completely outside candidate domain",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503203924": {
+  "fit": "AI platform, Java backend",
+  "gap": "stack details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502150309": {
+  "fit": "Software engineer role type",
+  "gap": "Insufficient information to verify sponsorship or stack",
+  "by": "gemini-3.1-flash-lite"
  }
 }
