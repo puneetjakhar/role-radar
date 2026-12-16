@@ -15068,5 +15068,40 @@
   "fit": "Strong Java stack, consultancy, likely HSM sponsor",
   "gap": "Insufficient information provided in job description",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191100": {
+  "fit": "Netherlands location",
+  "gap": "likely junior, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503090315": {
+  "fit": "Amsterdam-based role with potential for sponsorship.",
+  "gap": "Full stack title implies significant frontend requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/184426": {
+  "fit": "Strong fintech SRE role, IND sponsor company",
+  "gap": "Title 'Associate' may imply lower seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503096137": {
+  "fit": "Rotterdam based, likely high tech employer.",
+  "gap": "Fullstack role, description is missing/insufficient.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503064037": {
+  "fit": "generic software role",
+  "gap": "insufficient stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/179357": {
+  "fit": "Goldman Sachs, Amsterdam, relevant stack potential",
+  "gap": "Title/level too junior for Staff engineer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4399983508": {
+  "fit": "Matches Kubernetes and Platform Engineering skillset.",
+  "gap": "Missing company details/sponsorship/tech stack confirmation.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
