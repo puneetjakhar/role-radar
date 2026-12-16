@@ -15443,5 +15443,25 @@
   "fit": "Seniority and location match well.",
   "gap": "Role focuses on Python, not Java/Spring.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191547": {
+  "fit": "Senior Java backend",
+  "gap": "Junior level, unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9ccbb8a95d7d14f4": {
+  "fit": "Role is in the Netherlands.",
+  "gap": "Data Engineering role, language req, low salary.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=714bdf73c8ca13a4": {
+  "fit": "Matches technical cloud and platform stack.",
+  "gap": "Dutch fluency requirement and below salary threshold.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4209129414": {
+  "fit": "Java and Spring Boot match technical stack",
+  "gap": "Junior/medior role below Staff/Senior candidate expectations",
+  "by": "gemini-3.1-flash-lite"
  }
 }
