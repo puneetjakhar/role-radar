@@ -15208,5 +15208,35 @@
   "fit": "none",
   "gap": "insufficient job details",
   "by": "groq gpt-oss-120b"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_052625/Software-Engineer": {
+  "fit": "Java backend, sponsor, English",
+  "gap": "no details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6c1e75c2d00f1a51": {
+  "fit": "Matches technical cloud stack and Azure skills.",
+  "gap": "Hard blocker: requires fluent Dutch and junior-mid seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=49d544812896d6cb": {
+  "fit": "No alignment with candidate profile",
+  "gap": "Role is junior, field-based, requires Dutch fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491303236": {
+  "fit": "none",
+  "gap": "Node/React stack, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501182059": {
+  "fit": "Netherlands-based location",
+  "gap": "Full stack role mismatch, lacks job description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7d226db739980bf8": {
+  "fit": "none",
+  "gap": "Sales role; complete mismatch for engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
