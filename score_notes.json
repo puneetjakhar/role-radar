@@ -15048,5 +15048,25 @@
   "fit": "DevOps engineering role in South Holland",
   "gap": "Missing job description details and unknown sponsorship status",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503065499": {
+  "fit": "backend engineering",
+  "gap": ".NET focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503070855": {
+  "fit": "Strong Java background, high-scale platform experience",
+  "gap": "Vinted's primary backend language is Ruby/Elixir",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a1ea465f9a2f99e3": {
+  "fit": "Platform/IDP engineering focus",
+  "gap": "Heavy React/TypeScript focus, public sector Dutch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503096172": {
+  "fit": "Strong Java stack, consultancy, likely HSM sponsor",
+  "gap": "Insufficient information provided in job description",
+  "by": "gemini-3.1-flash-lite"
  }
 }
