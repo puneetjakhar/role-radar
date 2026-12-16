@@ -15463,5 +15463,35 @@
   "fit": "Java and Spring Boot match technical stack",
   "gap": "Junior/medior role below Staff/Senior candidate expectations",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=82bbaf228d1ed102": {
+  "fit": "Java backend experience",
+  "gap": "Requires Dutch, RPA focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503232250": {
+  "fit": "Top-tier IND sponsor, relevant senior engineering culture.",
+  "gap": "Full stack focus conflicts with backend profile.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503245029": {
+  "fit": "Right location and AI focus",
+  "gap": "Medior title and generic agency listing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501167950": {
+  "fit": "Netherlands-based backend role",
+  "gap": "Insufficient information, potential junior/medior focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4383801057": {
+  "fit": "Location in Netherlands",
+  "gap": "Insufficient role details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490441360": {
+  "fit": "Role title matches expertise",
+  "gap": "Insufficient information to confirm visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
  }
 }
