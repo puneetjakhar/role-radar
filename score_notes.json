@@ -15238,5 +15238,35 @@
   "fit": "none",
   "gap": "Sales role; complete mismatch for engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503236072": {
+  "fit": "SRE background",
+  "gap": "Possible visa sponsor uncertainty",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501127155": {
+  "fit": "None",
+  "gap": "Hard blocker: Junior role is insufficient seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=897213bda17107a3": {
+  "fit": "Role matches experience level and domain",
+  "gap": "Hard blocker: no visa sponsorship provided",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501178948": {
+  "fit": "Platform engineering with Kubernetes",
+  "gap": "Limited Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1749f5a5655af8c9": {
+  "fit": "Strong match for AI platform/architect leadership.",
+  "gap": "Small company might lack IND sponsorship status.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4274638636": {
+  "fit": "Strong Java/Spring Boot alignment",
+  "gap": "Insufficient job details provided",
+  "by": "gemini-3.1-flash-lite"
  }
 }
