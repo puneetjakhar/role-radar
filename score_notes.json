@@ -15608,5 +15608,25 @@
   "fit": "Azure skills match, local Netherlands role",
   "gap": "Title implies Cloud Ops, limited salary info",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503426230": {
+  "fit": "C# experience",
+  "gap": "Java focus, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=42e3445d39083783": {
+  "fit": "Matches Kubernetes, Edge, AI platform work",
+  "gap": "Language requirement, government security, wrong tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9be5956e5a4fbdd1": {
+  "fit": "Strong AI engineering and cloud platform match",
+  "gap": "Candidate has 8 years vs 10+ required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503419717": {
+  "fit": "Role title aligns with target backend focus.",
+  "gap": "Insufficient information to confirm sponsorship and stack.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
