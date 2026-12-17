@@ -15753,5 +15753,65 @@
   "fit": "Software engineering role in the Netherlands",
   "gap": "Insufficient job details for reliable matching",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503453369": {
+  "fit": "none",
+  "gap": "insufficient details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502367210": {
+  "fit": "Netherlands-based role",
+  "gap": "Wrong stack, fullstack focus, junior/medior role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503424445": {
+  "fit": "Netherlands-based employer",
+  "gap": "Fullstack role is outside target profile",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e87ac973470b56da": {
+  "fit": "Senior seniority and infrastructure expertise.",
+  "gap": "Dutch language requirement and salary too low.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_054002/Senior-Golang-Engineer": {
+  "fit": "Strong Java/Spring background",
+  "gap": "Primary language is Go",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502351756": {
+  "fit": "Strong AI platform and Kubernetes alignment.",
+  "gap": "DevOps title may under-leverage backend engineering depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5efbcfd476203049": {
+  "fit": "none",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=159772e6e6064eb1": {
+  "fit": "Matches DevOps and AI stack requirements.",
+  "gap": "Salary too low, job not for HSM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503468116": {
+  "fit": "Role aligns with platform engineering experience",
+  "gap": "Missing job description makes verification impossible",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=88f2b0f96f2743d0": {
+  "fit": "Large Dutch organization, IND sponsor potential",
+  "gap": "Role is Business Analyst, not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503465100": {
+  "fit": "Senior backend possible",
+  "gap": "stack unclear, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4459501115": {
+  "fit": "Senior level, Netherlands location, sponsorship likely",
+  "gap": "Core skill mismatch (C++ vs Java stack)",
+  "by": "gemini-3.1-flash-lite"
  }
 }
