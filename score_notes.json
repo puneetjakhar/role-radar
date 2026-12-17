@@ -16288,5 +16288,35 @@
   "fit": "Strong fintech domain and global scale alignment.",
   "gap": "Role is R&D/ML research, not platform engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3aaffcbdb0d1928d": {
+  "fit": "Senior backend Java experience",
+  "gap": "Dutch fluency required, SCADA focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503753003": {
+  "fit": "Strong Java and Senior level match",
+  "gap": "Insufficient information regarding sponsorship and tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ed42554a092dfb7": {
+  "fit": "Dutch employer, senior role",
+  "gap": "Hard blocker: .NET focus, Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=825daaeacf99cdbc": {
+  "fit": "Java backend experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Medior-CyberArk-Engineer_JR_00148587-1": {
+  "fit": "Rabobank is a top Dutch IND sponsor",
+  "gap": "Medior role focused on CyberArk PAM tool",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=42315256261a4781": {
+  "fit": "Azure DevOps, AKS, IaC experience",
+  "gap": "Potential Dutch language requirement",
+  "by": "groq gpt-oss-120b"
  }
 }
