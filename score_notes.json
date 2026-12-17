@@ -15528,5 +15528,15 @@
   "fit": "Location match in Netherlands",
   "gap": "Mobile iOS role, candidate is backend platform",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=75a63fb4b2095c57": {
+  "fit": "AI/LLM experience",
+  "gap": "People‑manager, Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c75aa5a05395cc3f": {
+  "fit": "High-level tech company, likely HSM sponsor.",
+  "gap": "Consulting, people management, and data focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
