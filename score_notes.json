@@ -15813,5 +15813,25 @@
   "fit": "Senior level, Netherlands location, sponsorship likely",
   "gap": "Core skill mismatch (C++ vs Java stack)",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a888aecca7a08399": {
+  "fit": "none",
+  "gap": "different domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503457527": {
+  "fit": "Insufficient data provided for evaluation",
+  "gap": "Job description is missing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502159730": {
+  "fit": "AI domain matches candidate's current interest",
+  "gap": "Role is too junior for Staff engineer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503468080": {
+  "fit": "Likely IND sponsor, technical alignment possible",
+  "gap": "Insufficient job description to determine suitability",
+  "by": "gemini-3.1-flash-lite"
  }
 }
