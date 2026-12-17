@@ -16223,5 +16223,65 @@
   "fit": "senior backend experience",
   "gap": "full stack, front-end focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ef8a868c7c338ae": {
+  "fit": "none",
+  "gap": "wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=347d51063a1681d3": {
+  "fit": "Government infrastructure and DevOps automation experience.",
+  "gap": "Likely requires Dutch fluency and Zzp/contractor status.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=50a785c258230b8d": {
+  "fit": "Strong Java stack, big bank, IND sponsor.",
+  "gap": "Role emphasizes COTS support over custom development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8c8ecad1796be3db": {
+  "fit": "Strong Java/Spring, Azure, AI experience",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/185536": {
+  "fit": "Matches technical profile and location requirements",
+  "gap": "Title is VP (people management), likely unsuitable",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=825daaeacf99cdbc": {
+  "fit": "Strong Java background match",
+  "gap": "Dutch fluency required and not sponsor",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a3c0752f9254f210": {
+  "fit": "Senior backend experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=24d662d0cb14e986": {
+  "fit": "Senior level, Dutch employer, AI exposure",
+  "gap": "Strong focus on Databricks/Spark, Data Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=42315256261a4781": {
+  "fit": "Strong Azure, Kubernetes, and IaC match.",
+  "gap": "Government ZZP role typically lacks visa sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502448207": {
+  "fit": "none",
+  "gap": "role unrelated to backend engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5fc59366ad73b03d": {
+  "fit": "Strong technical background in Java/Kubernetes.",
+  "gap": "ZZP role, requires Dutch language, no sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=023f5f4bedde4f26": {
+  "fit": "High-profile fintech, aligns with some AI interests.",
+  "gap": "Role is ML research, requires neuroscience/model training.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
