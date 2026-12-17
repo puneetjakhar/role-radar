@@ -16403,5 +16403,20 @@
   "fit": "Netherlands-based role",
   "gap": "Insufficient information to confirm role or requirements",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/185536": {
+  "fit": "Senior backend experience",
+  "gap": "VP level, UK location, visa needed",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://optiver.com/join-us/jobs/technology/chicago/production-software-engineering-team-lead/": {
+  "fit": "Top-tier known sponsor, high-performance engineering environment.",
+  "gap": "Title implies management; role may be too tactical.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/182496": {
+  "fit": "Strong fintech domain, Amsterdam location, sponsor",
+  "gap": "Role is VP/management, overqualified, potential mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
