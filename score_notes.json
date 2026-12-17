@@ -16013,5 +16013,30 @@
   "fit": "Top-tier fintech sponsor, aligns with AI focus",
   "gap": "none",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503475829": {
+  "fit": "none",
+  "gap": "tech stack, seniority, location",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502391539": {
+  "fit": "Located in the Netherlands",
+  "gap": "Fullstack role, insufficient info, tech stack mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502410531": {
+  "fit": "Relevant location and backend focus.",
+  "gap": "Primary stack is C# .NET, not Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502399034": {
+  "fit": "Netherlands-based location",
+  "gap": "Primary stack is .NET, not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.iodigital.com/en-be/careers/senior-java-developer-4": {
+  "fit": "Matches Java seniority and location requirements.",
+  "gap": "Insufficient information to confirm visa sponsorship status.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
