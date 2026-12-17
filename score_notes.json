@@ -15833,5 +15833,55 @@
   "fit": "Likely IND sponsor, technical alignment possible",
   "gap": "Insufficient job description to determine suitability",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=32ac36f416dda525": {
+  "fit": "none",
+  "gap": "embedded hardware focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=26e0b3543ec14777": {
+  "fit": "Dutch language fluency is mandatory.",
+  "gap": "Hard blocker: Dutch language requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=14b3f28fe6d509ef": {
+  "fit": "None, role is infrastructure network engineering.",
+  "gap": "Wrong role, Dutch language required, low salary.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=cf9d2358a3dc7b24": {
+  "fit": "DevSecOps skills overlap",
+  "gap": "Hard blocker: Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503461950": {
+  "fit": "SRE, observability, Java experience",
+  "gap": "Lacks Go/observability focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503462668": {
+  "fit": "Relevant AI engineering role at potential sponsor.",
+  "gap": "Insufficient information to confirm visa sponsorship status.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502356439": {
+  "fit": "Senior backend Java experience",
+  "gap": "Go primary language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503461949": {
+  "fit": "Strong match for AI/LLM agent experience",
+  "gap": "None",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502376380": {
+  "fit": "Azure and cloud infrastructure experience.",
+  "gap": "Recruitment agency, vague job description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494726764": {
+  "fit": "Strong match for Adyen's AI/Java stack",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
  }
 }
