@@ -16318,5 +16318,15 @@
   "fit": "Azure DevOps, AKS, IaC experience",
   "gap": "Potential Dutch language requirement",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=571343f08ef9b78c": {
+  "fit": "Senior backend experience",
+  "gap": "C++ primary language mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=08794dcd745c88eb": {
+  "fit": "Technical background in infrastructure/platform operations.",
+  "gap": "Role is lower-level sysadmin/IT operations, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
