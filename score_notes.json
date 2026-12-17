@@ -16038,5 +16038,35 @@
   "fit": "Matches Java seniority and location requirements.",
   "gap": "Insufficient information to confirm visa sponsorship status.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480435907": {
+  "fit": "none",
+  "gap": "mobile front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502414095": {
+  "fit": "none",
+  "gap": "Insufficient job description provided to evaluate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503488337": {
+  "fit": "Netherlands-based role",
+  "gap": "Primary stack is C#, not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502431140": {
+  "fit": "Senior Backend Developer title",
+  "gap": "Missing job description content",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502409649": {
+  "fit": "Java expertise matches.",
+  "gap": "Likely outsourcing agency, Groningen based, no sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502375710": {
+  "fit": "SRE/cloud infra",
+  "gap": "Java/Spring focus missing",
+  "by": "groq gpt-oss-120b"
  }
 }
