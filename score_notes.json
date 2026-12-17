@@ -15948,5 +15948,70 @@
   "fit": "Java backend experience",
   "gap": "Dutch fluency required",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=99c5269ca9ec95f6": {
+  "fit": "Python,Kubernetes,cloud-native",
+  "gap": "Lacks data tooling, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1ab6c09d617b52fb": {
+  "fit": "Matches platform and DevOps engineering background.",
+  "gap": "Government jobs require Dutch nationality/language fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ce233d70fc771266": {
+  "fit": "Strong Azure, Kubernetes, and platform engineering skills",
+  "gap": "Heavy focus on data engineering/pipelines",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502380751": {
+  "fit": "Netherlands location",
+  "gap": "Role is medior, lacks Java, sponsorship unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7489b4ba6b108af1": {
+  "fit": "Backend platform experience",
+  "gap": "Infrastructure focus, Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502388863": {
+  "fit": "Python/Senior level alignment",
+  "gap": "Insufficient salary, potential lack of sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502406521": {
+  "fit": "Role aligns with platform engineering background",
+  "gap": "Insufficient job details provided to verify eligibility",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502381350": {
+  "fit": "Azure/Kubernetes, cloud platform",
+  "gap": "Unclear Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502125224": {
+  "fit": "Netherlands-based employer.",
+  "gap": "Front-end role, lacks React/TypeScript experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1c6b0c8c564a07f6": {
+  "fit": "Technical role in the Netherlands.",
+  "gap": "Data Science focus, below seniority/salary requirements.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502381601": {
+  "fit": "AI, Python, LLM experience",
+  "gap": "unknown IND sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503496182": {
+  "fit": "Platform engineering matches candidate expertise",
+  "gap": "Likely lacks HSM sponsorship, insufficient company info",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://optiver.com/join-us/jobs/technology/new-york/software-engineer-agentic-sdlc/": {
+  "fit": "Top-tier fintech sponsor, aligns with AI focus",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
  }
 }
