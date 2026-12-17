@@ -16223,5 +16223,70 @@
   "fit": "senior backend experience",
   "gap": "full stack, front-end focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=347d51063a1681d3": {
+  "fit": "CI/CD, Kubernetes, Azure, platform",
+  "gap": "Possible Dutch language, salary unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=50a785c258230b8d": {
+  "fit": "Top-tier sponsor, strong Java/fintech alignment.",
+  "gap": "Role focuses on COTS, lacks engineering depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ef8a868c7c338ae": {
+  "fit": "High-level Dutch government organization.",
+  "gap": "QA-only role, requires Dutch language, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5fc59366ad73b03d": {
+  "fit": "Kubernetes, Java, cloud experience",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8c8ecad1796be3db": {
+  "fit": "Strong Java stack, senior level, English speaking",
+  "gap": "Consultancy roles differ from product engineering roles",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=24d662d0cb14e986": {
+  "fit": "Strong Dutch employer, high seniority level.",
+  "gap": "Requires Databricks, Spark, and data engineering focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a3c0752f9254f210": {
+  "fit": "High-level platform and AI focus.",
+  "gap": "Data engineer role; requires Dutch fluency; unsuitable.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503492996": {
+  "fit": "Kubernetes, platform, Java background",
+  "gap": "OpenShift focus, lacks specific experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501395647": {
+  "fit": "Strong match for platform and engineering skills.",
+  "gap": "Dutch government roles often require Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1b10a9c9db2ad844": {
+  "fit": "None",
+  "gap": "Student part-time C# role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502363172": {
+  "fit": "Matches infrastructure/Kubernetes background.",
+  "gap": "Insufficient information provided about role details.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503728907": {
+  "fit": "Strong match for LLM/Agentic engineering requirements.",
+  "gap": "Likely requires Dutch fluency for Rijksoverheid roles.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=023f5f4bedde4f26": {
+  "fit": "Strong fintech domain and global scale alignment.",
+  "gap": "Role is R&D/ML research, not platform engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
