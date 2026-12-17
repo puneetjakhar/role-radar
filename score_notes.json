@@ -15563,5 +15563,20 @@
   "fit": "Role title partially matches target backend skills",
   "gap": "Recruitment agency, not an employer, lacks details",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503294632": {
+  "fit": "secondary .NET knowledge",
+  "gap": "primary stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503283353": {
+  "fit": "High-growth Dutch AI startup",
+  "gap": "Hardware/Heterogeneous computing focus outside core stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503288186": {
+  "fit": "High-level seniority match, innovative AI company",
+  "gap": "Heavy hardware/C++ focus likely beyond expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
