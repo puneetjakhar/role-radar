@@ -823,10 +823,10 @@
   },
   {
     "company": "ASML Netherlands B.V.",
-    "job_title": "NEW\n\nSenior IT Applications Engineer - Release & Deliver - Scanner Patch Tooling\nVeldhoven, NetherlandsIT",
+    "job_title": "NEW\n\nSenior IT Applications Engineer - Define & Integrate PLM&Mech - SCM/CICD and Test\nVeldhoven, NetherlandsIT",
     "location": "Netherlands",
     "careers_url": "https://www.asml.com/en/careers/find-your-job?job_country=Netherlands&job_teams=IT&job_type=Fix&sort_by=relevance",
-    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-release-deliver-scanner-patch-tooling-j00362359",
+    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-define-integrate-plmmech-scmcicd-and-test-j00362211",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -837,10 +837,10 @@
   },
   {
     "company": "ASML Netherlands B.V.",
-    "job_title": "NEW\n\nSenior IT Applications Engineer - Define & Integrate PLM&Mech - SCM/CICD and Test\nVeldhoven, NetherlandsIT",
+    "job_title": "NEW\n\nSenior IT Applications Engineer - Release & Deliver - Scanner Patch Tooling\nVeldhoven, NetherlandsIT",
     "location": "Netherlands",
     "careers_url": "https://www.asml.com/en/careers/find-your-job?job_country=Netherlands&job_teams=IT&job_type=Fix&sort_by=relevance",
-    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-define-integrate-plmmech-scmcicd-and-test-j00362211",
+    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-release-deliver-scanner-patch-tooling-j00362359",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -1393,6 +1393,20 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-12-10",
+    "last_seen": "2026-12-17"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "GBM - Public Dept-New York-Associate-Software Engineering\nNew York\u00b7United States\n\u00b7Associate",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/191547",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-12-16",
     "last_seen": "2026-12-17"
   },
   {
@@ -2155,21 +2169,6 @@
     "description": "",
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-05-29",
-    "last_seen": "2026-12-16",
-    "stale": true
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "GBM - Public Dept-New York-Associate-Software Engineering\nNew York\u00b7United States\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/191547",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "stale": true
   },
