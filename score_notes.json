@@ -15678,5 +15678,15 @@
   "fit": "Matches Java/Spring Boot backend seniority.",
   "gap": "Requires fluent Dutch and Angular development.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=099c0e53208d5f98": {
+  "fit": "Java backend, Spring, microservices",
+  "gap": "Requires fluent Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bbd532abe7a77e8e": {
+  "fit": "No overlap with Staff Engineering profile.",
+  "gap": "Junior/Field role; requires Dutch language proficiency.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
