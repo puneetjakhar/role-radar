@@ -15538,5 +15538,30 @@
   "fit": "High-level tech company, likely HSM sponsor.",
   "gap": "Consulting, people management, and data focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=19f571038668ca23": {
+  "fit": "none",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503264616": {
+  "fit": "Strong cloud and Kubernetes platform skills",
+  "gap": "Role is Infrastructure/Operations, not Backend/AI development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503422020": {
+  "fit": "Software engineering role in the Netherlands",
+  "gap": "Insufficient information, potentially outside tech hub",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502322046": {
+  "fit": "LLM agents, Java backend",
+  "gap": "Data pipelines, Spark missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498122826": {
+  "fit": "Role title partially matches target backend skills",
+  "gap": "Recruitment agency, not an employer, lacks details",
+  "by": "gemini-3.1-flash-lite"
  }
 }
