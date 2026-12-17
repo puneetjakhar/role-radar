@@ -16068,5 +16068,75 @@
   "fit": "SRE/cloud infra",
   "gap": "Java/Spring focus missing",
   "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8498383": {
+  "fit": "hands‑on senior engineer",
+  "gap": "people‑management focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503702642": {
+  "fit": "AI leadership, senior role",
+  "gap": "Unclear stack, possible language/visa issues",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502449083": {
+  "fit": "Java backend matches",
+  "gap": "seniority and sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502421792": {
+  "fit": "Java Spring Boot, Azure",
+  "gap": "sponsor/visa unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502388305": {
+  "fit": "Senior Software Engineer title matches",
+  "gap": "No job description and recruitment agency posting",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=4fe844312c5cc2f1": {
+  "fit": "Java backend expertise",
+  "gap": ".NET/C# primary requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/flowtraders/jobs/8498382": {
+  "fit": "Flow Traders is Dutch IND sponsor",
+  "gap": "Pure people management role, not IC",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=faab85e89794feb7": {
+  "fit": "Strong Java backend experience",
+  "gap": "Requires .NET/UI expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503704414": {
+  "fit": "backend Java experience",
+  "gap": "data engineering focus, different stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502350832": {
+  "fit": "AI/LLM experience",
+  "gap": "ML inference focus, Python heavy",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503710430": {
+  "fit": "Senior backend possible",
+  "gap": "stack unclear, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492960229": {
+  "fit": "some .NET experience",
+  "gap": "Java focus, .NET lead",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=aca17b49c9ea210b": {
+  "fit": "AI, Java, Python experience",
+  "gap": "No visa sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503711861": {
+  "fit": "AI/LLM focus, senior level",
+  "gap": "Java not primary, different tech",
+  "by": "groq gpt-oss-120b"
  }
 }
