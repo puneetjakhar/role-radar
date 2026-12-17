@@ -15578,5 +15578,15 @@
   "fit": "High-level seniority match, innovative AI company",
   "gap": "Heavy hardware/C++ focus likely beyond expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7a4a126e04634d83": {
+  "fit": "none",
+  "gap": "Dutch fluency, trainee-level field role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503400910": {
+  "fit": "Matches desired AI engineering role title.",
+  "gap": "Company is not a known HSM sponsor.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
