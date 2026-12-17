@@ -16328,5 +16328,50 @@
   "fit": "Technical background in infrastructure/platform operations.",
   "gap": "Role is lower-level sysadmin/IT operations, not software engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ac1a4376cf5751ef": {
+  "fit": "none",
+  "gap": "non-technical sales role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5c28197196040a1f": {
+  "fit": "None, completely different engineering domain.",
+  "gap": "Hardware, PLC/SCADA focus; requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=074f9918fa532f52": {
+  "fit": "Significant career and role mismatch.",
+  "gap": "Below HSM salary, non-engineering role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0f35d7e117a86115": {
+  "fit": "Not a match for Staff Software Engineer",
+  "gap": "Role is SysAdmin/IT support, requires Dutch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dd139f7cd0b5baa9": {
+  "fit": "Java backend experience",
+  "gap": "Dutch language requirement, low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501977242": {
+  "fit": "AI developer focus aligns with current experience",
+  "gap": "Agency role, likely small, sponsorship uncertainty",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502407430": {
+  "fit": "none",
+  "gap": "Internship, junior role, mismatched seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=617888e3b3509819": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4477990604": {
+  "fit": "Technical role, potentially open to sponsorship",
+  "gap": "Research focus, lacks clear industry alignment",
+  "by": "gemini-3.1-flash-lite"
  }
 }
