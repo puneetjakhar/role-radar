@@ -16418,5 +16418,15 @@
   "fit": "Strong fintech domain, Amsterdam location, sponsor",
   "gap": "Role is VP/management, overqualified, potential mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503749010": {
+  "fit": "Senior platform, Java likely",
+  "gap": "Possible Dutch language, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502369124": {
+  "fit": "Fintech domain and Netherlands location",
+  "gap": "Medior level, M365 focus, not Java backend",
+  "by": "gemini-3.1-flash-lite"
  }
 }
