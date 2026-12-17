@@ -15628,5 +15628,55 @@
   "fit": "Role title aligns with target backend focus.",
   "gap": "Insufficient information to confirm sponsorship and stack.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0c7d2d88dedd77cc": {
+  "fit": "Kubernetes platform expertise",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=2f13068d3cd9e9a5": {
+  "fit": "Strong technical Azure/Cloud/Platform background.",
+  "gap": "Fluent Dutch requirement is a hard blocker.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7450e05c076f9ea6": {
+  "fit": "Strong Java background and senior level.",
+  "gap": "Hard blocker: Fluent Dutch required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=84a2f023b7d46ae2": {
+  "fit": "High technical seniority and platform skills.",
+  "gap": "Hard blockers: Dutch language required, consultancy role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7c276e040de5a262": {
+  "fit": "none",
+  "gap": "TypeScript/Angular, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e7181233ce111017": {
+  "fit": "High seniority level matches",
+  "gap": "Hard blockers: Dutch language, .NET stack focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8051712636dff60f": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8e79c06fd630efe3": {
+  "fit": "Strong Java and Spring Boot technical match.",
+  "gap": "Hard blocker: Requires fluent Dutch proficiency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=57e896bef25b770d": {
+  "fit": "None, technical expert seeking engineering roles.",
+  "gap": "Marketing role, not an engineering position.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=db1f31d927c91889": {
+  "fit": "Matches Java/Spring Boot backend seniority.",
+  "gap": "Requires fluent Dutch and Angular development.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
