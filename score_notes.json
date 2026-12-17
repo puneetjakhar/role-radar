@@ -15703,5 +15703,55 @@
   "fit": "none",
   "gap": "Language requirement and misaligned role",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.vinted.com/jobs/5080374101?gh_jid=5080374101": {
+  "fit": "Java/Kafka/Kubernetes observability",
+  "gap": "Go, ArgoCD less experienced",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502362141": {
+  "fit": "Role aligns with candidate's AI/backend expertise",
+  "gap": "Insufficient information to verify sponsorship or stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=85fb0fb0f8b4375d": {
+  "fit": "AI-related domain, technical affinity",
+  "gap": "Non-engineering role, focuses on analysis/consulting",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503446759": {
+  "fit": "Strong platform engineering and cloud background.",
+  "gap": "Insufficient information to confirm visa sponsorship status.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502193225": {
+  "fit": "none",
+  "gap": "role not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502341885": {
+  "fit": "Location match, .NET development background",
+  "gap": "Medior title, .NET primary focus, sparse description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=4fe57569f6f13202": {
+  "fit": "Java Spring Boot stack",
+  "gap": "Requires fluent Dutch language",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4493001661": {
+  "fit": "Senior backend role potential",
+  "gap": "Missing sponsor, stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494624125": {
+  "fit": "AI-focused role, Amsterdam-based",
+  "gap": "Solutions Engineering is client-facing, not platform engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4472039974": {
+  "fit": "Software engineering role in the Netherlands",
+  "gap": "Insufficient job details for reliable matching",
+  "by": "gemini-3.1-flash-lite"
  }
 }
