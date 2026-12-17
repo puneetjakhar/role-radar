@@ -15883,5 +15883,70 @@
   "fit": "Strong match for Adyen's AI/Java stack",
   "gap": "none",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002": {
+  "fit": "hands‑on technical leadership",
+  "gap": "people‑management focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191546": {
+  "fit": "Goldman Sachs is a top tier sponsor",
+  "gap": "Role title 'Associate' is below Staff level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502425061": {
+  "fit": "none",
+  "gap": "PHP tech lead role, hard blocker",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502403231": {
+  "fit": "Java and Spring Boot skills match well",
+  "gap": "Insufficient information about sponsorship and seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=164eb9fe4ae8e86d": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502384940": {
+  "fit": "DevOps experience matches platform engineering skills",
+  "gap": "Likely not IND sponsor; job board listing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6f0c14bb4e7a1aef": {
+  "fit": "AI knowledge, Java background",
+  "gap": "Consulting focus, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501698124": {
+  "fit": "Strong match for GenAI and platform expertise",
+  "gap": "Insufficient role details; potentially non-tech domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503463909": {
+  "fit": "High level AI skills match",
+  "gap": "Consulting and data engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502412138": {
+  "fit": "backend Java experience",
+  "gap": "ML Ops focus, different stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501689451": {
+  "fit": "Strong Java stack, senior level, Dutch location",
+  "gap": "Sponsorship status unclear for this specific company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502403280": {
+  "fit": "Java background matches role title",
+  "gap": "No description, Dutch title, potential sponsorship issue",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2c049c1e9972d33e": {
+  "fit": "Java backend experience",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
  }
 }
