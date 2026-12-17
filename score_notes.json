@@ -16138,5 +16138,90 @@
   "fit": "AI/LLM focus, senior level",
   "gap": "Java not primary, different tech",
   "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/189785": {
+  "fit": "SRE, Java background",
+  "gap": "Associate level, low seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191102": {
+  "fit": "Matches stack, location, and IND sponsor status",
+  "gap": "Title is Vice President, heavy people management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503736260": {
+  "fit": "Java/Spring backend senior role",
+  "gap": "details on stack unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191468": {
+  "fit": "Goldman Sachs NL branch sponsor",
+  "gap": "US job title/location mismatch no description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502002697": {
+  "fit": "Senior Backend role in Netherlands",
+  "gap": "No job description provided",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503489856": {
+  "fit": "Python backend experience",
+  "gap": "Lacks Java focus, senior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502412459": {
+  "fit": "Java developer role matching primary language stack",
+  "gap": "Medior level, lack of JD details, location",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503477537": {
+  "fit": "Python, backend experience",
+  "gap": "Dutch fluency, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d0dc1e8e88f5efb3": {
+  "fit": "none",
+  "gap": "Dutch language ad, non-SE security analyst role",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=d4a4081628201bf9": {
+  "fit": "senior backend experience",
+  "gap": "wrong tech stack, low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502384829": {
+  "fit": "Azure experience",
+  "gap": "Lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501690653": {
+  "fit": "DevOps, cloud, Kubernetes",
+  "gap": "Limited Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fc7521e0433ea606": {
+  "fit": "none",
+  "gap": "Dutch fluency, junior level, Databricks",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502352683": {
+  "fit": "DevOps with cloud/k8s",
+  "gap": "Lacks Java focus, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503727506": {
+  "fit": "SRE backend platform",
+  "gap": "unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=2207ebbc8db5b8de": {
+  "fit": "DevOps with Kubernetes, Azure, Java background",
+  "gap": "Potential Dutch language requirement, salary unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502444350": {
+  "fit": "senior backend experience",
+  "gap": "full stack, front-end focus",
+  "by": "groq gpt-oss-120b"
  }
 }
