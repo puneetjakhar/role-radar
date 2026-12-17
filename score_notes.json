@@ -15688,5 +15688,20 @@
   "fit": "No overlap with Staff Engineering profile.",
   "gap": "Junior/Field role; requires Dutch language proficiency.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.vinted.com/jobs/5082414101?gh_jid=5082414101": {
+  "fit": "AI agent backend, senior level",
+  "gap": "Unclear tech stack, possible non‑Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502334085": {
+  "fit": "High technical level matches.",
+  "gap": "Insufficient information provided for accurate evaluation.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502332256": {
+  "fit": "none",
+  "gap": "Language requirement and misaligned role",
+  "by": "gemini-3.1-flash-lite"
  }
 }
