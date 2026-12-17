@@ -16373,5 +16373,35 @@
   "fit": "Technical role, potentially open to sponsorship",
   "gap": "Research focus, lacks clear industry alignment",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502394033": {
+  "fit": "none",
+  "gap": "Dutch only, front‑end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=44c87f43319f3393": {
+  "fit": "High-level systems engineering and automation background.",
+  "gap": "Heavy Dutch focus, PLC/Embedded stack mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501897328": {
+  "fit": "Netherlands location",
+  "gap": "Full stack title, zero job description provided",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b8c1ae4871ea3ac4": {
+  "fit": "Large, reputable employer, potential for growth",
+  "gap": "Project management role, not hands-on engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503225350": {
+  "fit": "AI focus",
+  "gap": "medior level, likely insufficient seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502443327": {
+  "fit": "Netherlands-based role",
+  "gap": "Insufficient information to confirm role or requirements",
+  "by": "gemini-3.1-flash-lite"
  }
 }
