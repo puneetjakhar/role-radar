@@ -16473,5 +16473,20 @@
   "fit": "ClickHouse is a strong engineering brand",
   "gap": "Role is purely people management, not IC",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502448207": {
+  "fit": "none",
+  "gap": "backend Java focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e41ad8ea7f3435de": {
+  "fit": "Strong Java and Platform engineering match",
+  "gap": "Dutch language requirement, lower seniority/salary range",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3135c0ac03c6da33": {
+  "fit": "Government role with tech overlap",
+  "gap": "Junior-focused QA role, below salary minimum",
+  "by": "gemini-3.1-flash-lite"
  }
 }
