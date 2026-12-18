@@ -16598,5 +16598,25 @@
   "fit": "Based in Netherlands, relevant cloud engineering skills",
   "gap": "Likely lacks HSM sponsorship, junior/medior focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502052895": {
+  "fit": "Java/Spring backend",
+  "gap": "no sponsor info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c3f240a295580e5b": {
+  "fit": "Large, reputable Dutch employer.",
+  "gap": "Junior salary, non-relevant tech stack/focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502057596": {
+  "fit": "Platform engineering skills align well",
+  "gap": "No job description or sponsorship info provided",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b12576de395a3e30": {
+  "fit": "none",
+  "gap": "Dutch language required and IT support role",
+  "by": "gemini-3.5-flash"
  }
 }
