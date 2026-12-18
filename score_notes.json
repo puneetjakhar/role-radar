@@ -16558,5 +16558,20 @@
   "fit": "Strong fintech domain and cloud skills",
   "gap": "Requires Spark and Data Engineering focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9fe6c5d70c47a251": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503941821": {
+  "fit": "Senior level, tech environment",
+  "gap": "Mismatch: .NET/Fullstack vs Java/Backend/AI",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502090612": {
+  "fit": "Includes .NET backend development experience",
+  "gap": "Primary stack Java/Python, missing job details",
+  "by": "gemini-3.5-flash"
  }
 }
