@@ -16633,5 +16633,50 @@
   "fit": "Netherlands-based, hybrid work",
   "gap": "Node.js/TypeScript stack, language/visa mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=46b382f621e18e56": {
+  "fit": "Java backend experience",
+  "gap": "C#/C++ required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=eb67c4dbaf797a90": {
+  "fit": "Excellent match for platform/AI engineering expertise",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502911909": {
+  "fit": "Large corporate, IND sponsor, relevant technical domain",
+  "gap": "Consultancy focus, vague stack, lacks technical depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503993294": {
+  "fit": "Large, reputable Dutch-based sponsor company",
+  "gap": "Insufficient information to confirm role suitability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502916586": {
+  "fit": "none",
+  "gap": "mobile-focused role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502087758": {
+  "fit": "Platform experience, Netherlands-based, likely sponsorship",
+  "gap": "DevOps title, limited tech stack details available",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503452617": {
+  "fit": "Senior backend possible",
+  "gap": "Unclear stack, sponsorship unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503990216": {
+  "fit": "Strong Java, Spring Boot, and sponsor status.",
+  "gap": "Role level may be below Staff seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503980428": {
+  "fit": "Netherlands-based role",
+  "gap": "Role is .NET focused; Java/Spring Boot specialist",
+  "by": "gemini-3.1-flash-lite"
  }
 }
