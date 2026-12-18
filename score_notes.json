@@ -16428,5 +16428,15 @@
   "fit": "Fintech domain and Netherlands location",
   "gap": "Medior level, M365 focus, not Java backend",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502405702": {
+  "fit": "Netherlands location, senior backend potential",
+  "gap": "Unclear stack, sponsor, language requirements",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503477715": {
+  "fit": "Backend role in the Netherlands",
+  "gap": "Insufficient information, potential medior title mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
