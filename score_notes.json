@@ -16548,5 +16548,15 @@
   "fit": "AI role in Netherlands",
   "gap": "Recruiting agency posting, no description",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502069446": {
+  "fit": "High seniority infrastructure role",
+  "gap": "Hard blocker: remote-only without Dutch entity",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6df0edf6a717ea08": {
+  "fit": "Strong fintech domain and cloud skills",
+  "gap": "Requires Spark and Data Engineering focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
