@@ -16793,5 +16793,60 @@
   "fit": "Python experience is relevant.",
   "gap": "Description missing, likely recruiter listing.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502539360": {
+  "fit": "none",
+  "gap": "Go focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503998926": {
+  "fit": "none",
+  "gap": "PHP/Vue stack mismatch, full stack role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502952095": {
+  "fit": "Strong Java background, likely IND sponsor",
+  "gap": "Groningen location implies relocation or commute",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502932768": {
+  "fit": "Strong Java stack, consultancy likely sponsors.",
+  "gap": "Consultancy roles often vary in seniority level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502546321": {
+  "fit": "Kubernetes, cloud, Java experience",
+  "gap": "Unclear specific language requirements",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502373891": {
+  "fit": "Netherlands-based, potential for IND sponsorship",
+  "gap": "Insufficient description, DevOps focus, possible junior scope",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502937007": {
+  "fit": "Amsterdam location, AI focus matches",
+  "gap": "Presales is non-technical, not engineering role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/python-backend-engineer/amsterdam/north-holland/netherlands": {
+  "fit": "Python backend, Dutch sponsor",
+  "gap": "Java-focused, limited Python experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4477679478": {
+  "fit": "Leadership role",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4478514073": {
+  "fit": "Netherlands-based, IND sponsor likely.",
+  "gap": "Primary language is C++, not Java/Python.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=adc444dca55eec12": {
+  "fit": "Strong AI background aligns with technical goals",
+  "gap": "Dutch language required, lacks visa sponsorship mention",
+  "by": "gemini-3.1-flash-lite"
  }
 }
