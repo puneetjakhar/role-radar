@@ -16453,5 +16453,15 @@
   "fit": "Senior level, Netherlands based.",
   "gap": "Primary stack is .NET/C#, not Java.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503782488": {
+  "fit": "DevOps, Kubernetes, cloud",
+  "gap": "Dutch language, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503790266": {
+  "fit": "Matches DevOps and Platform engineering experience.",
+  "gap": "Contract-only role, likely no visa sponsorship.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
