@@ -17038,5 +17038,25 @@
   "fit": "No overlap with candidate experience",
   "gap": "Embedded role, C++, and Dutch required",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502547701": {
+  "fit": "none",
+  "gap": "junior role, low seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_054191/Senior-Device-Management-Engineer": {
+  "fit": "Large, established Dutch company, visa sponsor",
+  "gap": "Role is IT operations, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502062391": {
+  "fit": "Location matches Netherlands region",
+  "gap": "Missing job details and visa status",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504138583": {
+  "fit": "Top tier Dutch sponsor, relevant backend role",
+  "gap": "Prefer Java over Python-only focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
