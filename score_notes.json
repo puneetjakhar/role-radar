@@ -17128,5 +17128,15 @@
   "fit": "Seniority and location align.",
   "gap": "Primary stack is .NET, not Java.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fe0b06a61a54783e": {
+  "fit": "AI interest matches, but role is marketing.",
+  "gap": "Marketing focused, lacks engineering depth, Dutch language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502557190": {
+  "fit": "DevOps, cloud, Kubernetes",
+  "gap": "Lacks data engineering tools",
+  "by": "groq gpt-oss-120b"
  }
 }
