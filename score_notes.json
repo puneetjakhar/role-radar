@@ -16618,5 +16618,20 @@
   "fit": "none",
   "gap": "Dutch language required and IT support role",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=cec1df9a34624574": {
+  "fit": "Java backend experience",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191627": {
+  "fit": "Matches location and sponsorship potential",
+  "gap": "Title implies management; role mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=43abc9a4b3e4ffcc": {
+  "fit": "Netherlands-based, hybrid work",
+  "gap": "Node.js/TypeScript stack, language/visa mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
