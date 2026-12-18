@@ -17098,5 +17098,30 @@
   "fit": "Java/Spring strong",
   "gap": ".NET focus, salary below HSM minimum",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=95d99615492ae0f9": {
+  "fit": "Python scripting, security ops experience",
+  "gap": "Missing SIEM, security specialization",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5e0bbc88cb555730": {
+  "fit": "Large company, IND sponsor, relevant domain",
+  "gap": "Explicit requirement for Dutch nationality",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=624fcb11df53c73c": {
+  "fit": "none",
+  "gap": "Mechanical engineering role, entirely unrelated to software.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9e95542e49d128c0": {
+  "fit": "Strong technical overlap with cloud and SRE",
+  "gap": "10+ years requirement and consultancy focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0a15b32db2f50b05": {
+  "fit": "Strong engineering reputation and IND sponsor.",
+  "gap": "Role is systems/requirements engineering, not backend development.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
