@@ -16438,5 +16438,20 @@
   "fit": "Backend role in the Netherlands",
   "gap": "Insufficient information, potential medior title mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503795710": {
+  "fit": "backend experience",
+  "gap": "devops focus, unclear visa support",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502495914": {
+  "fit": "Right seniority level",
+  "gap": "Insufficient information provided to assess match",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502054037": {
+  "fit": "Senior level, Netherlands based.",
+  "gap": "Primary stack is .NET/C#, not Java.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
