@@ -16988,5 +16988,20 @@
   "fit": "Matches university location stability.",
   "gap": "SAP ABAP role ignores candidate's core expertise.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502555166": {
+  "fit": "SRE experience, Kubernetes",
+  "gap": "GPU focus, lacking GPU expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f90ea6c5e282ede4": {
+  "fit": "Strong Azure experience, modern platform development",
+  "gap": "Role is data engineering, lacks Spark/Data expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504109371": {
+  "fit": "High-growth Dutch company, potential sponsor",
+  "gap": "Role is full-stack; candidate is backend-only",
+  "by": "gemini-3.1-flash-lite"
  }
 }
