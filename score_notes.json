@@ -16848,5 +16848,95 @@
   "fit": "Strong AI background aligns with technical goals",
   "gap": "Dutch language required, lacks visa sponsorship mention",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504124058": {
+  "fit": "Senior backend experience",
+  "gap": "Principal level too senior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f8db3e72ee8ab53f": {
+  "fit": "Strong Azure, K8s, and Python backend alignment.",
+  "gap": "Role focus is Python-heavy; Java is secondary.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504123122": {
+  "fit": "High-tech systems, strong engineering role",
+  "gap": "Principal title is a slight stretch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502953009": {
+  "fit": "Matches Java/Spring Boot seniority and tech stack",
+  "gap": "Insufficient information to confirm IND sponsorship status",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502962108": {
+  "fit": "Tech Lead, backend potential",
+  "gap": "Missing stack, sponsor info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504109922": {
+  "fit": "Role title and technology match well",
+  "gap": "Insufficient company information regarding visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a65cb73e48897539": {
+  "fit": "Large manufacturer, IND sponsor potential.",
+  "gap": "CAD automation, VBA, AutoLISP mismatch candidate expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502937901": {
+  "fit": "insufficient info",
+  "gap": "unknown stack, visa details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504112685": {
+  "fit": "Strong match for SRE and platform skills",
+  "gap": "TEKsystems is an agency, role details missing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a3d40e9d36323b33": {
+  "fit": "Azure experience and platform engineering expertise",
+  "gap": "Heavy reliance on Databricks/Spark, Python focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b24eb622ae3de8d8": {
+  "fit": "Java/Spring expertise, senior backend",
+  "gap": "C++ and storage virtualization required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504117471": {
+  "fit": "Role matches platform engineering experience",
+  "gap": "Insufficient information about employer and visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504126162": {
+  "fit": "Platform Engineering role matches candidate expertise",
+  "gap": "No company details, sponsorship info, or tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504117208": {
+  "fit": "AI, Java backend experience",
+  "gap": "Missing sponsor info, vague description",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502932880": {
+  "fit": "Matches seniority and AI engineering focus",
+  "gap": "Missing visa sponsorship confirmation and company details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ad2c084f2de6aa7c": {
+  "fit": "No overlap with software engineering profile.",
+  "gap": "Electrical engineering/installation role, not software.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502940906": {
+  "fit": "Strong match for platform and engineering seniority.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=91a1486254afa370": {
+  "fit": "No alignment with role or requirements",
+  "gap": "Requires existing work authorization, C++ expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
