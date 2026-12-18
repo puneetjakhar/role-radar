@@ -16503,5 +16503,15 @@
   "fit": "Cloud, K8s, and AI agents overlap",
   "gap": "QA-only role title and focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/191542": {
+  "fit": "Senior backend Java experience",
+  "gap": "VP level, people management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502062393": {
+  "fit": "Matches location and seniority requirements.",
+  "gap": "Insufficient information about sponsorship and technology stack.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
