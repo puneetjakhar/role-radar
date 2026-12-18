@@ -17098,5 +17098,35 @@
   "fit": "Java/Spring strong",
   "gap": ".NET focus, salary below HSM minimum",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=95d99615492ae0f9": {
+  "fit": "Python scripting, cloud security experience",
+  "gap": "Lacks security ops expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0a15b32db2f50b05": {
+  "fit": "Large, reputable Dutch tech employer.",
+  "gap": "Role is systems engineering, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9e95542e49d128c0": {
+  "fit": "Strong cloud and platform engineering expertise",
+  "gap": "Dutch language usage and experience requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=624fcb11df53c73c": {
+  "fit": "none",
+  "gap": "Role is Mechanical Engineering, not Software Engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5e0bbc88cb555730": {
+  "fit": "none",
+  "gap": "Dutch nationality requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504148856": {
+  "fit": "Seniority and location align.",
+  "gap": "Primary stack is .NET, not Java.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
