@@ -16938,5 +16938,55 @@
   "fit": "No alignment with role or requirements",
   "gap": "Requires existing work authorization, C++ expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=19498bb78b1c7f2b": {
+  "fit": "AI/Agentic engineering, leadership",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502539967": {
+  "fit": "Stable Dutch company, potential HSM sponsor",
+  "gap": "Primary stack is .NET, not Java/Spring",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502948695": {
+  "fit": "Matches AI engineering and senior technical role",
+  "gap": "Likely management-heavy, small company, potential visa uncertainty",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1053e047df2a7779": {
+  "fit": "Strong technical background, relevant infrastructure skills.",
+  "gap": "Requires Dutch nationality and security clearance.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502975071": {
+  "fit": "Python backend, AI experience",
+  "gap": "Java focus, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=839ed3db7a7c5e25": {
+  "fit": "Strong engineering seniority, Dutch employer.",
+  "gap": "Primary stack is .NET, not Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=614a87cb1e065fd2": {
+  "fit": "Strong Azure, platform, and IaC alignment.",
+  "gap": "Junior-mid role, potential lack of sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504119317": {
+  "fit": "AI/backend experience",
+  "gap": "likely no visa sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1d0e32b2359df1ae": {
+  "fit": "none",
+  "gap": "PLC/machine building domain, Dutch language required",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=54c204de907b2bd6": {
+  "fit": "Matches university location stability.",
+  "gap": "SAP ABAP role ignores candidate's core expertise.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
