@@ -16573,5 +16573,30 @@
   "fit": "Includes .NET backend development experience",
   "gap": "Primary stack Java/Python, missing job details",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502921120": {
+  "fit": "none",
+  "gap": "Data engineering focus, wrong stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503947954": {
+  "fit": "Matches SRE and platform engineering skills",
+  "gap": "Insufficient information about sponsorship and technology stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503974160": {
+  "fit": "Strong overlap in AI and Java skills",
+  "gap": "Forward deployed requires travel and client-facing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494396216": {
+  "fit": "AI focus, limited Java backend",
+  "gap": "Unclear stack, possible non-Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503953076": {
+  "fit": "Based in Netherlands, relevant cloud engineering skills",
+  "gap": "Likely lacks HSM sponsorship, junior/medior focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
