@@ -16488,5 +16488,20 @@
   "fit": "Government role with tech overlap",
   "gap": "Junior-focused QA role, below salary minimum",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.bitvavo.com/find-your-role/senior-front-end-engineer-web-mobile/e812c664-c12f-455e-8f9e-854b7c277907": {
+  "fit": "none",
+  "gap": "Front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=93a209f6cce233f6": {
+  "fit": "Large, reputable employer.",
+  "gap": "Incorrect domain (PLC/industrial), too junior/wrong stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=29a3958ebabe3e98": {
+  "fit": "Cloud, K8s, and AI agents overlap",
+  "gap": "QA-only role title and focus",
+  "by": "gemini-3.5-flash"
  }
 }
