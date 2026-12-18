@@ -16533,5 +16533,20 @@
   "fit": "Rotterdam based, senior level, IND sponsor",
   "gap": "Primary stack is .NET, not Java",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502084185": {
+  "fit": "AI/LLM experience",
+  "gap": "Data science focus, not backend Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503950050": {
+  "fit": "Large Dutch employer, potential IND sponsor",
+  "gap": "ML Engineer role, not core backend/platform focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501329645": {
+  "fit": "AI role in Netherlands",
+  "gap": "Recruiting agency posting, no description",
+  "by": "gemini-3.5-flash"
  }
 }
