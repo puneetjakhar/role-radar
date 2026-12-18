@@ -16463,5 +16463,15 @@
   "fit": "Matches DevOps and Platform engineering experience.",
   "gap": "Contract-only role, likely no visa sponsorship.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476736724": {
+  "fit": "Java expertise matches, IND recognized sponsor",
+  "gap": "Likely low-level/embedded focus, potential salary mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=30b93cf8c00d4f17": {
+  "fit": "ClickHouse is a strong engineering brand",
+  "gap": "Role is purely people management, not IC",
+  "by": "gemini-3.1-flash-lite"
  }
 }
