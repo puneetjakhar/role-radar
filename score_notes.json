@@ -17058,5 +17058,45 @@
   "fit": "Top tier Dutch sponsor, relevant backend role",
   "gap": "Prefer Java over Python-only focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502954824": {
+  "fit": "none",
+  "gap": "C++ focus, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ab466c62e19e8c11": {
+  "fit": "Matches Java experience and senior seniority level.",
+  "gap": "Heavy embedded/C++ focus, not backend platform engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3eae33ba3530412b": {
+  "fit": "Large Dutch employer, IND sponsor.",
+  "gap": "Role is Junior Data Science; significant seniority mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e713a21a5f582114": {
+  "fit": "High-tech Netherlands based role.",
+  "gap": "Mismatch: Embedded C/C++, lack of Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502570130": {
+  "fit": "Location matches",
+  "gap": "Stack unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=de8d56678f01bb98": {
+  "fit": "Dutch employer, likely IND sponsor",
+  "gap": "Junior/medior IT support role, salary too low",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=767f51492718032c": {
+  "fit": "High-level AI domain, consultancy environment.",
+  "gap": "Pure project management, not technical hands-on.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5691780e1fe50475": {
+  "fit": "Java/Spring strong",
+  "gap": ".NET focus, salary below HSM minimum",
+  "by": "groq gpt-oss-120b"
  }
 }
