@@ -17003,5 +17003,40 @@
   "fit": "High-growth Dutch company, potential sponsor",
   "gap": "Role is full-stack; candidate is backend-only",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191279": {
+  "fit": "Senior leadership, SRE experience",
+  "gap": "VP level, US location, no visa sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Tech-Lead-Engineering-Journey---Tech4Engineering_JR_00149345": {
+  "fit": "Strong fintech domain, major IND sponsor, Java-aligned",
+  "gap": "Title is Tech Lead, potentially people-heavy",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=861c01afd014c93f": {
+  "fit": "Matches Java experience and senior seniority level",
+  "gap": "Heavy embedded/hardware focus, lacks domain experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502944357": {
+  "fit": "Strong Java/Spring Boot alignment, likely sponsor",
+  "gap": "Drenthe location, consultancy model is project-based",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502539898": {
+  "fit": "none",
+  "gap": "seniority too junior",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/182983": {
+  "fit": "High-tier employer, Amsterdam location",
+  "gap": "Hard blocker: Role is people management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=987bf38b506fb409": {
+  "fit": "No overlap with candidate experience",
+  "gap": "Embedded role, C++, and Dutch required",
+  "by": "gemini-3.1-flash-lite"
  }
 }
