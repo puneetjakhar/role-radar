@@ -16683,5 +16683,75 @@
   "fit": "none",
   "gap": "Dutch required, IT support role not software engineering",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=2ad83a31cefe254e": {
+  "fit": "backend Java experience",
+  "gap": "Dutch nationality required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=cdf6264f10188d6d": {
+  "fit": "No alignment with role or skills",
+  "gap": "Sales role; requires Dutch/German language skills",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=376a0526df162897": {
+  "fit": "High-level cloud engineering and Dutch location match.",
+  "gap": "Support-focused role, below target seniority level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0839edfb9d590240": {
+  "fit": "Large, stable sponsor; platform architecture alignment.",
+  "gap": "Role is architecture/security focused, not hands-on dev.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502920879": {
+  "fit": "Azure, Kubernetes, cloud experience",
+  "gap": "Limited Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503977822": {
+  "fit": "Government entity likely IND sponsor, cloud role",
+  "gap": "Lack of job description prevents stack validation",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502915994": {
+  "fit": "Right seniority and cloud domain overlap.",
+  "gap": "Likely lacks HSM sponsorship, AWS-only focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502514311": {
+  "fit": "none",
+  "gap": "VMware focus, no experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d38411b68565028d": {
+  "fit": "Large reputable Dutch tech company",
+  "gap": "Role is Data Science, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a6698dc666715907": {
+  "fit": "Focuses on AI and legal workflows.",
+  "gap": "Role is non-technical, salary below HSM threshold.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503995651": {
+  "fit": "Location matches, senior experience",
+  "gap": "Unclear tech stack, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502534287": {
+  "fit": "Matches AI experience and seniority, Netherlands based",
+  "gap": "Consulting role may have variable tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503221324": {
+  "fit": "Strong match for AI platform engineering skills",
+  "gap": "None",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504100083": {
+  "fit": "none",
+  "gap": "insufficient job details",
+  "by": "groq gpt-oss-120b"
  }
 }
