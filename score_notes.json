@@ -16753,5 +16753,45 @@
   "fit": "none",
   "gap": "insufficient job details",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503952724": {
+  "fit": "none",
+  "gap": "insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504110161": {
+  "fit": "Location matches Netherlands",
+  "gap": "Full stack role, missing JD information",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502948120": {
+  "fit": "Strong platform engineering and Kubernetes experience",
+  "gap": "DevOps role, location distance, potential sponsorship issues",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b2e465460e9f02e3": {
+  "fit": "No relevant alignment with career path.",
+  "gap": "Overqualified, support role, requires Dutch language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=31e8c91f87eeae82": {
+  "fit": "none",
+  "gap": "role mismatch, low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502909518": {
+  "fit": "none",
+  "gap": "front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=95d43d69d2e249f1": {
+  "fit": "Azure and AI agent experience alignment",
+  "gap": "Full-stack requirement and Java not mentioned",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4477681613": {
+  "fit": "Python experience is relevant.",
+  "gap": "Description missing, likely recruiter listing.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
