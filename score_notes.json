@@ -16678,5 +16678,10 @@
   "fit": "Netherlands-based role",
   "gap": "Role is .NET focused; Java/Spring Boot specialist",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ddb8899bab000f1": {
+  "fit": "none",
+  "gap": "Dutch required, IT support role not software engineering",
+  "by": "gemini-3.5-flash"
  }
 }
