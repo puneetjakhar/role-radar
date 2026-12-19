@@ -17243,5 +17243,20 @@
   "fit": "Large sponsor, strong alignment with AI focus",
   "gap": "Insufficient information due to missing job description",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502586527": {
+  "fit": "AI/LLM focus",
+  "gap": "Not backend Java, likely different tech",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502930870": {
+  "fit": "Matches Java/Spring Boot seniority and tech stack",
+  "gap": "Insufficient information, potentially remote work mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4432174938": {
+  "fit": "none",
+  "gap": "Mobile development role hard blocker",
+  "by": "gemini-3.5-flash"
  }
 }
