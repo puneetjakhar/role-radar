@@ -17198,5 +17198,10 @@
   "fit": "Large, established company in the Netherlands.",
   "gap": "Role mismatch; IT support/infrastructure, not software engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503970620": {
+  "fit": "Location matches, likely senior role",
+  "gap": "Missing job description makes assessment impossible",
+  "by": "gemini-3.1-flash-lite"
  }
 }
