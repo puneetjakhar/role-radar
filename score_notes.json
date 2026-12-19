@@ -17153,5 +17153,10 @@
   "fit": "Software engineering role in the Netherlands.",
   "gap": "Insufficient information, potential relocation needed, likely junior.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bbb4910687a3542b": {
+  "fit": "Strong Java background and Dutch presence",
+  "gap": "High-tech embedded/systems domain mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
