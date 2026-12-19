@@ -17138,5 +17138,20 @@
   "fit": "DevOps, cloud, Kubernetes",
   "gap": "Lacks data engineering tools",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504179947": {
+  "fit": "none",
+  "gap": "Frontend/TypeScript focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503305546": {
+  "fit": "Company is an IND recognized sponsor",
+  "gap": "Role is mobile-focused, not backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503751513": {
+  "fit": "Software engineering role in the Netherlands.",
+  "gap": "Insufficient information, potential relocation needed, likely junior.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
