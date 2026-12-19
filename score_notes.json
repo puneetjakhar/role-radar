@@ -17273,5 +17273,10 @@
   "fit": "Platform experience aligns with DevOps",
   "gap": "Role is DevOps-focused, not backend engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502957278": {
+  "fit": "Azure and cloud infrastructure overlap",
+  "gap": "Systeembeheer is too junior, IT operations focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
