@@ -17203,5 +17203,10 @@
   "fit": "Location matches, likely senior role",
   "gap": "Missing job description makes assessment impossible",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502927965": {
+  "fit": "Matches Java stack and Netherlands location",
+  "gap": "Lack of role specifics; potential consultancy model",
+  "by": "gemini-3.1-flash-lite"
  }
 }
