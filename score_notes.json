@@ -17168,5 +17168,15 @@
   "fit": "Goldman Sachs is an IND sponsor",
   "gap": "Role based in Greece, title mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504318181": {
+  "fit": "Matches location, domain, and AI engineering expertise.",
+  "gap": "Role title focus on AI vs backend.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504314414": {
+  "fit": "Strong Java stack, senior role match",
+  "gap": "Unknown sponsorship status, limited information",
+  "by": "gemini-3.1-flash-lite"
  }
 }
