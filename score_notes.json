@@ -17193,5 +17193,10 @@
   "fit": "High-impact infrastructure, automation, and security context.",
   "gap": "Role is Network Security, not Software Engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=41e8fddc30329a9a": {
+  "fit": "Large, established company in the Netherlands.",
+  "gap": "Role mismatch; IT support/infrastructure, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
