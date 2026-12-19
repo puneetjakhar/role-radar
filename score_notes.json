@@ -17158,5 +17158,15 @@
   "fit": "Strong Java background and Dutch presence",
   "gap": "High-tech embedded/systems domain mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/189088": {
+  "fit": "None",
+  "gap": "Data-focused, not Java backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/189087": {
+  "fit": "Goldman Sachs is an IND sponsor",
+  "gap": "Role based in Greece, title mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
