@@ -17228,5 +17228,20 @@
   "fit": "Relevant location and backend focus",
   "gap": "Talent programs are for junior/medior levels",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502390201": {
+  "fit": "none",
+  "gap": "Salary too low, wrong tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495809324": {
+  "fit": "Senior backend possible",
+  "gap": "Insufficient role details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502593117": {
+  "fit": "Large sponsor, strong alignment with AI focus",
+  "gap": "Insufficient information due to missing job description",
+  "by": "gemini-3.1-flash-lite"
  }
 }
