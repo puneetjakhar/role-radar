@@ -17208,5 +17208,10 @@
   "fit": "Matches Java stack and Netherlands location",
   "gap": "Lack of role specifics; potential consultancy model",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504330777": {
+  "fit": "Located in Rotterdam, suitable engineering profile",
+  "gap": "Missing job description makes visa sponsorship unverified",
+  "by": "gemini-3.1-flash-lite"
  }
 }
