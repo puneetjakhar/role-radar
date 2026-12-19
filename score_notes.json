@@ -17258,5 +17258,20 @@
   "fit": "none",
   "gap": "Mobile development role hard blocker",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502592567": {
+  "fit": "Backend Java experience",
+  "gap": "Insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=cc7baac9c0ba85d7": {
+  "fit": "Technical background aligns with engineering requirements.",
+  "gap": "Role is support/ITIL-focused, requires NATO security clearance.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502595388": {
+  "fit": "Platform experience aligns with DevOps",
+  "gap": "Role is DevOps-focused, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
