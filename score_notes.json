@@ -17298,5 +17298,10 @@
   "fit": "none",
   "gap": "Junior role violates hard blocker constraints",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503398183": {
+  "fit": "Matches Azure/Platform expertise and sponsorship capability",
+  "gap": "Leeuwarden location, lacks Java backend development focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
