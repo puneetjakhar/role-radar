@@ -17378,5 +17378,15 @@
   "fit": "Java tech stack alignment",
   "gap": "Junior/medior role, Dutch title/requirement, potential sponsorship",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503627110": {
+  "fit": "none",
+  "gap": "Hard blocker: Explicit Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503608982": {
+  "fit": "Java developer role",
+  "gap": "Explicit Dutch language requirement",
+  "by": "gemini-3.5-flash"
  }
 }
