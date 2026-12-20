@@ -17348,5 +17348,15 @@
   "fit": "AI platform engineer role context",
   "gap": "Databricks primary focus and potential Dutch requirement",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=5e5d1287f28dff75": {
+  "fit": "None, completely different engineering discipline.",
+  "gap": "Requires C/C++, embedded systems, and Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503607334": {
+  "fit": "Production LLM experience",
+  "gap": "ML Engineer role and nan description",
+  "by": "gemini-3.5-flash"
  }
 }
