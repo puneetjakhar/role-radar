@@ -17343,5 +17343,10 @@
   "fit": "AI platform, backend experience",
   "gap": "Unclear stack, likely Python/TypeScript",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4480598771": {
+  "fit": "AI platform engineer role context",
+  "gap": "Databricks primary focus and potential Dutch requirement",
+  "by": "gemini-3.5-flash"
  }
 }
