@@ -17303,5 +17303,10 @@
   "fit": "Matches Azure/Platform expertise and sponsorship capability",
   "gap": "Leeuwarden location, lacks Java backend development focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.brunel.net/en/jobs/water-treatment-engineer-iii-cr-307924": {
+  "fit": "none",
+  "gap": "Hard blocker: Job is outside candidate's expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
