@@ -17328,5 +17328,20 @@
   "fit": "Matches AI experience and senior seniority",
   "gap": "Data engineering focus, unclear sponsorship/remote policy",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504504615": {
+  "fit": "Matches location and seniority level",
+  "gap": "Insufficient information to determine stack/sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=546491e93bc6f025": {
+  "fit": "Large recognized IND sponsor, AI domain",
+  "gap": "Purely project management role, not hands-on engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480596887": {
+  "fit": "AI platform, backend experience",
+  "gap": "Unclear stack, likely Python/TypeScript",
+  "by": "groq gpt-oss-120b"
  }
 }
