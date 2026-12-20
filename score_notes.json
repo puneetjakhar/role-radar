@@ -17358,5 +17358,15 @@
   "fit": "Production LLM experience",
   "gap": "ML Engineer role and nan description",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=c4f2b4a1c5e413ea": {
+  "fit": "None",
+  "gap": "Embedded role; requires Dutch fluency; wrong tech-stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4483149292": {
+  "fit": "Large Dutch employer, Azure cloud environment",
+  "gap": "Mismatch in tech stack and focus area",
+  "by": "gemini-3.1-flash-lite"
  }
 }
