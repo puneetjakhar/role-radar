@@ -17283,5 +17283,10 @@
   "fit": "Large Dutch-based employer",
   "gap": "Role is too junior for candidate profile",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503377929": {
+  "fit": "Platform Engineering role matches profile domain",
+  "gap": "Missing job description details and location far",
+  "by": "gemini-3.5-flash"
  }
 }
