@@ -17288,5 +17288,15 @@
   "fit": "Platform Engineering role matches profile domain",
   "gap": "Missing job description details and location far",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504388368": {
+  "fit": "Senior Java backend role",
+  "gap": "Public sector requires Dutch nationality/fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502803366": {
+  "fit": "none",
+  "gap": "Junior role violates hard blocker constraints",
+  "by": "gemini-3.1-flash-lite"
  }
 }
