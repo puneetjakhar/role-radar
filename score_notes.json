@@ -17368,5 +17368,10 @@
   "fit": "Large Dutch employer, Azure cloud environment",
   "gap": "Mismatch in tech stack and focus area",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503618368": {
+  "fit": "Production AI infrastructure experience",
+  "gap": "Missing job description details and MLOps focus",
+  "by": "gemini-3.5-flash"
  }
 }
