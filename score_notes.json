@@ -17308,5 +17308,25 @@
   "fit": "none",
   "gap": "Hard blocker: Job is outside candidate's expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=27bdb6846b40006b": {
+  "fit": "Java experience",
+  "gap": "Dutch language, test focus, seniority level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c8504c50de864292": {
+  "fit": "Dutch employer, located in Rotterdam.",
+  "gap": "Dutch language, security clearance, and niche domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502813509": {
+  "fit": "High-profile Dutch employer",
+  "gap": "Junior-level role, seniority mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502816413": {
+  "fit": "Matches AI experience and senior seniority",
+  "gap": "Data engineering focus, unclear sponsorship/remote policy",
+  "by": "gemini-3.1-flash-lite"
  }
 }
