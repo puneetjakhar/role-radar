@@ -17388,5 +17388,10 @@
   "fit": "Java developer role",
   "gap": "Explicit Dutch language requirement",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.brunel.net/en/jobs/senior-project-planner-cr-311145": {
+  "fit": "None",
+  "gap": "Wrong job function, unrelated to software engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
