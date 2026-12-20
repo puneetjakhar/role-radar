@@ -17278,5 +17278,10 @@
   "fit": "Azure and cloud infrastructure overlap",
   "gap": "Systeembeheer is too junior, IT operations focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502804314": {
+  "fit": "Large Dutch-based employer",
+  "gap": "Role is too junior for candidate profile",
+  "by": "gemini-3.1-flash-lite"
  }
 }
