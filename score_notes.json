@@ -17373,5 +17373,10 @@
   "fit": "Production AI infrastructure experience",
   "gap": "Missing job description details and MLOps focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503616610": {
+  "fit": "Java tech stack alignment",
+  "gap": "Junior/medior role, Dutch title/requirement, potential sponsorship",
+  "by": "gemini-3.1-flash-lite"
  }
 }
