@@ -18268,5 +18268,25 @@
   "fit": "none",
   "gap": "junior role, Dutch language, visa sponsor needed",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=741022cf02f886a3": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f3a1bf4764c97ab0": {
+  "fit": "DevOps role with Kubernetes stack overlap",
+  "gap": "Requires Dutch language; small agency likely unsponsored",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484265512": {
+  "fit": "Large, IND-recognised employer in the Randstad.",
+  "gap": "Defensie often requires Dutch nationality/security clearance.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504802777": {
+  "fit": "Netherlands-based, potential sponsor agency",
+  "gap": "Primary stack is .NET, not Java",
+  "by": "gemini-3.1-flash-lite"
  }
 }
