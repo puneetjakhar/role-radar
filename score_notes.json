@@ -17398,5 +17398,15 @@
   "fit": "Python and DevOps skills match",
   "gap": "Go required, lack of details, nan description",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502854029": {
+  "fit": "Java expertise matches",
+  "gap": "Fullstack role implies frontend, title is junior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=08d310b7971beae5": {
+  "fit": "Software analysis and engineering background",
+  "gap": "Explicit Dutch language fluency required",
+  "by": "gemini-3.5-flash"
  }
 }
