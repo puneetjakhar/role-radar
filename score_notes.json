@@ -17643,5 +17643,30 @@
   "fit": "Strong fintech domain fit, IND sponsor",
   "gap": "Title may involve more leadership than desired",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503690815": {
+  "fit": "Senior backend Java experience",
+  "gap": "PHP focus, language mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504005724": {
+  "fit": "Netherlands-based role",
+  "gap": "Medior level, incorrect tech stack, unrelated role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503695558": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504800369": {
+  "fit": "Platform, Kubernetes, Java-friendly",
+  "gap": "Stack details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504018170": {
+  "fit": "unknown role details",
+  "gap": "insufficient information",
+  "by": "groq gpt-oss-120b"
  }
 }
