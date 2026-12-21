@@ -18238,5 +18238,35 @@
   "fit": "Right seniority and likely Dutch entity",
   "gap": "Insufficient information to verify sponsorship/stack",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d4116a62eb98e39": {
+  "fit": "Experienced backend, Java, cloud",
+  "gap": "C# focus, Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9c24ec913f159836": {
+  "fit": "Fintech company, Amsterdam-based",
+  "gap": "Role is IT Support, not Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f6b7446772f1b61d": {
+  "fit": "Strong technical seniority, reputable company.",
+  "gap": "High probability of security clearance incompatibility.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502682530": {
+  "fit": "none",
+  "gap": "senior level required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504868843": {
+  "fit": "Java/Spring cloud experience",
+  "gap": "Not backend-focused",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a1f8ec5e530612b3": {
+  "fit": "none",
+  "gap": "junior role, Dutch language, visa sponsor needed",
+  "by": "groq gpt-oss-120b"
  }
 }
