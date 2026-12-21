@@ -17668,5 +17668,100 @@
   "fit": "unknown role details",
   "gap": "insufficient information",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504012301": {
+  "fit": "Senior Python backend role",
+  "gap": "Java focus, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7dd4ddaa8934c0ae": {
+  "fit": "Java/Spring, Kubernetes, AI tooling",
+  "gap": "Salary below HSM threshold",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=feefcb7e26a78356": {
+  "fit": "Java experience, AI interest",
+  "gap": "Testing focus, missing frameworks",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503678969": {
+  "fit": "Senior backend role possible",
+  "gap": "no details, uncertain stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504002697": {
+  "fit": "Java backend experience",
+  "gap": "Medior level, Dutch language required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=884835536f70d4f0": {
+  "fit": "AI engineering, Python, LLM experience",
+  "gap": "Lacks deep learning framework expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0df4779b00f7ab8c": {
+  "fit": "Java backend experience",
+  "gap": "Data platforms, Snowflake, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=88cdd9d48e0a1c6f": {
+  "fit": "C#/.NET experience",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=70813d811f6ee070": {
+  "fit": "Senior DevOps, Azure, Terraform, Java expertise",
+  "gap": "Limited pure SRE focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503694936": {
+  "fit": "none",
+  "gap": "Wrong tech stack, likely Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504015305": {
+  "fit": "backend engineer",
+  "gap": "C# stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504011694": {
+  "fit": "none",
+  "gap": ".NET/C# focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9cf2043d18971b67": {
+  "fit": "DevOps with AI, Azure, Kubernetes",
+  "gap": "Limited Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503697511": {
+  "fit": "AI Engineer, Python, Netherlands",
+  "gap": "Possible Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503671943": {
+  "fit": "DevOps, Kubernetes, cloud experience",
+  "gap": "Java/Spring focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4c80443be5357f31": {
+  "fit": "AI/LLM experience",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504009665": {
+  "fit": "Senior Java backend, meets salary",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504012691": {
+  "fit": "Java backend experience",
+  "gap": "C# focus, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503686941": {
+  "fit": "none",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
  }
 }
