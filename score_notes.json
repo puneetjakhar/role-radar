@@ -18138,5 +18138,85 @@
   "fit": "Java SpringBoot, microservices, Kubernetes",
   "gap": "PHP requirement, Azure focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c70490cd38b37910": {
+  "fit": "Java backend expertise",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503135075": {
+  "fit": "Software engineering role in tech consultancy",
+  "gap": "Insufficient information to verify sponsorship and stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ed65c3ef3f773465": {
+  "fit": "Large reputable Dutch employer, IND sponsor.",
+  "gap": "Stack is PHP/Laravel, not Java/Spring Boot.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503122077": {
+  "fit": "Senior engineering role in Amsterdam area",
+  "gap": "Full stack and frontend focus not ideal",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=362e4bcd56c5e271": {
+  "fit": "none",
+  "gap": "trainee, field work, Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=878c28bb410857bd": {
+  "fit": "none",
+  "gap": "Hard blocker: Requires mobile/Android, not backend/AI",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=adba967f2c588aa7": {
+  "fit": "System design and architecture experience matches well.",
+  "gap": "Primary stack is PHP/Laravel, a hard blocker.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3957d927f231eb1d": {
+  "fit": "Terraform, Kubernetes, CI/CD",
+  "gap": "Backend focus, Java expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c1e27c18f55ccfa3": {
+  "fit": "Stack and tooling alignment exists.",
+  "gap": "Junior role significantly underlevels experienced Staff candidate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=22bb508bb1a7b0c6": {
+  "fit": "none",
+  "gap": "Android development and mobile role are out",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b7e0c16b356853e1": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b1ba62f9fa022b0a": {
+  "fit": "Large recognized employer, stable Dutch entity",
+  "gap": "QA role is a regression in seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4aade5fef03c83d4": {
+  "fit": "Fintech company, Amsterdam-based, IND sponsor.",
+  "gap": "Role is internal IT support, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2370d5b2fb61c223": {
+  "fit": "High-level systems engineering and infrastructure experience",
+  "gap": "Aerospace/defense domain is distant from software stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b0f5a09160a0c06d": {
+  "fit": "None",
+  "gap": "Mobile development and AOSP are hard blockers",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503129046": {
+  "fit": "Netherlands-based company.",
+  "gap": "Mobile development is explicitly excluded by candidate.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
