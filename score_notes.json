@@ -17393,5 +17393,10 @@
   "fit": "None",
   "gap": "Wrong job function, unrelated to software engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504541487": {
+  "fit": "Python and DevOps skills match",
+  "gap": "Go required, lack of details, nan description",
+  "by": "gemini-3.5-flash"
  }
 }
