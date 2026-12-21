@@ -18288,5 +18288,15 @@
   "fit": "Netherlands-based, potential sponsor agency",
   "gap": "Primary stack is .NET, not Java",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504894681": {
+  "fit": "Senior backend/platform role",
+  "gap": "Insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505108028": {
+  "fit": "Strong match for Platform Engineering skills.",
+  "gap": "Insufficient information on sponsorship status.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
