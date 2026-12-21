@@ -17908,5 +17908,65 @@
   "fit": "AI/Cloud focus",
   "gap": "Presales, not engineering",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9515d4750d8c1d42": {
+  "fit": "Java, event-driven, cloud-native, senior level",
+  "gap": "Angular frontend requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=afe3b0575b367ae6": {
+  "fit": "AI-focused role with system orchestration architecture",
+  "gap": "Dutch language requirement and non-engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f5e4f48e74f684cc": {
+  "fit": "Technical domain involves cloud and APIs",
+  "gap": "Data engineering role, medior seniority, Spark focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6a67307449da6bdb": {
+  "fit": "Security ops experience",
+  "gap": "Lacks Azure security expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504829265": {
+  "fit": "Strong Kubernetes and platform engineering experience",
+  "gap": "Employer size and sponsorship status unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504801906": {
+  "fit": "none",
+  "gap": "senior level required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504024589": {
+  "fit": "Senior cloud/platform role, Amsterdam based",
+  "gap": "Insufficient info; lacks sponsorship details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ae96980ef027ca2": {
+  "fit": "AI/LLM engineering matches",
+  "gap": "lacks manufacturing experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504814955": {
+  "fit": "none",
+  "gap": "no details, unknown stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://werkenbijhetkadaster.nl/vacatures/senior-test-automation-engineer-omgevingswet-1352247/": {
+  "fit": "none",
+  "gap": "QA-only role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503108374": {
+  "fit": "Cloud focus, Azure possible",
+  "gap": "Missing Java/Spring, unclear sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504812838": {
+  "fit": "Senior Java backend experience",
+  "gap": "Kotlin primary language required",
+  "by": "groq gpt-oss-120b"
  }
 }
