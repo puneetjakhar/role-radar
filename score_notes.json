@@ -17408,5 +17408,10 @@
   "fit": "Software analysis and engineering background",
   "gap": "Explicit Dutch language fluency required",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=d62241a3436d1200": {
+  "fit": "Java expertise matches the technical requirement",
+  "gap": "Junior/Medior level and Dutch language barrier",
+  "by": "gemini-3.1-flash-lite"
  }
 }
