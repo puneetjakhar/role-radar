@@ -17523,5 +17523,75 @@
   "fit": "AI role, LLM experience",
   "gap": "Java focus, unclear sponsor",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504559897": {
+  "fit": "insufficient details",
+  "gap": "missing tech stack info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504584276": {
+  "fit": "Matches Java backend expertise and IND sponsor",
+  "gap": "Consultancy role, potentially broad client tech stacks",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504569849": {
+  "fit": "Java expertise matches requirement.",
+  "gap": "Hard blocker: Front-end (Angular) required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502888063": {
+  "fit": "Java expertise matches",
+  "gap": "Kotlin requirement and missing job details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504578776": {
+  "fit": "Location matches",
+  "gap": "Stack unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504578186": {
+  "fit": "Location matches Netherlands",
+  "gap": "Full stack title and missing description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504566965": {
+  "fit": "none",
+  "gap": "Hard blocker: Role requires Kotlin",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503658903": {
+  "fit": "Senior backend platform role",
+  "gap": "insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504575671": {
+  "fit": "Azure and backend skill alignment",
+  "gap": "Insufficient information to verify visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503649915": {
+  "fit": "Matches platform/cloud skills and Dutch location.",
+  "gap": "Title mismatch, heavy consulting, potential salary limit.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503666656": {
+  "fit": "Insufficient info",
+  "gap": "Unknown stack, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502870677": {
+  "fit": "Matches AI engineering and seniority",
+  "gap": "Insufficient job description to verify requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503669247": {
+  "fit": "Strong platform engineering and DevOps stack match",
+  "gap": "Title focus is more operational than backend/AI",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504568887": {
+  "fit": "Likely IND sponsor, strong technical company",
+  "gap": "Full Stack title, lacks TypeScript/Frontend expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
