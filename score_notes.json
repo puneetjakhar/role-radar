@@ -17968,5 +17968,85 @@
   "fit": "Senior Java backend experience",
   "gap": "Kotlin primary language required",
   "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191633": {
+  "fit": "Cloud/Java backend, sponsor likely",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191615": {
+  "fit": "None",
+  "gap": "Hard blocker: Role is located in Dallas.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d13c95d1d861dbb1": {
+  "fit": "Strong fintech match, senior backend role",
+  "gap": "Remote-first culture, tech stack unspecified",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191617": {
+  "fit": "Dutch employer, Java possible",
+  "gap": "Associate level, likely low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=eee2a8986db36147": {
+  "fit": "Strong match: Java, DevOps, and high-scale systems.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=497971b8e00ec912": {
+  "fit": "Data engineering, Azure, SQL",
+  "gap": "Lacks Java/Spring, Databricks focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=12ede740cf0638d8": {
+  "fit": "Senior backend Java experience",
+  "gap": "BI/AI stack, low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504832835": {
+  "fit": "AI role in Netherlands",
+  "gap": "Unclear tech stack, may lack Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=09c604d3a92acc3d": {
+  "fit": "Senior backend Java experience",
+  "gap": "IBM Power/AIX focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=62301006acd0317a": {
+  "fit": "none",
+  "gap": "Dutch fluency, junior field role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504041214": {
+  "fit": "Location, senior backend potential",
+  "gap": "Stack details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503107592": {
+  "fit": "AI background, senior level",
+  "gap": "lacks data engineering stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504820765": {
+  "fit": "AI infrastructure focus",
+  "gap": "Unclear stack, possible non‑Java role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504814929": {
+  "fit": "Java backend experience",
+  "gap": "ML/control systems focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503656831": {
+  "fit": "Java backend, Netherlands",
+  "gap": "Sponsor unclear, salary unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191632": {
+  "fit": "none",
+  "gap": "Senior level, likely junior role",
+  "by": "groq gpt-oss-120b"
  }
 }
