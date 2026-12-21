@@ -18218,5 +18218,25 @@
   "fit": "Netherlands-based company.",
   "gap": "Mobile development is explicitly excluded by candidate.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503675294": {
+  "fit": "Technical background likely matches enterprise Java requirements",
+  "gap": "Insufficient information, potential junior/medior role risk",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9fab7405d12ead75": {
+  "fit": "Strong cloud, IAM, and automation experience.",
+  "gap": "Security clearance required; likely no sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503106583": {
+  "fit": "Large, IND-recognised employer",
+  "gap": "Role seniority is too junior",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503651982": {
+  "fit": "Right seniority and likely Dutch entity",
+  "gap": "Insufficient information to verify sponsorship/stack",
+  "by": "gemini-3.1-flash-lite"
  }
 }
