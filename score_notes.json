@@ -17413,5 +17413,20 @@
   "fit": "Java expertise matches the technical requirement",
   "gap": "Junior/Medior level and Dutch language barrier",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504576265": {
+  "fit": "Strong Java background, consultancy role potential",
+  "gap": "Kotlin not preferred, generic job description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503654554": {
+  "fit": "Location in Netherlands",
+  "gap": "Fullstack role with .NET focus and limited description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4474133585": {
+  "fit": "AI / LLM production background",
+  "gap": "Missing job description context",
+  "by": "gemini-3.5-flash"
  }
 }
