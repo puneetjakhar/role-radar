@@ -17763,5 +17763,95 @@
   "fit": "none",
   "gap": "Dutch language requirement",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e6714259bf8edc97": {
+  "fit": "Java Spring expertise",
+  "gap": "Dutch language, salary below HSM",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0094b4da108cccde": {
+  "fit": "Java, AI, testing overlap",
+  "gap": "Testing focus, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504013173": {
+  "fit": "Java backend role",
+  "gap": "No sponsor info, unclear salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504006774": {
+  "fit": "Java backend role",
+  "gap": "unknown sponsor, likely low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c29b2b4ed936a6d8": {
+  "fit": "Backend Java expertise not needed",
+  "gap": "Low salary, Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9266801b4a6f2fc8": {
+  "fit": "Backend Java experience",
+  "gap": "Linux admin, Dutch language, sponsorship unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=417066bbb40c7946": {
+  "fit": "Kubernetes, Azure, Terraform experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495598391": {
+  "fit": "Java/Spring experience",
+  "gap": "Primary .NET focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504580559": {
+  "fit": "Senior backend Java experience",
+  "gap": "Requires .NET/Vue, not primary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504818281": {
+  "fit": "Azure, cloud, Kubernetes expertise",
+  "gap": "Java/backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503691888": {
+  "fit": "AI, Java experience",
+  "gap": "Student role, low seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7a938e2c1fb8050e": {
+  "fit": "Azure, Terraform, Kubernetes experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/185538": {
+  "fit": "Senior backend Java experience",
+  "gap": "People‑management focus, seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=3ba3b71dedcf6cce": {
+  "fit": "Java, Spring Boot, Kubernetes",
+  "gap": "Dutch language, front‑end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e512684560c46202": {
+  "fit": "Java/Spring, event-driven, Kubernetes",
+  "gap": "Go primary, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504019375": {
+  "fit": "Senior backend experience",
+  "gap": "AWS-focused, likely no visa sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503682926": {
+  "fit": "Azure, Kubernetes, backend experience",
+  "gap": "Java focus may be limited",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=3fa91ac7e956ab22": {
+  "fit": "Azure Terraform Kubernetes platform expertise",
+  "gap": "Primary focus on DevOps rather than backend",
+  "by": "groq gpt-oss-120b"
  }
 }
