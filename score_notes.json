@@ -17428,5 +17428,55 @@
   "fit": "AI / LLM production background",
   "gap": "Missing job description context",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503648858": {
+  "fit": "AI focus, Dutch employer sponsor",
+  "gap": "Unclear tech stack, possible language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=27ef6eec5489d36e": {
+  "fit": "none",
+  "gap": "wrong role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.werkendoejebij.nl/vacatures/machine-learning-engineer-404453": {
+  "fit": "AI platform experience",
+  "gap": "Lacks ML model training",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=135e1f12daa73b19": {
+  "fit": "AI/Java background aligns",
+  "gap": "Salary below HSM minimum, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0030f0e024fd3c5b": {
+  "fit": "none",
+  "gap": "hardware focus, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502853360": {
+  "fit": "none",
+  "gap": "junior level, insufficient seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504576273": {
+  "fit": "Platform engineering, Java likely",
+  "gap": "Unclear tech stack, data focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492392498": {
+  "fit": "Senior backend experience",
+  "gap": "Insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482453575": {
+  "fit": "Java backend, Kubernetes",
+  "gap": "insufficient details, unknown stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494131998": {
+  "fit": "AI role, senior level",
+  "gap": "insufficient stack details",
+  "by": "groq gpt-oss-120b"
  }
 }
