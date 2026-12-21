@@ -18103,5 +18103,40 @@
   "fit": "none",
   "gap": "Dutch fluency, VoIP focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=09a597281c2025e1": {
+  "fit": "Android/Hardware focus",
+  "gap": "Lacks Android/Kotlin experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=adffad90ebd7c795": {
+  "fit": "Strong fintech match, cloud-native, relevant seniority.",
+  "gap": "Tech stack details missing; potentially non-Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=85ec5f11cbec56c9": {
+  "fit": "Fintech domain and cloud-native architecture alignment.",
+  "gap": "Junior role and TypeScript/Go stack mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=aa595be98ca14a57": {
+  "fit": "Senior backend experience",
+  "gap": "Too junior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vinted.com/jobs/5044303101?gh_jid=5044303101": {
+  "fit": "High-growth tech company, relevant domain.",
+  "gap": "Hard blocker: Role is Engineering Manager.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9984db821c9a1b14": {
+  "fit": "Java backend expertise",
+  "gap": "Requires fluent Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=439d95f62e099121": {
+  "fit": "Java SpringBoot, microservices, Kubernetes",
+  "gap": "PHP requirement, Azure focus",
+  "by": "groq gpt-oss-120b"
  }
 }
