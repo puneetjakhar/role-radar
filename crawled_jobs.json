@@ -757,10 +757,10 @@
   },
   {
     "company": "ASML Netherlands B.V.",
-    "job_title": "NEW\n\nSenior IT Applications Engineer - Eng. Simulation - HPC & Optimization\nVeldhoven, NetherlandsIT",
+    "job_title": "NEW\n\nSenior IT Applications Engineer - Release & Deliver - Scanner Patch Tooling\nVeldhoven, NetherlandsIT",
     "location": "Netherlands",
     "careers_url": "https://www.asml.com/en/careers/find-your-job?job_country=Netherlands&job_teams=IT&job_type=Fix&sort_by=relevance",
-    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-eng-simulation-hpc-optimization-j00362156",
+    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-release-deliver-scanner-patch-tooling-j00362359",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -771,10 +771,10 @@
   },
   {
     "company": "ASML Netherlands B.V.",
-    "job_title": "NEW\n\nSenior IT Applications Engineer - Release & Deliver - Scanner Patch Tooling\nVeldhoven, NetherlandsIT",
+    "job_title": "NEW\n\nSenior IT Applications Engineer - Eng. Simulation - HPC & Optimization\nVeldhoven, NetherlandsIT",
     "location": "Netherlands",
     "careers_url": "https://www.asml.com/en/careers/find-your-job?job_country=Netherlands&job_teams=IT&job_type=Fix&sort_by=relevance",
-    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-release-deliver-scanner-patch-tooling-j00362359",
+    "job_url": "https://www.asml.com/en/careers/find-your-job/senior-it-applications-engineer-eng-simulation-hpc-optimization-j00362156",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -1737,19 +1737,6 @@
   },
   {
     "company": "Rabobank Nederland",
-    "job_title": "Medior CyberArk Engineer",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Medior-CyberArk-Engineer_JR_00148587-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API.",
-    "first_seen": "2026-12-17",
-    "last_seen": "2026-12-21"
-  },
-  {
-    "company": "Rabobank Nederland",
     "job_title": "Tech Lead Engineering Journey - Tech4Engineering",
     "location": "Utrecht Croeselaan 18",
     "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
@@ -1928,6 +1915,20 @@
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-21"
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Medior CyberArk Engineer",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Medior-CyberArk-Engineer_JR_00148587-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API.",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-21",
+    "stale": true
   },
   {
     "company": "TomTom International B.V.",
