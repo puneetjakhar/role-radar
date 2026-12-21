@@ -17853,5 +17853,45 @@
   "fit": "Azure Terraform Kubernetes platform expertise",
   "gap": "Primary focus on DevOps rather than backend",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fd8cf89abab06732": {
+  "fit": "backend Java experience",
+  "gap": "PLC focus, low salary, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504004670": {
+  "fit": "Matches C#/.NET 8 interest.",
+  "gap": "Fullstack role, likely lacks sponsorship and seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504819287": {
+  "fit": "AI role, Java background",
+  "gap": "no sponsor info, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504800883": {
+  "fit": "AI platform experience",
+  "gap": "ML model training missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=49d45c4f2ea235bf": {
+  "fit": "Java backend experience",
+  "gap": "Junior role, CRM stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fbc7d254419babf5": {
+  "fit": "Java/Spring backend senior",
+  "gap": "Salary below HSM minimum",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492650119": {
+  "fit": "none",
+  "gap": "mobile development, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=79cbb039e461c357": {
+  "fit": "Java Spring experience",
+  "gap": "Kotlin, salary below HSM",
+  "by": "groq gpt-oss-120b"
  }
 }
