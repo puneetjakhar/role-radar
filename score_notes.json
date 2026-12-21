@@ -17478,5 +17478,50 @@
   "fit": "AI role, senior level",
   "gap": "insufficient stack details",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504568669": {
+  "fit": "backend Java experience",
+  "gap": "Angular/.Net focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504568727": {
+  "fit": "Strong Java and Spring Boot technical alignment",
+  "gap": "Insufficient information to verify visa sponsorship status",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503664527": {
+  "fit": "Strong Java alignment, likely IND sponsor",
+  "gap": "Groningen location implies relocation need",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504570820": {
+  "fit": "Java/Spring backend senior",
+  "gap": "visa sponsorship unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504571752": {
+  "fit": "Role aligns with platform engineering expertise",
+  "gap": "Insufficient information to verify sponsorship or stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503653910": {
+  "fit": "Java backend role",
+  "gap": "Visa sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504571576": {
+  "fit": "AI platform, LLM, Java/Python",
+  "gap": "Unclear tech stack, salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504565826": {
+  "fit": "none",
+  "gap": "primary .NET stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4444883537": {
+  "fit": "AI role, LLM experience",
+  "gap": "Java focus, unclear sponsor",
+  "by": "groq gpt-oss-120b"
  }
 }
