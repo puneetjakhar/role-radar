@@ -17593,5 +17593,55 @@
   "fit": "Likely IND sponsor, strong technical company",
   "gap": "Full Stack title, lacks TypeScript/Frontend expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504594173": {
+  "fit": "Java Spring backend senior role",
+  "gap": "none",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/187220": {
+  "fit": "Matches AI/fintech focus and IND sponsor",
+  "gap": "Role is VP/people-management focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503682140": {
+  "fit": "Lead role, Dutch location",
+  "gap": "Insufficient information, likely a recruitment agency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504593489": {
+  "fit": "Seniority and Java backend alignment",
+  "gap": "Likely low tech maturity, location/commute issues",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3a10d81deec0949a": {
+  "fit": "Kubernetes, Terraform, cloud‑agnostic platform",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504578462": {
+  "fit": "None",
+  "gap": "Hard blocker: PHP role, not Java/Python",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503394300": {
+  "fit": "Senior/Lead level fits career progression",
+  "gap": "Remote work unclear, location mismatch, likely Dutch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503653762": {
+  "fit": "DevOps, Kubernetes, Docker",
+  "gap": "Lacks Java/Spring focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/186503": {
+  "fit": "No direct match, location/visa issues.",
+  "gap": "Job location is Hyderabad, India.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/187975": {
+  "fit": "Strong fintech domain fit, IND sponsor",
+  "gap": "Title may involve more leadership than desired",
+  "by": "gemini-3.1-flash-lite"
  }
 }
