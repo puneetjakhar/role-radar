@@ -17893,5 +17893,20 @@
   "fit": "Java Spring experience",
   "gap": "Kotlin, salary below HSM",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504596603": {
+  "fit": "insufficient information",
+  "gap": "unknown tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a96cb1b3f812a63d": {
+  "fit": "AI/ML focus, remote NL",
+  "gap": "Lacks ML framework experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503677292": {
+  "fit": "AI/Cloud focus",
+  "gap": "Presales, not engineering",
+  "by": "groq gpt-oss-120b"
  }
 }
