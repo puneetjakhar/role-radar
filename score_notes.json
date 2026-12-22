@@ -18908,5 +18908,20 @@
   "fit": "Netherlands-based, potential for technical leadership",
   "gap": "Fullstack role, TypeScript/Frontend focus, lacks detail",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191876": {
+  "fit": "none",
+  "gap": "visa sponsorship unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e534ea238a0f1472": {
+  "fit": "Strong AI background and Azure tech stack.",
+  "gap": "Dutch language requirement and consultancy focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191877": {
+  "fit": "Goldman Sachs is an IND sponsor",
+  "gap": "Title indicates US location and Data focus",
+  "by": "gemini-3.5-flash"
  }
 }
