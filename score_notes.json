@@ -18933,5 +18933,10 @@
   "fit": "High salary in Netherlands.",
   "gap": "Requires Rust/React, lacks core Java/Backend focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=20bf25eda0c8a687": {
+  "fit": "Strong Java and DevOps platform experience",
+  "gap": "Security clearance and Bazel migration focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
