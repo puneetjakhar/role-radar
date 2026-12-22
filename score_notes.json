@@ -18353,5 +18353,20 @@
   "fit": "AI-focused role in Amsterdam",
   "gap": "Machine Learning focus deviates from core backend",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f54fe9ea668efcfa": {
+  "fit": "none",
+  "gap": "Power BI, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503669394": {
+  "fit": "Strong Java/Spring Boot experience matches requirements.",
+  "gap": "Relocation to Zeeland not desired by candidate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503671358": {
+  "fit": "Java and Spring Boot stack aligns",
+  "gap": "Consultancy role, location mismatch, likely junior/medior",
+  "by": "gemini-3.1-flash-lite"
  }
 }
