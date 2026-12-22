@@ -18383,5 +18383,20 @@
   "fit": "Large, reputable Dutch sponsor, Java usage",
   "gap": "QA-focused role contradicts career goals",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=725cdee08f5590a0": {
+  "fit": "AI agents experience",
+  "gap": "M365 admin, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bacd04408c621332": {
+  "fit": "Large organization with hybrid work",
+  "gap": "QA-only role, below candidate seniority level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505139491": {
+  "fit": "Role title matches candidate expertise",
+  "gap": "Insufficient information to confirm sponsor/stack compatibility",
+  "by": "gemini-3.1-flash-lite"
  }
 }
