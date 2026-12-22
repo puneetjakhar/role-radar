@@ -18808,5 +18808,40 @@
   "fit": "none",
   "gap": "Dutch language required and low salary",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505411780": {
+  "fit": "none",
+  "gap": "front-end focus, no visa sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503502799": {
+  "fit": "Senior backend experience",
+  "gap": "Full stack, front‑end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504569532": {
+  "fit": "Platform engineer role",
+  "gap": "Lacks Java/Spring focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505415701": {
+  "fit": "AI agents, backend focus",
+  "gap": "Java focus, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505426286": {
+  "fit": "Lead backend developer role",
+  "gap": "No job description provided",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492609713": {
+  "fit": "Senior backend possible",
+  "gap": "Missing stack, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9ec28b1cc4ba9142": {
+  "fit": "none",
+  "gap": "role mismatch, QA focus",
+  "by": "groq gpt-oss-120b"
  }
 }
