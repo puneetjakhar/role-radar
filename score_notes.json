@@ -18463,5 +18463,45 @@
   "fit": "Strong match for AI/Agentic expertise and seniority",
   "gap": "Verification of IND sponsorship status needed",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191621": {
+  "fit": "Senior backend experience",
+  "gap": "Unclear tech stack, location mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191245": {
+  "fit": "Goldman Sachs is an IND sponsor",
+  "gap": "Role based in Bengaluru, India",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=47d7ff3fe7cac8a6": {
+  "fit": "Role aligns with backend/platform experience",
+  "gap": "Salary below HSM threshold; language and location blockers",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503182001": {
+  "fit": "Senior backend experience",
+  "gap": "Visa sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505153862": {
+  "fit": "AI platform experience aligns well.",
+  "gap": "Likely data science/model focused, not backend.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191620": {
+  "fit": "none",
+  "gap": "VP level, likely management role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191637": {
+  "fit": "Senior backend experience",
+  "gap": "VP level, likely no visa sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/188638": {
+  "fit": "none",
+  "gap": "location, likely no visa sponsorship",
+  "by": "groq gpt-oss-120b"
  }
 }
