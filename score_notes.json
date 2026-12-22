@@ -18748,5 +18748,65 @@
   "fit": "Java backend experience",
   "gap": "Frontend TypeScript requirement",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503501625": {
+  "fit": "Java backend expertise",
+  "gap": "Angular front‑end required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=119a1d2150af5278": {
+  "fit": "none",
+  "gap": "Analytics role, data stack mismatch, Dutch requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=265e4e299c1c2951": {
+  "fit": "Azure cloud environment and technical seniority.",
+  "gap": "Data engineering role, requires fluent Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505409351": {
+  "fit": "Role title aligns with backend engineering",
+  "gap": "Insufficient information to verify sponsorship or tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e1786995046a839e": {
+  "fit": "Azure experience",
+  "gap": "Data platform focus, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505414140": {
+  "fit": "Based in Netherlands, engineering role.",
+  "gap": "Insufficient data, likely junior/mid DevOps focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503193995": {
+  "fit": "Strong platform and Kubernetes expertise.",
+  "gap": "Salary range is likely below HSM minimum.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8f7cef30d042b4d8": {
+  "fit": "none",
+  "gap": "focus on IT operations, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505401674": {
+  "fit": "Relevant infrastructure, cloud, and automation skills",
+  "gap": "Salary floor too low, focuses on sysadmin",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504457922": {
+  "fit": "Strong AI background and Java experience match",
+  "gap": "Limited description, unclear if IND sponsor",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b27f6a9171d7f157": {
+  "fit": "backend experience",
+  "gap": "Dutch fluency, data science",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d0da95535747ca73": {
+  "fit": "none",
+  "gap": "Dutch language required and low salary",
+  "by": "gemini-3.5-flash"
  }
 }
