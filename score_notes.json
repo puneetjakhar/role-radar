@@ -18543,5 +18543,35 @@
   "fit": "Senior backend experience",
   "gap": "Full-stack, TypeScript focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.tno.nl/en/careers/vacancies/2026/12/scientific-software-engineer-integrated/": {
+  "fit": "none",
+  "gap": "stack mismatch, unclear sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fb24f383e3b4784e": {
+  "fit": "No alignment with candidate's core stack.",
+  "gap": "PHP/Laravel stack, salary below minimum, location.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505181402": {
+  "fit": "Netherlands-based engineering leadership role",
+  "gap": "Insufficient information provided to assess suitability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503662772": {
+  "fit": "Backend platform role",
+  "gap": "No sponsor info, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://career.sigma.software/vacancy/junior-devops-engineer-8/": {
+  "fit": "Matches location and Azure tech stack",
+  "gap": "Junior role, wrong seniority, wrong domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7520864c3fa10235": {
+  "fit": "Java/AWS/AI backend",
+  "gap": "No visa sponsorship",
+  "by": "groq gpt-oss-120b"
  }
 }
