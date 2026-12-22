@@ -18903,5 +18903,10 @@
   "fit": "Technical role, but far too junior.",
   "gap": "Support/IT role, not Software Engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504489706": {
+  "fit": "Netherlands-based, potential for technical leadership",
+  "gap": "Fullstack role, TypeScript/Frontend focus, lacks detail",
+  "by": "gemini-3.1-flash-lite"
  }
 }
