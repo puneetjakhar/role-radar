@@ -18343,5 +18343,15 @@
   "fit": "High seniority level matches",
   "gap": "Title is Data Science, not Engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504008016": {
+  "fit": "Cloud, Kubernetes, Azure expertise",
+  "gap": "Java/backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504088843": {
+  "fit": "AI-focused role in Amsterdam",
+  "gap": "Machine Learning focus deviates from core backend",
+  "by": "gemini-3.1-flash-lite"
  }
 }
