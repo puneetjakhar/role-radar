@@ -18923,5 +18923,15 @@
   "fit": "Goldman Sachs is an IND sponsor",
   "gap": "Title indicates US location and Data focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=5c2c707b766155ee": {
+  "fit": "LLM agents, Azure, Java backend",
+  "gap": "Potential Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8c9444842ba6fa45": {
+  "fit": "High salary in Netherlands.",
+  "gap": "Requires Rust/React, lacks core Java/Backend focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
