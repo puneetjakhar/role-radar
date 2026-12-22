@@ -18378,5 +18378,10 @@
   "fit": "Matches Java, Kubernetes, and technical stack.",
   "gap": "QA-focused role contradicts senior software engineering career.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fca69618dcd8f34d": {
+  "fit": "Large, reputable Dutch sponsor, Java usage",
+  "gap": "QA-focused role contradicts career goals",
+  "by": "gemini-3.1-flash-lite"
  }
 }
