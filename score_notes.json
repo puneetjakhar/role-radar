@@ -18368,5 +18368,15 @@
   "fit": "Java and Spring Boot stack aligns",
   "gap": "Consultancy role, location mismatch, likely junior/medior",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=650a75f77b33e22c": {
+  "fit": "Java, middleware, Kubernetes experience",
+  "gap": "Testing focus, not development",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c96a0d07b6d8a784": {
+  "fit": "Matches Java, Kubernetes, and technical stack.",
+  "gap": "QA-focused role contradicts senior software engineering career.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
