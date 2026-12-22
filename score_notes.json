@@ -18888,5 +18888,10 @@
   "fit": "Strong candidate, likely IND sponsor",
   "gap": "Role is data/finance-heavy, not pure engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504489706": {
+  "fit": "High seniority level, Dutch entity",
+  "gap": "Fullstack role with unwanted frontend/language requirements",
+  "by": "gemini-3.1-flash-lite"
  }
 }
