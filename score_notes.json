@@ -18298,5 +18298,20 @@
   "fit": "Strong match for Platform Engineering skills.",
   "gap": "Insufficient information on sponsorship status.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7e643b00cff6f5a8": {
+  "fit": "Senior backend experience",
+  "gap": "Low salary, mismatched tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505119149": {
+  "fit": "Large company, likely IND sponsor",
+  "gap": "Insufficient information to confirm role match",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504885851": {
+  "fit": "Matches AI agent and backend engineering focus",
+  "gap": "Company unknown; potential sponsorship risk",
+  "by": "gemini-3.1-flash-lite"
  }
 }
