@@ -18313,5 +18313,35 @@
   "fit": "Matches AI agent and backend engineering focus",
   "gap": "Company unknown; potential sponsorship risk",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503676494": {
+  "fit": "Senior backend possible",
+  "gap": "no stack, sponsor info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504077758": {
+  "fit": "Dutch company, IND sponsor possibility",
+  "gap": "Full-stack role, not backend/AI focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503689571": {
+  "fit": "Infrastructure and cloud expertise aligned",
+  "gap": "Likely consultancy/outsource role, not product-based",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504081746": {
+  "fit": "Java backend role",
+  "gap": "insufficient details, visa uncertainty",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504079815": {
+  "fit": "Strong alignment with Java/cloud/platform expertise",
+  "gap": "Requires verifying HSM sponsorship availability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489757073": {
+  "fit": "High seniority level matches",
+  "gap": "Title is Data Science, not Engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
