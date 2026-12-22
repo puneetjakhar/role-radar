@@ -18843,5 +18843,50 @@
   "fit": "none",
   "gap": "role mismatch, QA focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=20c0e60cb4c65c5f": {
+  "fit": "AI pipelines, Python, GCP",
+  "gap": "Lacks Java/TS, front‑end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=890ba7347f35b85e": {
+  "fit": "Role is data analysis, not engineering",
+  "gap": "Hard blocker: Data analyst role, Dutch language requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4442660024": {
+  "fit": "Cloud/Azure skills match, Netherlands based",
+  "gap": "Lack of JD details, potential seniority mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=13b3552696e407f9": {
+  "fit": "none",
+  "gap": "Sales role, not an engineering position.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505416724": {
+  "fit": "AI/LLM engineering, Java/Python",
+  "gap": "unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504473240": {
+  "fit": "Fintech domain and likely IND sponsor",
+  "gap": "Solution Engineering is customer-facing, not pure backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=67c5f0341e9cfa40": {
+  "fit": "Large company with potential sponsorship",
+  "gap": "Role is operational/planning, not engineering; Dutch required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4379031686": {
+  "fit": "cloud infrastructure experience",
+  "gap": "backend Java focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505428229": {
+  "fit": "Strong candidate, likely IND sponsor",
+  "gap": "Role is data/finance-heavy, not pure engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
