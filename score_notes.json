@@ -18708,5 +18708,20 @@
   "fit": "Matches platform, Kubernetes, and cloud experience.",
   "gap": "Retail/E-commerce domain lacks fintech/tech scaling focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504101669": {
+  "fit": "Senior platform role, relevant tech stack",
+  "gap": "Recruitment agency, lacks specific company/visa details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504455760": {
+  "fit": "Java microservices backend senior",
+  "gap": "unknown sponsor/visa",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4461706508": {
+  "fit": "Senior backend role possible",
+  "gap": "No stack, sponsor info unknown",
+  "by": "groq gpt-oss-120b"
  }
 }
