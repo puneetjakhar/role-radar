@@ -18503,5 +18503,45 @@
   "fit": "none",
   "gap": "location, likely no visa sponsorship",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505160545": {
+  "fit": "Python, AI agents, backend",
+  "gap": "People‑manager role not suitable",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505165486": {
+  "fit": "Tech company in the Netherlands",
+  "gap": "Full stack title and no description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=07d24a6f8f80323d": {
+  "fit": "Matches Azure/Microservices experience and consultancy interest.",
+  "gap": "Primary stack is .NET/Frontend; candidate prefers backend Java.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505164854": {
+  "fit": "Matches AI/Engineering domain and location",
+  "gap": "Machine Learning focus lacks required software engineering depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505175499": {
+  "fit": "Java backend experience",
+  "gap": "Unclear sponsor, vague role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503175703": {
+  "fit": "Azure and cloud engineering background",
+  "gap": "Insufficient info to confirm sponsorship or stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504804075": {
+  "fit": "Likely tech-focused role in Amsterdam",
+  "gap": "No company information or visa policy available",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505171878": {
+  "fit": "Senior backend experience",
+  "gap": "Full-stack, TypeScript focus",
+  "by": "groq gpt-oss-120b"
  }
 }
