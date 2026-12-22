@@ -18938,5 +18938,60 @@
   "fit": "Strong Java and DevOps platform experience",
   "gap": "Security clearance and Bazel migration focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505487049": {
+  "fit": "Role matches Java and seniority expectations.",
+  "gap": "Insufficient information regarding sponsorship and company fit.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505477350": {
+  "fit": "Java backend experience",
+  "gap": "Angular/TypeScript front-end",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f0afbad91e7e3aec": {
+  "fit": "Strong platform engineering background",
+  "gap": "Hard blockers: Dutch fluency and nationality requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9bfdc61800355902": {
+  "fit": "none",
+  "gap": "Dutch fluency and nationality required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1fa58471f35d9fd3": {
+  "fit": "Strong infrastructure and automation background.",
+  "gap": "Hard blocker: Dutch nationality and language required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505466498": {
+  "fit": "Netherlands location",
+  "gap": "Medior level, incorrect primary stack, small company",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=76585758743e7660": {
+  "fit": "Strong platform engineering background",
+  "gap": "Requires Dutch citizenship and security clearance",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d5e812d6a178ab31": {
+  "fit": "Java/Azure/Kubernetes, microservices",
+  "gap": "No Databricks experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505457771": {
+  "fit": "Netherlands-based role",
+  "gap": "Fullstack .NET is outside core expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5925891505a1dfb0": {
+  "fit": "Strong Azure and software engineering background",
+  "gap": "Heavy focus on Databricks/Spark, lacks required experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6cdde20af4eb9887": {
+  "fit": "Strong match for Azure, AKS, backend experience.",
+  "gap": "Role focuses heavily on Python over Java.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
