@@ -18573,5 +18573,55 @@
   "fit": "Java/AWS/AI backend",
   "gap": "No visa sponsorship",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d25f71b6ca895f8c": {
+  "fit": "Java backend experience",
+  "gap": "Stack mismatch, unclear sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503186609": {
+  "fit": "Senior Java/backend role in Netherlands",
+  "gap": "No job description provided to evaluate",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b9d325af9d7ed52c": {
+  "fit": "Strong technical stack, AI experience, Dutch location.",
+  "gap": "Role heavily emphasizes data science/predictive modeling over engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504440387": {
+  "fit": "Senior engineering role in Netherlands",
+  "gap": "Insufficient information about tech stack and sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503173852": {
+  "fit": "Java backend",
+  "gap": "Senior level, junior role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505193157": {
+  "fit": "Government role, strong platform engineering skills",
+  "gap": "Dutch language proficiency is mandatory for government",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=acc413fdc7244aca": {
+  "fit": "none",
+  "gap": "Dutch language, unrelated stack, low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505188727": {
+  "fit": "High seniority, likely tech-focused role.",
+  "gap": "Insufficient information to verify stack and sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504447873": {
+  "fit": "Matches AI skill set and seniority level",
+  "gap": "Lack of clear HSM sponsorship status",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504585216": {
+  "fit": "Dutch location",
+  "gap": "Role is Mechatronics, not Software Engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
