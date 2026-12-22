@@ -18443,5 +18443,25 @@
   "fit": "Large, IND-recognised employer",
   "gap": "Junior-level role conflicts with staff seniority",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504437356": {
+  "fit": "Senior backend role",
+  "gap": "Missing stack, sponsor info",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504437441": {
+  "fit": "Senior backend role matching domain experience",
+  "gap": "Missing job description context to evaluate stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504427642": {
+  "fit": "Software engineer title matches.",
+  "gap": "Insufficient data provided in job description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505172264": {
+  "fit": "Strong match for AI/Agentic expertise and seniority",
+  "gap": "Verification of IND sponsorship status needed",
+  "by": "gemini-3.1-flash-lite"
  }
 }
