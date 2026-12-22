@@ -18398,5 +18398,45 @@
   "fit": "Role title matches candidate expertise",
   "gap": "Insufficient information to confirm sponsor/stack compatibility",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505147331": {
+  "fit": "Insufficient info",
+  "gap": "Missing tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191280": {
+  "fit": "None",
+  "gap": "Hard blocker: Role is located in India",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191281": {
+  "fit": "High-tier financial institution",
+  "gap": "Bengaluru location, junior role, mismatched title",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503159358": {
+  "fit": "Large, established IND-recognized sponsor",
+  "gap": "Role is junior, below staff-level expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503164067": {
+  "fit": "Backend experience, Java, cloud",
+  "gap": "Data tools, language mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503153670": {
+  "fit": "Large corporate, likely IND sponsor, AI role",
+  "gap": "Consulting focus, less core platform/backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504421137": {
+  "fit": "Senior backend likely",
+  "gap": "No description, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504887282": {
+  "fit": "Large, established IND-recognized sponsor company",
+  "gap": "Role title unrelated to software engineering expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
