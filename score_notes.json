@@ -18888,5 +18888,20 @@
   "fit": "Strong candidate, likely IND sponsor",
   "gap": "Role is data/finance-heavy, not pure engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7664c7d1add5f0db": {
+  "fit": "Java backend experience",
+  "gap": "Focus on testing, not core development",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8553303c54c86720": {
+  "fit": "Technical domain aligns with platform engineering background",
+  "gap": "Language is C#/.NET; salary band is low",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dfc740438394532c": {
+  "fit": "Technical role, but far too junior.",
+  "gap": "Support/IT role, not Software Engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
