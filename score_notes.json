@@ -18723,5 +18723,30 @@
   "fit": "Senior backend role possible",
   "gap": "No stack, sponsor info unknown",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fbce7b008ad11300": {
+  "fit": "Senior backend Java experience",
+  "gap": "Unclear tech stack, possible sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504473247": {
+  "fit": "Netherlands-based company",
+  "gap": "Fullstack role, missing tech stack details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505187503": {
+  "fit": "High-tech engineering environment, Java alignment",
+  "gap": "Scientific/academic focus differs from core backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bf8df8d4b94af9de": {
+  "fit": "none",
+  "gap": "Wrong role, no engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d60f9a1add06810a": {
+  "fit": "Java backend experience",
+  "gap": "Frontend TypeScript requirement",
+  "by": "groq gpt-oss-120b"
  }
 }
