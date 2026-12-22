@@ -18438,5 +18438,10 @@
   "fit": "Large, established IND-recognized sponsor company",
   "gap": "Role title unrelated to software engineering expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503146857": {
+  "fit": "Large, IND-recognised employer",
+  "gap": "Junior-level role conflicts with staff seniority",
+  "by": "gemini-3.1-flash-lite"
  }
 }
