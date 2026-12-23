@@ -19158,5 +19158,25 @@
   "fit": "Not suitable for Staff-level profile",
   "gap": "Junior role, wrong domain, Dutch language",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505920355": {
+  "fit": "Java backend experience",
+  "gap": "Full stack front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503801395": {
+  "fit": "Matches seniority and infrastructure/platform domain focus.",
+  "gap": "No information provided to verify sponsorship capability.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=658e30f214b2d770": {
+  "fit": "Kubernetes, Java, DevOps, platform",
+  "gap": "Unclear visa sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/184757": {
+  "fit": "Matches high-end fintech banking environment",
+  "gap": "Role title implies management/leadership, location ambiguous",
+  "by": "gemini-3.1-flash-lite"
  }
 }
