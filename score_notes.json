@@ -19138,5 +19138,25 @@
   "fit": "Matches infrastructure interest",
   "gap": "Hard blocker: Junior role and insufficient salary",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505928021": {
+  "fit": "Backend Java possible",
+  "gap": "Stack unclear, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505175858": {
+  "fit": "Location match in South Holland",
+  "gap": "Insufficient JD content and scientific domain focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504670255": {
+  "fit": "Right location and stack overlap.",
+  "gap": "Role too junior/misaligned, company profile low.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5f2671e426110bcf": {
+  "fit": "Not suitable for Staff-level profile",
+  "gap": "Junior role, wrong domain, Dutch language",
+  "by": "gemini-3.1-flash-lite"
  }
 }
