@@ -19053,5 +19053,10 @@
   "fit": "none",
   "gap": "Location, senior manager role",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7e70df94c5fdaf08": {
+  "fit": "Excellent location, seniority, and AI focus.",
+  "gap": "Heavy TypeScript/Next.js requirement, visa status unclear.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
