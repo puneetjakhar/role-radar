@@ -19228,5 +19228,80 @@
   "fit": "none",
   "gap": "Dutch fluency required",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0bb64373e13ce47d": {
+  "fit": "AI agents, Azure, Python",
+  "gap": "Medior level, salary low",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=869e7c8e8fa7e424": {
+  "fit": "Azure/platform/IaC experience aligns well",
+  "gap": "Data/Databricks focus, too junior, salary concerns",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=99f48e4e3c81eeb7": {
+  "fit": "Senior level, Dutch employer, Azure stack overlap",
+  "gap": "Role is Data Engineering, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=222936d718a47af0": {
+  "fit": "none",
+  "gap": "QA role, not backend engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504682562": {
+  "fit": "No alignment with candidate's backend/AI expertise",
+  "gap": "Hard blocker: candidate is not a mobile developer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505940110": {
+  "fit": "none",
+  "gap": "Hard blocker: role is mobile/Android development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504681638": {
+  "fit": "none",
+  "gap": "front-end mobile role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1eff7cc4fb5e6272": {
+  "fit": "Strong Java and Azure background.",
+  "gap": "Data architecture/engineering focus outside candidate's expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503596740": {
+  "fit": "Deloitte is an IND sponsor.",
+  "gap": "Role is Junior; candidate is Staff/Senior.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505944076": {
+  "fit": "Backend experience",
+  "gap": "Data platform focus, likely mismatched stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504682576": {
+  "fit": "Matches DevOps/platform experience and Netherlands location.",
+  "gap": "Title is DevOps, candidate is core backend/AI.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505932897": {
+  "fit": "Strong DevOps/Platform alignment, Dutch employer",
+  "gap": "Role shifts towards DevOps, less application coding",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fea4c559b113390a": {
+  "fit": "Java/Spring, Azure, AI experience",
+  "gap": "Primary .NET required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4462800349": {
+  "fit": "Role title aligns with cloud/platform expertise",
+  "gap": "Insufficient job description, potential scam or unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=874fbbc0da6977b2": {
+  "fit": "Azure cloud experience",
+  "gap": "salary below HSM, wrong tech stack",
+  "by": "groq gpt-oss-120b"
  }
 }
