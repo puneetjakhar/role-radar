@@ -19178,5 +19178,55 @@
   "fit": "Matches high-end fintech banking environment",
   "gap": "Role title implies management/leadership, location ambiguous",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505925683": {
+  "fit": "Java senior role",
+  "gap": "Dutch language, likely no visa sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505915721": {
+  "fit": "Matches DevOps and Python skill set.",
+  "gap": "Insufficient role details; lacks Java/Staff seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505922939": {
+  "fit": "Java backend senior role",
+  "gap": "possible Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505933550": {
+  "fit": "Matches platform and SRE seniority profile",
+  "gap": "Insufficient information to confirm visa sponsorship status",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a76f5762626af7f3": {
+  "fit": "No overlap with tech or engineering career.",
+  "gap": "Role is for fashion product design.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505934432": {
+  "fit": "AI/LLM experience, Java background",
+  "gap": "Unclear tech stack, possible Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503593892": {
+  "fit": "none",
+  "gap": "junior level, likely low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504666866": {
+  "fit": "AI focus aligns",
+  "gap": "Unclear stack, sponsor, salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4476191238": {
+  "fit": "Java/Kubernetes backend DevOps",
+  "gap": "unspecified tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=376979899168a956": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
  }
 }
