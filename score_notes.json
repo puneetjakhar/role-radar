@@ -18993,5 +18993,25 @@
   "fit": "Strong match for Azure, AKS, backend experience.",
   "gap": "Role focuses heavily on Python over Java.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505495314": {
+  "fit": "DevOps, Kubernetes, Java background",
+  "gap": "Missing Java focus, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505451973": {
+  "fit": "Netherlands-based engineering role.",
+  "gap": "Insufficient information to evaluate sponsorship or fit.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504025474": {
+  "fit": "Strong platform and security engineering overlap",
+  "gap": "DevOps focus may lack backend development depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=51bd61b7f32bab03": {
+  "fit": "Excellent platform and backend match for Bol",
+  "gap": "Minor Go/Kotlin usage compared to Java",
+  "by": "gemini-3.1-flash-lite"
  }
 }
