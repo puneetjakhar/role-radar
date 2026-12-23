@@ -19038,5 +19038,10 @@
   "fit": "High-level software engineering title",
   "gap": "Remote unsuitable, recruiter posting, likely no sponsorship",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9df16b39fc89af38": {
+  "fit": "Technical background in software engineering",
+  "gap": "Embedded/C++ focus, lacks Dutch fluency requirement",
+  "by": "gemini-3.1-flash-lite"
  }
 }
