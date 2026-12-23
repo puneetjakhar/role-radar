@@ -19098,5 +19098,20 @@
   "fit": "Financial sector domain",
   "gap": "Junior testing role, low salary, Dutch required",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505916226": {
+  "fit": "Backend Java role",
+  "gap": "Sponsor unknown, salary unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503590124": {
+  "fit": "Right location and infrastructure focus",
+  "gap": "Insufficient job description to evaluate sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504638708": {
+  "fit": "None",
+  "gap": "Full stack Javascript, wrong tech stack.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
