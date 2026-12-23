@@ -19388,5 +19388,45 @@
   "fit": "AI focus",
   "gap": "stack/sponsor unclear",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e13012e5624a32eb": {
+  "fit": "none",
+  "gap": "language, C#, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=c0007f67d79448b0": {
+  "fit": "Seniority and English working environment",
+  "gap": "Dutch language, C# stack, embedded domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505966314": {
+  "fit": "Rotterdam location AI focus",
+  "gap": "Junior level role hard blocker",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=5520b53162419ad6": {
+  "fit": "None",
+  "gap": "Junior level, data science role, Dutch required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e0b40bf0695419eb": {
+  "fit": "Strong Azure IaC and Terraform experience",
+  "gap": "Salary below HSM threshold, pure infrastructure focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505961193": {
+  "fit": "Linux, Kubernetes",
+  "gap": "Java/Spring focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494386333": {
+  "fit": "Senior engineer, unknown stack",
+  "gap": "No stack info, possible visa issues",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ce4f35499d969e16": {
+  "fit": "none",
+  "gap": "Junior role and wrong discipline",
+  "by": "gemini-3.5-flash"
  }
 }
