@@ -19058,5 +19058,15 @@
   "fit": "Excellent location, seniority, and AI focus.",
   "gap": "Heavy TypeScript/Next.js requirement, visa status unclear.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505612918": {
+  "fit": "none",
+  "gap": "TypeScript/frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505606926": {
+  "fit": "Right seniority and backend focus",
+  "gap": "Insufficient info for sponsorship and stack",
+  "by": "gemini-3.1-flash-lite"
  }
 }
