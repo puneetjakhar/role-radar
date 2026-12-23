@@ -19368,5 +19368,25 @@
   "fit": "Azure environment in Netherlands",
   "gap": "Data engineering role requiring Databricks and MLOps",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=32412e24c273ff73": {
+  "fit": "none",
+  "gap": "Dutch fluency required, low salary, C# stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7df41d1e9b57e939": {
+  "fit": "None, completely outside candidate's expertise profile.",
+  "gap": "Junior/medior, OutSystems-focused, Dutch-language requirement, low salary.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503585905": {
+  "fit": "Strong platform/SRE overlap and IND sponsor.",
+  "gap": "SRE role focus vs software architecture preference.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504680023": {
+  "fit": "AI focus",
+  "gap": "stack/sponsor unclear",
+  "by": "groq gpt-oss-120b"
  }
 }
