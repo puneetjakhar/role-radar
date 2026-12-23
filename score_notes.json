@@ -19068,5 +19068,35 @@
   "fit": "Right seniority and backend focus",
   "gap": "Insufficient info for sponsorship and stack",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=acf806109fe58d16": {
+  "fit": "none",
+  "gap": "stack mismatch, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9cd27e9a048303e1": {
+  "fit": "High-level technical, AI/data stack interest.",
+  "gap": "Analytics Engineer role, heavy data focus, Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=405381da555aa3e1": {
+  "fit": "High-level architectural responsibilities match.",
+  "gap": "Strict Dutch language/citizenship requirements for Politie.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c0e55f6c02cbe32a": {
+  "fit": "Location match, high-level technical role",
+  "gap": "Mismatch in stack (RPA, PowerBI) vs Java/Backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c97ac928cdc4547e": {
+  "fit": "none",
+  "gap": "PHP stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=71c845f9106b8c4b": {
+  "fit": "Financial sector domain",
+  "gap": "Junior testing role, low salary, Dutch required",
+  "by": "gemini-3.1-flash-lite"
  }
 }
