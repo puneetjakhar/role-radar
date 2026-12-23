@@ -19358,5 +19358,15 @@
   "fit": "Senior engineering role, stable company.",
   "gap": "Industrial machine control stack mismatch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503598719": {
+  "fit": "Strong AI and engineering background",
+  "gap": "Data engineering focus deviates from core backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4436115783": {
+  "fit": "Azure environment in Netherlands",
+  "gap": "Data engineering role requiring Databricks and MLOps",
+  "by": "gemini-3.5-flash"
  }
 }
