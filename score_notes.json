@@ -19013,5 +19013,30 @@
   "fit": "Excellent platform and backend match for Bol",
   "gap": "Minor Go/Kotlin usage compared to Java",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5599304a265be869": {
+  "fit": "Senior backend experience",
+  "gap": "C++/Gecko focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ab86e1c0c56887c6": {
+  "fit": "Strong technical leadership and backend development match",
+  "gap": "Dutch language proficiency likely required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505487048": {
+  "fit": "Matches platform and SRE skill set.",
+  "gap": "Insufficient information to confirm IND sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3796524d9bc2008b": {
+  "fit": "No fit due to hard blockers.",
+  "gap": "Requires Dutch language and security clearance.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504612889": {
+  "fit": "High-level software engineering title",
+  "gap": "Remote unsuitable, recruiter posting, likely no sponsorship",
+  "by": "gemini-3.1-flash-lite"
  }
 }
