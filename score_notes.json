@@ -19508,5 +19508,25 @@
   "fit": "AI and data infrastructure focus",
   "gap": "JD in Dutch, HPC scientific scope mismatch",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=40850fafa2587610": {
+  "fit": "Platform, Java, Azure, Kubernetes",
+  "gap": "Requires fluent Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=3510f0e4f1fe5432": {
+  "fit": "Strong engineering seniority, cloud and AI exposure.",
+  "gap": "Data engineering role; lacks required data stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506102264": {
+  "fit": "Stripe is an IND sponsor",
+  "gap": "Client-facing integration roles lack backend engineering depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2f1aafa3013afdc7": {
+  "fit": "Security background and NL location",
+  "gap": "Requires existing valid working visa",
+  "by": "gemini-3.5-flash"
  }
 }
