@@ -19568,5 +19568,40 @@
   "fit": "Technical stack matches well",
   "gap": "Explicit requirement for fluent Dutch language",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0b268896b93cd5ce": {
+  "fit": "Java backend experience",
+  "gap": "Dutch required, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=676be8b419c1f47d": {
+  "fit": "Matches location, but not stack.",
+  "gap": "NodeJS stack, Dutch language requirement, junior title.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e6f65cfe0a04cefb": {
+  "fit": "Right seniority level and location.",
+  "gap": "Dutch language required; requires C# primary focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f3ad342e14d0cb0a": {
+  "fit": "SRE background aligns with platform experience.",
+  "gap": "Heavy .NET/Windows stack, potential lack of sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c760b4bf7324c103": {
+  "fit": "Java, Spring Boot, microservices",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503843635": {
+  "fit": "Platform engineering role, strong technical stack alignment",
+  "gap": "Unknown visa sponsorship policy and company size",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=288701a6332dcc58": {
+  "fit": "None, role is legacy .NET/Angular development.",
+  "gap": "Requires .NET/Angular; lacks Java/AI, likely no visa.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
