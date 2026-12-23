@@ -19428,5 +19428,40 @@
   "fit": "none",
   "gap": "Junior role and wrong discipline",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505977091": {
+  "fit": "Senior backend, Netherlands",
+  "gap": ".NET focus, limited experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505979059": {
+  "fit": "Senior Backend role at Dutch entity",
+  "gap": "Primary stack is .NET not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503834122": {
+  "fit": "Right location and AI domain interest",
+  "gap": "Data engineering focus, missing company details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503825506": {
+  "fit": "Azure stack and AI agent experience alignment",
+  "gap": "Title implies data engineering focus, not backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ec78188acf2262f": {
+  "fit": "none",
+  "gap": "language and skill mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.bol.com/en/job/software-and-cloud-engineer-kubernetes-technical-shop-foundation/": {
+  "fit": "Strong platform & Kubernetes role at top sponsor",
+  "gap": "Full job details missing from snippet",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504693536": {
+  "fit": "Matches location, likely IND sponsor",
+  "gap": "Role involves implementation/consulting, not pure core engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
