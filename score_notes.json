@@ -19508,5 +19508,30 @@
   "fit": "AI and data infrastructure focus",
   "gap": "JD in Dutch, HPC scientific scope mismatch",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=3510f0e4f1fe5432": {
+  "fit": "Java, cloud, pipelines",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=2f1aafa3013afdc7": {
+  "fit": "Professional, technical engineering background.",
+  "gap": "Hard blocker: Requires existing work visa/residency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=654e61f16461f9fd": {
+  "fit": "Strong engineering background, AI/HPC focus",
+  "gap": "Dutch language preferred, academic research focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506102264": {
+  "fit": "Java backend experience",
+  "gap": "client-facing, likely non-Java stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=40850fafa2587610": {
+  "fit": "Role matches technical profile.",
+  "gap": "Strict Dutch language fluency requirement.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
