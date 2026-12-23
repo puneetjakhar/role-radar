@@ -19463,5 +19463,35 @@
   "fit": "Matches location, likely IND sponsor",
   "gap": "Role involves implementation/consulting, not pure core engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505958282": {
+  "fit": "Python backend experience",
+  "gap": "DevOps focus, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b1a4c5dd1b2f1be6": {
+  "fit": "None",
+  "gap": "Hard blocker: requires existing work rights",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e1a4e79ea09537a7": {
+  "fit": "Strong AI and Azure cloud alignment.",
+  "gap": "Dutch fluency required, consultancy-heavy, Dutch-only JD.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505977157": {
+  "fit": "Role aligns well with AI skillset",
+  "gap": "Insufficient information to verify sponsorship/stack requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505964882": {
+  "fit": "Azure, Kubernetes, platform, senior",
+  "gap": "Java focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=11eb285b17f7e001": {
+  "fit": "Azure, Java, integration, platform expertise",
+  "gap": "Limited Azure integration-specific experience",
+  "by": "groq gpt-oss-120b"
  }
 }
