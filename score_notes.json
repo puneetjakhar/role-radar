@@ -19528,5 +19528,15 @@
   "fit": "Security background and NL location",
   "gap": "Requires existing valid working visa",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=654e61f16461f9fd": {
+  "fit": "Java backend experience",
+  "gap": "HPC focus, Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a40367dffe180d97": {
+  "fit": "Perfect alignment on AI engineering, location, and seniority.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
  }
 }
