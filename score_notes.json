@@ -19043,5 +19043,15 @@
   "fit": "Technical background in software engineering",
   "gap": "Embedded/C++ focus, lacks Dutch fluency requirement",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503550794": {
+  "fit": "AI role matches interest",
+  "gap": "Data science focus, likely not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/143298": {
+  "fit": "none",
+  "gap": "Location, senior manager role",
+  "by": "groq gpt-oss-120b"
  }
 }
