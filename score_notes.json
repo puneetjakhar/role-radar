@@ -19538,5 +19538,35 @@
   "fit": "Perfect alignment on AI engineering, location, and seniority.",
   "gap": "none",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=872790700262eed5": {
+  "fit": "none",
+  "gap": "mobile-focused role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ed03addb829c428": {
+  "fit": "Perfect match: platform role, AI-native SDLC.",
+  "gap": "None",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=cbd81139a3c73b8b": {
+  "fit": "Perfect match for platform/AI engineering seniority",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505966520": {
+  "fit": "none",
+  "gap": "Insufficient information, likely recruitment agency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=11db17291d96adb3": {
+  "fit": "AI/LLM experience limited relevance",
+  "gap": "Requires PhD, data-science focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=16543621c5a8a3b6": {
+  "fit": "Technical stack matches well",
+  "gap": "Explicit requirement for fluent Dutch language",
+  "by": "gemini-3.1-flash-lite"
  }
 }
