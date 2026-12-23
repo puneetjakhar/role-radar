@@ -19113,5 +19113,30 @@
   "fit": "None",
   "gap": "Full stack Javascript, wrong tech stack.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505916348": {
+  "fit": "Backend Java experience",
+  "gap": "Full‑stack/TypeScript focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505915412": {
+  "fit": "Staff-level backend role, Amsterdam-based, suitable tech stack.",
+  "gap": "Requires verifying current IND sponsorship status.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504187474": {
+  "fit": "Large, stable, IND-recognised employer",
+  "gap": "C++ stack mismatch, heavy industry/embedded focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505901908": {
+  "fit": "Senior backend/platform, Java/Kubernetes",
+  "gap": "No stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=004a8b7bfd521cfa": {
+  "fit": "Matches infrastructure interest",
+  "gap": "Hard blocker: Junior role and insufficient salary",
+  "by": "gemini-3.1-flash-lite"
  }
 }
