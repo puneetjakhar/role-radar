@@ -19993,5 +19993,25 @@
   "fit": "AI/ML background",
   "gap": "Manager role, not senior IC",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=8d1e86e8c5b7c0cc": {
+  "fit": "Platform/backend engineering, Java/Kafka experience",
+  "gap": "Security focus, limited Java specifics",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=99d712217c3c3387": {
+  "fit": "Includes AI building work",
+  "gap": "Medior level low salary Dutch JD",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=5f7ce3346651f5de": {
+  "fit": "High salary and proximity to Rotterdam",
+  "gap": "Industrial automation role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c5dd7e5f73c2a5db": {
+  "fit": "Strong platform, SRE, and AI engineering background.",
+  "gap": "Role is data science/applied science heavy.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
