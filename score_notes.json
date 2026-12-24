@@ -19683,5 +19683,40 @@
   "fit": "Goldman Sachs context",
   "gap": "Job located in Bengaluru India",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=e7eb840bf147ea21": {
+  "fit": "Java/Spring backend experience",
+  "gap": "Dutch language requirement, data focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=22987fb10d16c988": {
+  "fit": "Azure platform engineering and AI interest",
+  "gap": "Role focuses on Databricks/Data engineering, not backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504981184": {
+  "fit": "No job description provided",
+  "gap": "Insufficient information to evaluate criteria",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=44a1797f2d0176c1": {
+  "fit": "LLM, Azure, platform experience",
+  "gap": "Limited Python, junior‑focused role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503878713": {
+  "fit": "Deloitte is a known IND sponsor",
+  "gap": "Role is Junior; candidate is Staff level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=20af25768605fcd1": {
+  "fit": "Strong Azure and AI/RAG platform experience.",
+  "gap": "Data architecture focus with Databricks/Spark requirements.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503884422": {
+  "fit": "none",
+  "gap": "junior level",
+  "by": "groq gpt-oss-120b"
  }
 }
