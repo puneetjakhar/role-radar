@@ -20043,5 +20043,10 @@
   "fit": "AI Agent background matches domain",
   "gap": "Dutch language job description and candidate needs sponsorship",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=083a72ff9402184d": {
+  "fit": "Python backend and AI LLM production experience",
+  "gap": "none",
+  "by": "gemini-3.5-flash"
  }
 }
