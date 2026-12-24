@@ -19758,5 +19758,30 @@
   "fit": "Netherlands-based, potential sponsor",
   "gap": "Full stack title, insufficient job description",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506143819": {
+  "fit": "Amsterdam location, potential sponsor",
+  "gap": "no stack details, unclear seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9476cf6935fd4fe2": {
+  "fit": "Strong match for AI/Platform requirements",
+  "gap": "Part-time, academic, involves frontend/mobile development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503675020": {
+  "fit": "Staff-level expertise with cloud systems",
+  "gap": "Primary stack is Java, not .NET",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503888727": {
+  "fit": "Lead role in Netherlands",
+  "gap": "Missing job description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4460362164": {
+  "fit": "Location in Netherlands",
+  "gap": "Mobile Android role, missing required stack",
+  "by": "gemini-3.5-flash"
  }
 }
