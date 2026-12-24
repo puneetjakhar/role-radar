@@ -19913,5 +19913,20 @@
   "fit": "AI platform experience",
   "gap": "ML expertise lacking",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7c3e96bb9e1e67b9": {
+  "fit": "Java background, Azure experience",
+  "gap": "Requires .NET/React, TypeScript expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=51f0223539b37528": {
+  "fit": "No professional fit",
+  "gap": "Overqualified, salary too low, Dutch required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3cdd796b411acf4d": {
+  "fit": "Some Azure DevOps and C# knowledge",
+  "gap": "Dutch language, low-level sysadmin, small agency",
+  "by": "gemini-3.5-flash"
  }
 }
