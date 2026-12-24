@@ -19718,5 +19718,30 @@
   "fit": "none",
   "gap": "junior level",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504979121": {
+  "fit": "Senior backend potential",
+  "gap": "stack unknown, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=348c89bcedf26c65": {
+  "fit": "Strong Azure experience and senior technical level",
+  "gap": "Requires Dutch language and Data Engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503878735": {
+  "fit": "Large sponsor, AI relevance, seniority level",
+  "gap": "Data engineering focus, location constraints, Breda",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=36c8819ec72eb8c1": {
+  "fit": "AI agent engineering focus in Rotterdam",
+  "gap": "Explicit Dutch language requirement and Dutch JD",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=737e1e7335b97118": {
+  "fit": "none",
+  "gap": "low-code focus, Dutch language, salary below HSM minimum",
+  "by": "groq gpt-oss-120b"
  }
 }
