@@ -20053,5 +20053,20 @@
   "fit": "High-tech engineering environment",
   "gap": "Role is mechanical/applications engineering, not software",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506306702": {
+  "fit": "Java backend experience",
+  "gap": "Security focus, unknown tech",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503662941": {
+  "fit": "No job description provided to evaluate.",
+  "gap": "Insufficient information to determine viability.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=44f6346f6130458f": {
+  "fit": "none",
+  "gap": "Support role, PHP/Drupal, Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
  }
 }
