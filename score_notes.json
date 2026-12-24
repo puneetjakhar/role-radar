@@ -20013,5 +20013,35 @@
   "fit": "Strong platform, SRE, and AI engineering background.",
   "gap": "Role is data science/applied science heavy.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506307017": {
+  "fit": "Java/Kafka/Kubernetes",
+  "gap": "Medior level, salary low",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ac345bca723239f5": {
+  "fit": "Works with AI, but functional not technical.",
+  "gap": "Non-engineering, Business Analyst role, below salary.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f3297996f377853c": {
+  "fit": "AI agent overlap",
+  "gap": "Junior level and Dutch language",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=14b9cdfaa7c3c976": {
+  "fit": "AI experience, Java background",
+  "gap": "Dutch language requirement, low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b34816b192168403": {
+  "fit": "None, entirely non-engineering business/process management role.",
+  "gap": "Requires full Dutch fluency and business-process focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5d1dc4850274a84f": {
+  "fit": "AI Agent background matches domain",
+  "gap": "Dutch language job description and candidate needs sponsorship",
+  "by": "gemini-3.5-flash"
  }
 }
