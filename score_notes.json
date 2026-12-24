@@ -19968,5 +19968,30 @@
   "fit": "none",
   "gap": "skill/level mismatch, no visa sponsor",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0bf86049684fc184": {
+  "fit": "Java backend, AI experience",
+  "gap": "Full-stack/Frontend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505203427": {
+  "fit": "none",
+  "gap": "Junior-level role is a hard blocker",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504586176": {
+  "fit": "AI domain alignment",
+  "gap": "Medior level; insufficient experience match",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=628baaddcfbc4f00": {
+  "fit": "Strong IND sponsor, platform-focused role",
+  "gap": "Requires Databricks experience; candidate explicitly lacks this",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504989393": {
+  "fit": "AI/ML background",
+  "gap": "Manager role, not senior IC",
+  "by": "groq gpt-oss-120b"
  }
 }
