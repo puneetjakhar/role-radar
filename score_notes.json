@@ -19658,5 +19658,10 @@
   "fit": "Data engineering background uses Python and SQL.",
   "gap": "Dutch language requirement; focus on data engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=de51d311efe701ef": {
+  "fit": "Known sponsor company in NL",
+  "gap": "Data science role, candidate is software engineer",
+  "by": "gemini-3.5-flash"
  }
 }
