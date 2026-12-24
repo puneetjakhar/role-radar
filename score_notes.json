@@ -20048,5 +20048,10 @@
   "fit": "Python backend and AI LLM production experience",
   "gap": "none",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4473102832": {
+  "fit": "High-tech engineering environment",
+  "gap": "Role is mechanical/applications engineering, not software",
+  "by": "gemini-3.1-flash-lite"
  }
 }
