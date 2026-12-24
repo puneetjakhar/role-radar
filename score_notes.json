@@ -19798,5 +19798,55 @@
   "fit": "AI focus, Java experience",
   "gap": "likely requires Python, Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4e66b04736ffd38e": {
+  "fit": "Company is an IND recognised sponsor.",
+  "gap": "Role is QA/Testing, not Backend Software Engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506159821": {
+  "fit": "Platform work, Java/Kafka, Azure",
+  "gap": "Medior level, likely lower salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504208351": {
+  "fit": "Matches Java backend and seniority level.",
+  "gap": "Recruitment agency, sponsorship status unknown.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504987513": {
+  "fit": "Azure stack and Cloud Engineering alignment",
+  "gap": "Insufficient information to verify sponsorship and technology",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503898852": {
+  "fit": "unknown role, possible backend",
+  "gap": "insufficient stack, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506142879": {
+  "fit": "AI and platform engineering focus match",
+  "gap": "Missing job description context and details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506162666": {
+  "fit": "Location and domain are aligned.",
+  "gap": "Junior role significantly below experience level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503899800": {
+  "fit": "Netherlands location and DevOps keywords",
+  "gap": "Missing job description details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504208390": {
+  "fit": "Platform operations role in the Randstad",
+  "gap": "Missing job description details and unknown sponsorship status",
+  "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/179689": {
+  "fit": "Fintech backend domain background",
+  "gap": "Conflicting location metadata and VP title",
+  "by": "gemini-3.5-flash"
  }
 }
