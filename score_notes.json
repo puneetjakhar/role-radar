@@ -19853,5 +19853,65 @@
   "fit": "none",
   "gap": "PLC engineering role, missing full description",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504212390": {
+  "fit": "AI backend experience",
+  "gap": "Likely Python/ML focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506175486": {
+  "fit": "none",
+  "gap": "Insufficient information provided to assess viability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bcbc9a05bfde07b1": {
+  "fit": "Strong AI and Azure stack experience",
+  "gap": "Dutch language required and low salary band",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6f4981141f95fedb": {
+  "fit": "High impact, international environment",
+  "gap": "Role is Junior level; uses TypeScript/Node/React",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2098e49f3849bb96": {
+  "fit": "Azure/cloud, Python, CI/CD",
+  "gap": "Lacks Databricks, focuses Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506183280": {
+  "fit": "Rotterdam location, senior backend role",
+  "gap": "Primary stack is .NET/C#, missing JD details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=cec7475e0685e41a": {
+  "fit": "Professional, Dutch employer, hybrid work possible.",
+  "gap": "Role is Data Engineering, requires Databricks/dbt skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6a19fe5066f784ac": {
+  "fit": "Matches technical stack and platform domain.",
+  "gap": "Medior-only role; candidate is Staff seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506187151": {
+  "fit": "Azure experience",
+  "gap": ".NET primary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503899980": {
+  "fit": "Role aligns with platform/backend engineering experience",
+  "gap": "Insufficient information provided to assess suitability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b9774561968004dc": {
+  "fit": "AI-focused role, aligns with current expertise.",
+  "gap": "Junior/non-technical role; Dutch language required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504998289": {
+  "fit": "AI platform experience",
+  "gap": "ML expertise lacking",
+  "by": "groq gpt-oss-120b"
  }
 }
