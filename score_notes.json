@@ -19648,5 +19648,10 @@
   "fit": "none",
   "gap": "possible Dutch language requirement",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505958280": {
+  "fit": "Netherlands-based, potential for sponsorship",
+  "gap": "Full stack role deviates from backend focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
