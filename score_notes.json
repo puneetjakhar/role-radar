@@ -19678,5 +19678,10 @@
   "fit": "Staff platform role at a major sponsor",
   "gap": "Heavy Go usage common at Uber",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/192019": {
+  "fit": "Goldman Sachs context",
+  "gap": "Job located in Bengaluru India",
+  "by": "gemini-3.5-flash"
  }
 }
