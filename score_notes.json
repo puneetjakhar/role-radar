@@ -19783,5 +19783,20 @@
   "fit": "Location in Netherlands",
   "gap": "Mobile Android role, missing required stack",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506155872": {
+  "fit": "Senior level, Dutch location, strong backend",
+  "gap": "Full-stack requirement conflicts with backend specialization",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504985572": {
+  "fit": "AI domain interest",
+  "gap": "Sensor hardware focused, missing full job details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4432242825": {
+  "fit": "AI focus, Java experience",
+  "gap": "likely requires Python, Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
