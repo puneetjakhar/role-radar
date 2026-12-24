@@ -19653,5 +19653,10 @@
   "fit": "Netherlands-based, potential for sponsorship",
   "gap": "Full stack role deviates from backend focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=513bd6b5a78163f7": {
+  "fit": "Data engineering background uses Python and SQL.",
+  "gap": "Dutch language requirement; focus on data engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
