@@ -19848,5 +19848,10 @@
   "fit": "Fintech backend domain background",
   "gap": "Conflicting location metadata and VP title",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4501981809": {
+  "fit": "none",
+  "gap": "PLC engineering role, missing full description",
+  "by": "gemini-3.5-flash"
  }
 }
