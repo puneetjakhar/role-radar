@@ -19608,5 +19608,45 @@
   "fit": "No overlap in core skills or domain",
   "gap": "Mechanical/hardware role, not software engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9e291104e5d4ca0f": {
+  "fit": "backend Java expertise",
+  "gap": "Dutch fluency required, data‑engineer focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503860550": {
+  "fit": "None",
+  "gap": "Full-stack role, no job details available",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505957910": {
+  "fit": "None, information is missing.",
+  "gap": "Likely government contractor, ambiguous role description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504948542": {
+  "fit": "Strong match for platform and Java expertise.",
+  "gap": "Minimal information available in description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=603e3b7f59fa02b6": {
+  "fit": "Java backend experience",
+  "gap": "Missing data engineering stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503838981": {
+  "fit": "Strong AI engineering and platform stack alignment",
+  "gap": "Verification of IND sponsor status needed",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503861083": {
+  "fit": "Strong AI domain match, Amsterdam location",
+  "gap": "Role is research-focused, not backend platform engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503530267": {
+  "fit": "none",
+  "gap": "possible Dutch language requirement",
+  "by": "groq gpt-oss-120b"
  }
 }
