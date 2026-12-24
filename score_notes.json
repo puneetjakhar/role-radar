@@ -19603,5 +19603,10 @@
   "fit": "None, role is legacy .NET/Angular development.",
   "gap": "Requires .NET/Angular; lacks Java/AI, likely no visa.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ca7a1b0d933a72ff": {
+  "fit": "No overlap in core skills or domain",
+  "gap": "Mechanical/hardware role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
