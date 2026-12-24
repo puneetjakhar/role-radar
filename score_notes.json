@@ -19928,5 +19928,45 @@
   "fit": "Some Azure DevOps and C# knowledge",
   "gap": "Dutch language, low-level sysadmin, small agency",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504998620": {
+  "fit": "Java backend experience",
+  "gap": "Full stack, TypeScript focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0de91991af19c2b2": {
+  "fit": "Strong Azure/Platform alignment",
+  "gap": "Role is lower level; Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505202317": {
+  "fit": "Platform Engineering role matches core expertise",
+  "gap": "Insufficient data to verify sponsorship and stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bc0e0476583eab01": {
+  "fit": "Java backend experience",
+  "gap": "Missing data engineering tools",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=473f2dd993528f3f": {
+  "fit": "none",
+  "gap": "freelance contract, salesforce stack, written in dutch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506178618": {
+  "fit": "High-level alignment with AI and Java",
+  "gap": "Junior-mid role, potentially lacks sponsorship status",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=53401501201d64fe": {
+  "fit": "Java, cloud, IaC experience",
+  "gap": "Databricks/Spark expertise missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=89741b1821842299": {
+  "fit": "none",
+  "gap": "skill/level mismatch, no visa sponsor",
+  "by": "groq gpt-oss-120b"
  }
 }
