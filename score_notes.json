@@ -19743,5 +19743,20 @@
   "fit": "none",
   "gap": "low-code focus, Dutch language, salary below HSM minimum",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506148693": {
+  "fit": "Java backend expertise",
+  "gap": "TypeScript required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=656ad48719446050": {
+  "fit": "AI infrastructure and agentic workflow focus.",
+  "gap": "Junior-mid role, academic environment, part-time, web/mobile.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506139973": {
+  "fit": "Netherlands-based, potential sponsor",
+  "gap": "Full stack title, insufficient job description",
+  "by": "gemini-3.1-flash-lite"
  }
 }
