@@ -19663,5 +19663,20 @@
   "fit": "Known sponsor company in NL",
   "gap": "Data science role, candidate is software engineer",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506116890": {
+  "fit": "none",
+  "gap": "mobile focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506120757": {
+  "fit": "Matches Staff Platform/CI Engineering expertise perfectly",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506132427": {
+  "fit": "Staff platform role at a major sponsor",
+  "gap": "Heavy Go usage common at Uber",
+  "by": "gemini-3.1-flash-lite"
  }
 }
