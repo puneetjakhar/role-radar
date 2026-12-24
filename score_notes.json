@@ -20043,5 +20043,20 @@
   "fit": "AI Agent background matches domain",
   "gap": "Dutch language job description and candidate needs sponsorship",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503662941": {
+  "fit": "none",
+  "gap": "role misaligned, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=083a72ff9402184d": {
+  "fit": "Strong AI/ML engineering role, tech matches",
+  "gap": "Primary stack is Java, role emphasizes Python",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=13c7ea8f846b5149": {
+  "fit": "none",
+  "gap": "salary low, wrong stack",
+  "by": "groq gpt-oss-120b"
  }
 }
