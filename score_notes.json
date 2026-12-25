@@ -20133,5 +20133,20 @@
   "fit": "Location in Netherlands",
   "gap": "Ruby on Rails primary stack mismatch",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505243811": {
+  "fit": "DevOps focus, not backend",
+  "gap": "Lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504252406": {
+  "fit": "Dutch location",
+  "gap": "Role mismatch, potential lack of sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505928040": {
+  "fit": "Systems and platform engineering domain match",
+  "gap": "Recruiting agency posting with no description details",
+  "by": "gemini-3.5-flash"
  }
 }
