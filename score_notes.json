@@ -20163,5 +20163,25 @@
   "fit": "Top Dutch sponsor, high-throughput C++/Java/Python low-latency environment",
   "gap": "Likely heavy C++ focus over Java",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504112672": {
+  "fit": "backend Java experience",
+  "gap": "embedded focus, principal level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505947740": {
+  "fit": "Strong Kubernetes platform experience",
+  "gap": "Recruitment agency post with missing details and sponsorship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4462461964": {
+  "fit": "none",
+  "gap": "wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504117444": {
+  "fit": "None",
+  "gap": "Embedded focus, insufficient experience",
+  "by": "groq gpt-oss-120b"
  }
 }
