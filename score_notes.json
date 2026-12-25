@@ -20183,5 +20183,15 @@
   "fit": "None",
   "gap": "Embedded focus, insufficient experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505232978": {
+  "fit": "Architectural experience, senior level",
+  "gap": "Insufficient information, likely not dev-focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504249533": {
+  "fit": "DevOps/Data, some cloud",
+  "gap": "Missing data engineering stack",
+  "by": "groq gpt-oss-120b"
  }
 }
