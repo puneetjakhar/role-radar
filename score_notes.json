@@ -20193,5 +20193,10 @@
   "fit": "DevOps/Data, some cloud",
   "gap": "Missing data engineering stack",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=011210d0be22a1a4": {
+  "fit": "High-level software engineering environment.",
+  "gap": "PLC/embedded focus, not backend/AI engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
