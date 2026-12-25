@@ -20078,5 +20078,25 @@
   "fit": "DevOps Kubernetes and security role",
   "gap": "Dutch language required and no visa sponsorship",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504248640": {
+  "fit": "Java/Spring experience",
+  "gap": "Junior level, likely low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504253338": {
+  "fit": "Strong engineering background, AI project experience",
+  "gap": "Data engineering focus, potential consultancy travel requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496638468": {
+  "fit": "Consultancy often sponsors HSM visas for seniors",
+  "gap": "Vague description, potential for non-technical projects",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504253326": {
+  "fit": "Recognized IND sponsor, Amsterdam location",
+  "gap": "Role is junior; candidate is Staff level",
+  "by": "gemini-3.1-flash-lite"
  }
 }
