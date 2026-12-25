@@ -20148,5 +20148,20 @@
   "fit": "Systems and platform engineering domain match",
   "gap": "Recruiting agency posting with no description details",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505914624": {
+  "fit": "unknown role",
+  "gap": "insufficient details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505204415": {
+  "fit": "Strong match for AI/Backend seniority",
+  "gap": "Unknown if IND sponsor, missing description details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4441033904": {
+  "fit": "Top Dutch sponsor, high-throughput C++/Java/Python low-latency environment",
+  "gap": "Likely heavy C++ focus over Java",
+  "by": "gemini-3.5-flash"
  }
 }
