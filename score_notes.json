@@ -20108,5 +20108,10 @@
   "fit": "Likely tech stack alignment for platform role",
   "gap": "Missing job description and sponsorship confirmation",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505907074": {
+  "fit": "Strong Java background, IND-recognized sponsor",
+  "gap": "SDE title might be below Staff level",
+  "by": "gemini-3.1-flash-lite"
  }
 }
