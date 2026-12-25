@@ -20098,5 +20098,15 @@
   "fit": "Recognized IND sponsor, Amsterdam location",
   "gap": "Role is junior; candidate is Staff level",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ced45bfd41fd683b": {
+  "fit": "Lead platform role, strong AWS background, IND sponsor",
+  "gap": "Snippet contains Dutch application instructions",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492612577": {
+  "fit": "Likely tech stack alignment for platform role",
+  "gap": "Missing job description and sponsorship confirmation",
+  "by": "gemini-3.1-flash-lite"
  }
 }
