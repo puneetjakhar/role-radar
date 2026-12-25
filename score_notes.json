@@ -20073,5 +20073,10 @@
   "fit": "High seniority matches, infrastructure expertise.",
   "gap": "Government role likely requires Dutch language fluency.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f2c4b2817771070c": {
+  "fit": "DevOps Kubernetes and security role",
+  "gap": "Dutch language required and no visa sponsorship",
+  "by": "gemini-3.5-flash"
  }
 }
