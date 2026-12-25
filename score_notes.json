@@ -20068,5 +20068,10 @@
   "fit": "none",
   "gap": "Support role, PHP/Drupal, Dutch language requirement",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506320466": {
+  "fit": "High seniority matches, infrastructure expertise.",
+  "gap": "Government role likely requires Dutch language fluency.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
