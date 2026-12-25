@@ -20113,5 +20113,15 @@
   "fit": "Strong Java background, IND-recognized sponsor",
   "gap": "SDE title might be below Staff level",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4477309795": {
+  "fit": "Strong AI/LLM experience and senior level",
+  "gap": "Databricks is an explicit 'NOT experienced' skill",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506340582": {
+  "fit": "Location matches Rotterdam",
+  "gap": "Missing job description context",
+  "by": "gemini-3.5-flash"
  }
 }
