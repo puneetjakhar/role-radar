@@ -1218,6 +1218,34 @@
     "last_seen": "2026-12-26"
   },
   {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "The Core-Bengaluru-Vice President-Software Engineering\nBengaluru\u00b7India\n\u00b7Vice President",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/179689",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-07-28",
+    "last_seen": "2026-12-26"
+  },
+  {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "The Core Engineering-L2-Hyderabad-Associate-Software Engineering\nHyderabad\u00b7India\n\u00b7Associate",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/188637",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright).",
+    "first_seen": "2026-11-13",
+    "last_seen": "2026-12-26"
+  },
+  {
     "company": "N.V. Eneco",
     "job_title": "Senior OT Network Engineer\nEneco - Rotterdam\n40 uur\nSoftware Engineering\nBekijk vacature",
     "location": "Netherlands",
@@ -1762,36 +1790,6 @@
     "notes": "Via DOM link heuristic (Playwright).",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-26"
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "The Core-Bengaluru-Vice President-Software Engineering\nBengaluru\u00b7India\n\u00b7Vice President",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/179689",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-07-28",
-    "last_seen": "2026-12-26",
-    "stale": true
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "The Core Engineering-L2-Hyderabad-Associate-Software Engineering\nHyderabad\u00b7India\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/188637",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright).",
-    "first_seen": "2026-11-13",
-    "last_seen": "2026-12-26",
-    "stale": true
   },
   {
     "company": "TomTom International B.V.",
