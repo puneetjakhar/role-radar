@@ -20243,5 +20243,15 @@
   "fit": "none",
   "gap": "Dutch language and non-engineering data governance role",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504294192": {
+  "fit": "Large, IND-registered employer in Netherlands",
+  "gap": "Role is Junior level; candidate is Staff",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505440229": {
+  "fit": "Infrastructure engineer role in the Netherlands",
+  "gap": "Dutch government job requiring fluent Dutch",
+  "by": "gemini-3.5-flash"
  }
 }
