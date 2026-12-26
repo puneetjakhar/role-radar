@@ -20213,5 +20213,15 @@
   "fit": "none",
   "gap": "Role is business development, not engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4abf126e92b236c0": {
+  "fit": "Role is entirely non-relevant to candidate.",
+  "gap": "Mechatronics role, not software engineering; low salary.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4434478915": {
+  "fit": "High-level individual contributor role, strong company.",
+  "gap": "Role is security/consulting, not backend/AI engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
