@@ -20233,5 +20233,10 @@
   "fit": "none",
   "gap": "Junior level role",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504292319": {
+  "fit": "AI and engineering background in NL",
+  "gap": "Missing job description details and location mismatch",
+  "by": "gemini-3.5-flash"
  }
 }
