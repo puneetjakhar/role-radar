@@ -20198,5 +20198,15 @@
   "fit": "High-level software engineering environment.",
   "gap": "PLC/embedded focus, not backend/AI engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504381697": {
+  "fit": "Matches Rotterdam location and DevOps skills.",
+  "gap": "Requires Dutch citizenship, security clearance, not HSM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503507150": {
+  "fit": "none",
+  "gap": "D365 developer role mismatch and recruiter listing",
+  "by": "gemini-3.5-flash"
  }
 }
