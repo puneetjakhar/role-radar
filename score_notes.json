@@ -20298,5 +20298,10 @@
   "fit": "No job description provided to evaluate.",
   "gap": "Insufficient information to determine viability.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=13c7ea8f846b5149": {
+  "fit": "Company is based in Rotterdam.",
+  "gap": "Junior/medior marketing role, salary below minimum.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
