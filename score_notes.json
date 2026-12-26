@@ -20253,5 +20253,15 @@
   "fit": "Infrastructure engineer role in the Netherlands",
   "gap": "Dutch government job requiring fluent Dutch",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504293277": {
+  "fit": "High-level platform/DevOps and engineering seniority matches",
+  "gap": "Data engineering focus, outside candidate core expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503856272": {
+  "fit": "AI domain at top AI company",
+  "gap": "Applied Scientist role requires ML research model training",
+  "by": "gemini-3.5-flash"
  }
 }
