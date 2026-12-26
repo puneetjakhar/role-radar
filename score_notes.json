@@ -20208,5 +20208,10 @@
   "fit": "none",
   "gap": "D365 developer role mismatch and recruiter listing",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=8c6fb54a13dc004d": {
+  "fit": "none",
+  "gap": "Role is business development, not engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
