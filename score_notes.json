@@ -20223,5 +20223,10 @@
   "fit": "High-level individual contributor role, strong company.",
   "gap": "Role is security/consulting, not backend/AI engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505281223": {
+  "fit": "Java background matching data platform company",
+  "gap": "No detailed job description provided",
+  "by": "gemini-3.5-flash"
  }
 }
