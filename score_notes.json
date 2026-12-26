@@ -20263,5 +20263,40 @@
   "fit": "AI domain at top AI company",
   "gap": "Applied Scientist role requires ML research model training",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503690880": {
+  "fit": "AI LLM focus, Python",
+  "gap": "Java focus, unknown sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503886078": {
+  "fit": "Company is a known IND sponsor",
+  "gap": "Role is Data Scientist, not Software Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4468399993": {
+  "fit": "Strong platform and Azure skillset.",
+  "gap": "Targeting medior role; candidate is Staff level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504820736": {
+  "fit": "Location aligns with candidate's residence",
+  "gap": "Role is support/solutions, not engineering architecture",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487775938": {
+  "fit": "AI/LLM interest, Rotterdam location",
+  "gap": "Unclear tech stack, possible sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498221627": {
+  "fit": "None",
+  "gap": "Sales engineering is not a software engineering role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506184254": {
+  "fit": "No job description provided to evaluate.",
+  "gap": "Insufficient information to determine viability.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
