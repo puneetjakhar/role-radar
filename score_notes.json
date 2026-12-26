@@ -20238,5 +20238,10 @@
   "fit": "AI and engineering background in NL",
   "gap": "Missing job description details and location mismatch",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=18f1fdf7827bab04": {
+  "fit": "none",
+  "gap": "Dutch language and non-engineering data governance role",
+  "by": "gemini-3.5-flash"
  }
 }
