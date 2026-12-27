@@ -20308,5 +20308,10 @@
   "fit": "Netherlands-based role",
   "gap": "Full stack, likely front-end heavy, mid-level title",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.brunel.net/en/jobs/commissioning-mechanical-and-piping-lead-cr-291578": {
+  "fit": "none",
+  "gap": "Mechanical piping role not software engineering",
+  "by": "gemini-3.5-flash"
  }
 }
