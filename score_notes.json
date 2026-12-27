@@ -20348,5 +20348,15 @@
   "fit": "Rotterdam location matches candidate preferences.",
   "gap": "Insufficient information to confirm role or sponsorship.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504717733": {
+  "fit": "Consultancy role with potential sponsorship eligibility",
+  "gap": "Data engineering focus deviates from software expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504665900": {
+  "fit": "architectural experience",
+  "gap": "wrong tech focus",
+  "by": "groq gpt-oss-120b"
  }
 }
