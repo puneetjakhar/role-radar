@@ -20368,5 +20368,20 @@
   "fit": "Netherlands-based role",
   "gap": "Junior/medior title, unclear visa sponsorship",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505912971": {
+  "fit": "Azure DevOps matches",
+  "gap": "Salary below HSM minimum",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505528294": {
+  "fit": "Right seniority level and cloud platform focus",
+  "gap": "Insufficient information regarding visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505208495": {
+  "fit": "Matches seniority and platform engineering focus.",
+  "gap": "Requires Databricks expertise, candidate lacks it.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
