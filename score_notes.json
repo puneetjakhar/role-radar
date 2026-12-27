@@ -20358,5 +20358,15 @@
   "fit": "architectural experience",
   "gap": "wrong tech focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505533011": {
+  "fit": "Senior backend platform role",
+  "gap": "Insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505534009": {
+  "fit": "Netherlands-based role",
+  "gap": "Junior/medior title, unclear visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
  }
 }
