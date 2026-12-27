@@ -20343,5 +20343,10 @@
   "fit": "No job description provided",
   "gap": "Insufficient information to evaluate suitability",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506650035": {
+  "fit": "Rotterdam location matches candidate preferences.",
+  "gap": "Insufficient information to confirm role or sponsorship.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
