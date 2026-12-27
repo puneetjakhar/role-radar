@@ -20393,5 +20393,10 @@
   "fit": "Strong AI background and Dutch location",
   "gap": "Consulting role, potential people management focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4447003637": {
+  "fit": "Software engineer role in Netherlands",
+  "gap": "Missing job description context, Dutch agency focus",
+  "by": "gemini-3.5-flash"
  }
 }
