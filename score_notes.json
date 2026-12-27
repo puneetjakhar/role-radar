@@ -20333,5 +20333,15 @@
   "fit": "Matches location and sponsorship potential",
   "gap": "Role is junior, below candidate seniority",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7821e18f33b47acc": {
+  "fit": "High-impact AI agent engineering, aligns with experience.",
+  "gap": "Unclear IND sponsor status, compensation range wide.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505517348": {
+  "fit": "No job description provided",
+  "gap": "Insufficient information to evaluate suitability",
+  "by": "gemini-3.1-flash-lite"
  }
 }
