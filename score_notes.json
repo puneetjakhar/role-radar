@@ -20398,5 +20398,10 @@
   "fit": "Software engineer role in Netherlands",
   "gap": "Missing job description context, Dutch agency focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=65e8b698f7d62eba": {
+  "fit": "none",
+  "gap": "PLC hardware automation role in Dutch",
+  "by": "gemini-3.5-flash"
  }
 }
