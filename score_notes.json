@@ -20313,5 +20313,10 @@
   "fit": "none",
   "gap": "Mechanical piping role not software engineering",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504716890": {
+  "fit": "Large sponsor, AI/Backend scope matches senior level",
+  "gap": "Consulting focus, potential heavy data engineering/science",
+  "by": "gemini-3.1-flash-lite"
  }
 }
