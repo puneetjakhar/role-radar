@@ -20303,5 +20303,10 @@
   "fit": "Company is based in Rotterdam.",
   "gap": "Junior/medior marketing role, salary below minimum.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505297480": {
+  "fit": "Netherlands-based role",
+  "gap": "Full stack, likely front-end heavy, mid-level title",
+  "by": "gemini-3.1-flash-lite"
  }
 }
