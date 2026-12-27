@@ -20383,5 +20383,10 @@
   "fit": "Matches seniority and platform engineering focus.",
   "gap": "Requires Databricks expertise, candidate lacks it.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506659013": {
+  "fit": "Senior Java/Backend role, Dutch location",
+  "gap": "Insufficient role details to confirm stack",
+  "by": "gemini-3.1-flash-lite"
  }
 }
