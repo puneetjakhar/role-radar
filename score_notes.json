@@ -20318,5 +20318,20 @@
   "fit": "Large sponsor, AI/Backend scope matches senior level",
   "gap": "Consulting focus, potential heavy data engineering/science",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504716879": {
+  "fit": "Java backend experience",
+  "gap": "Junior level, senior role expected",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503690545": {
+  "fit": "Java expertise matches role title",
+  "gap": "Junior/medior focus, location mismatch, recruitment agency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504718793": {
+  "fit": "Matches location and sponsorship potential",
+  "gap": "Role is junior, below candidate seniority",
+  "by": "gemini-3.1-flash-lite"
  }
 }
