@@ -20968,5 +20968,30 @@
   "fit": "Role aligns with platform engineering background",
   "gap": "Insufficient information to verify sponsorship or tech",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506874014": {
+  "fit": "Python backend experience",
+  "gap": "Data engineer focus, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505622322": {
+  "fit": "Java expertise matches",
+  "gap": "Role is Medior, below candidate seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503199053": {
+  "fit": "Amsterdam location is suitable.",
+  "gap": "Insufficient job description provided to evaluate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505026628": {
+  "fit": "AI software engineering role title",
+  "gap": "No job description content provided",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506861673": {
+  "fit": "Matches backend Python role and location.",
+  "gap": "Data engineering role; not backend/platform architecture.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
