@@ -20688,5 +20688,35 @@
   "fit": "AI background, senior level",
   "gap": "Java focus, unclear sponsor",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489490871": {
+  "fit": "Senior engineering role",
+  "gap": "Unclear tech stack, possible sponsor uncertainty",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bdc0d7e9827404c8": {
+  "fit": "Role is based in the Netherlands.",
+  "gap": "Junior salary, wrong stack, not Senior/Staff.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505593351": {
+  "fit": "Adyen sponsors, strong Java unified platform match",
+  "gap": "none",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4419408919": {
+  "fit": "Fintech backend Java role",
+  "gap": "details missing, salary unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505402680": {
+  "fit": "Netherlands-based software developer role",
+  "gap": "Missing job description details and unknown visa sponsorship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506811605": {
+  "fit": "none",
+  "gap": "hardware focus, leadership role",
+  "by": "groq gpt-oss-120b"
  }
 }
