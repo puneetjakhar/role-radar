@@ -20653,5 +20653,40 @@
   "fit": "Java backend tooling",
   "gap": "Salary below HSM, Dutch language",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506818456": {
+  "fit": "lead/architect role, not Java backend",
+  "gap": "hardware focus, missing Java stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=cbbe637853ef8c1f": {
+  "fit": "Significant mismatch in seniority and role scope.",
+  "gap": "Below HSM salary, Dutch required, wrong seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503199840": {
+  "fit": "Local Rotterdam role, senior title alignment",
+  "gap": "Insufficient job description to verify stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506698807": {
+  "fit": "none",
+  "gap": "Hard blocker: Kotlin language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=06d1ba5e0c08df10": {
+  "fit": "Location Rotterdam Azure platform",
+  "gap": "Freelance contract no visa sponsorship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4463941922": {
+  "fit": "Includes SRE and Kubernetes platform concepts",
+  "gap": "Heavily focused on specialized GPU networking infrastructure",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4489452806": {
+  "fit": "AI background, senior level",
+  "gap": "Java focus, unclear sponsor",
+  "by": "groq gpt-oss-120b"
  }
 }
