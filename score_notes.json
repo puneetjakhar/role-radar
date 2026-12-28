@@ -20463,5 +20463,15 @@
   "fit": "Right role level and location",
   "gap": "Insufficient job description to assess viability",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504790112": {
+  "fit": "Cloud/Infrastructure focus aligns with platform experience",
+  "gap": "Missing job details, possible junior/consultancy focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3d3e4a8306ac21de": {
+  "fit": "none",
+  "gap": "Hardware engineering role, not software engineering",
+  "by": "gemini-3.5-flash"
  }
 }
