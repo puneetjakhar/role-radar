@@ -20423,5 +20423,25 @@
   "fit": "Dutch location and devops focus",
   "gap": "Government role requires Dutch and no visa sponsorship",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504759442": {
+  "fit": "none",
+  "gap": "junior level, likely low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504749837": {
+  "fit": "Strong DevOps, Kubernetes, and Cloud background",
+  "gap": "Data engineering role; location mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505542807": {
+  "fit": "AI domain interest",
+  "gap": "Data science computational scientist role mismatch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504748873": {
+  "fit": "none",
+  "gap": "Junior level role blocker",
+  "by": "gemini-3.5-flash"
  }
 }
