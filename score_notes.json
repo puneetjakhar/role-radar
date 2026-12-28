@@ -20413,5 +20413,15 @@
   "fit": "Location match",
   "gap": "PHP stack and senior level mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505537663": {
+  "fit": "Netherlands location",
+  "gap": "Fullstack role, not Java backend focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506170225": {
+  "fit": "Dutch location and devops focus",
+  "gap": "Government role requires Dutch and no visa sponsorship",
+  "by": "gemini-3.5-flash"
  }
 }
