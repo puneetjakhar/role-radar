@@ -20443,5 +20443,10 @@
   "fit": "none",
   "gap": "Junior level role blocker",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504759444": {
+  "fit": "AI and engineering background",
+  "gap": "Insufficient JD details and data engineering focus",
+  "by": "gemini-3.5-flash"
  }
 }
