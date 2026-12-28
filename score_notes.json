@@ -20788,5 +20788,40 @@
   "fit": "Senior backend/platform role",
   "gap": "Insufficient stack details",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505427071": {
+  "fit": "none",
+  "gap": "front‑end SPA, TypeScript focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f176f4493c35fabd": {
+  "fit": "None, completely wrong role level",
+  "gap": "Support role, requires Dutch, MBO4 level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484431591": {
+  "fit": "Matches AI skills and senior level expectations",
+  "gap": "Solution Architect is pre-sales/consulting, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505588187": {
+  "fit": "none",
+  "gap": "Data science role is a hard blocker",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495706767": {
+  "fit": "AI research interest",
+  "gap": "lacks Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505146320": {
+  "fit": "High-level technical domain overlap",
+  "gap": "Sales role, not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489092037": {
+  "fit": "Staff level AI role, Rotterdam based.",
+  "gap": "Principal title is a stretch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
