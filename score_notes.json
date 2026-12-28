@@ -20888,5 +20888,20 @@
   "fit": "Location matches, relevant infrastructure and security skills.",
   "gap": "Role focus is operations/security, not engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506831428": {
+  "fit": "none",
+  "gap": "data science focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505598753": {
+  "fit": "Large, reputable Dutch sponsor company.",
+  "gap": "Freelance position, medior level, not HSM eligible.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/139331": {
+  "fit": "Strong Java/Fintech profile, IND sponsor, Amsterdam",
+  "gap": "VP role implies management focus, not IC",
+  "by": "gemini-3.1-flash-lite"
  }
 }
