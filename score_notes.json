@@ -20473,5 +20473,15 @@
   "fit": "none",
   "gap": "Hardware engineering role, not software engineering",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505558708": {
+  "fit": "none",
+  "gap": "front-end mobile role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/186504": {
+  "fit": "Goldman Sachs is a known IND sponsor",
+  "gap": "Junior level ('Associate') in Bengaluru, not NL",
+  "by": "gemini-3.1-flash-lite"
  }
 }
