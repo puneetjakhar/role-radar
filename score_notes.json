@@ -20448,5 +20448,20 @@
   "fit": "AI and engineering background",
   "gap": "Insufficient JD details and data engineering focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=beb67d0f50284c4f": {
+  "fit": "High technical seniority level.",
+  "gap": "Role requires embedded/C++/Rust, candidate is backend/AI.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485714958": {
+  "fit": "Senior backend Java role",
+  "gap": "Sponsor unknown, salary unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4461995397": {
+  "fit": "Right role level and location",
+  "gap": "Insufficient job description to assess viability",
+  "by": "gemini-3.1-flash-lite"
  }
 }
