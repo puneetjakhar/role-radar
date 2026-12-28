@@ -20883,5 +20883,10 @@
   "fit": "Senior backend Java experience",
   "gap": "Quant focus, different tech",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503838466": {
+  "fit": "Location matches, relevant infrastructure and security skills.",
+  "gap": "Role focus is operations/security, not engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
