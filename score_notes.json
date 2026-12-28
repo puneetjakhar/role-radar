@@ -20403,5 +20403,10 @@
   "fit": "none",
   "gap": "PLC hardware automation role in Dutch",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=17cc90cbc391b095": {
+  "fit": "Java Spring Boot backend experience",
+  "gap": "Requires TypeScript and Angular frontend skills",
+  "by": "gemini-3.5-flash"
  }
 }
