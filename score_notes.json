@@ -20603,5 +20603,55 @@
   "fit": "Location matches, AI focus relevant",
   "gap": "Insufficient job description, likely data science focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=214f76621068df25": {
+  "fit": "Platform, Terraform, GitOps, Linux",
+  "gap": "Potential Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506811085": {
+  "fit": "None",
+  "gap": "Role is mobile development, candidate is backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dbc5ecd5eda5824f": {
+  "fit": "Java/Kubernetes experience",
+  "gap": "No Vault experience, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=261479ce567ccb57": {
+  "fit": "Java backend experience",
+  "gap": "Python/Databricks focus, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.vinted.com/jobs/5089430101?gh_jid=5089430101": {
+  "fit": "Matches LLM/AI tooling and system architecture.",
+  "gap": "Primary focus is UI/Frontend, not backend.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506800758": {
+  "fit": "Azure experience",
+  "gap": "Java focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506801494": {
+  "fit": "partner-facing role",
+  "gap": "not backend engineering",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5adfdaeb10ca4388": {
+  "fit": "Azure,Kubernetes,Terraform,Java/Spring expertise",
+  "gap": "Unclear IND sponsorship status",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486164747": {
+  "fit": "none",
+  "gap": "insufficient job details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=24f12f7ac9ed1106": {
+  "fit": "Java backend tooling",
+  "gap": "Salary below HSM, Dutch language",
+  "by": "groq gpt-oss-120b"
  }
 }
