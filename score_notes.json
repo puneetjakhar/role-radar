@@ -20938,5 +20938,20 @@
   "fit": "Strong Kafka/K8s/Platform experience matches role requirements",
   "gap": "Heavy operational focus, potentially less development-heavy",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506844740": {
+  "fit": "Java/Spring backend expertise",
+  "gap": "AWS focus, architect leadership",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505493949": {
+  "fit": "Large corporate environment, potential sponsor",
+  "gap": "People management focus, architect role, mismatched seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505812553": {
+  "fit": "none",
+  "gap": "Hard blocker: Role is mobile/Android development.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
