@@ -20718,5 +20718,75 @@
   "fit": "none",
   "gap": "hardware focus, leadership role",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506806508": {
+  "fit": "Java backend experience",
+  "gap": "Angular frontend requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505587522": {
+  "fit": "Adyen is a target IND sponsor company",
+  "gap": "Role is internal HR tech, not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504999767": {
+  "fit": "Matches location and seniority level.",
+  "gap": "Wrong tech stack; low-code platform focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501946690": {
+  "fit": "unclear role, likely mismatched",
+  "gap": "insufficient details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504070415": {
+  "fit": "None",
+  "gap": "SAP ABAP role lacks candidate's Java stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506811619": {
+  "fit": "Fintech company in target location",
+  "gap": "Data Engineer role is outside primary backend targets",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=ba67271c2f4339e0": {
+  "fit": "Government role with security focus",
+  "gap": "Requires C2 Dutch and not an engineering role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505596275": {
+  "fit": "Backend platform focus",
+  "gap": "No details, unclear stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1606a7930493bac2": {
+  "fit": "None, wrong technology stack.",
+  "gap": "Drupal/PHP role unsuitable for Java specialist.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4435551178": {
+  "fit": "none",
+  "gap": "seniority, stack mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506805808": {
+  "fit": "High-tier Dutch employer, potential sponsorship",
+  "gap": "Insufficient data, role focus unclear",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f0205eb2d94921f9": {
+  "fit": "Role is a significant seniority downgrade.",
+  "gap": "SysAdmin/MSP role, not software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506818746": {
+  "fit": "Role matches general tech stack",
+  "gap": "Insufficient information provided in job description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506824327": {
+  "fit": "Senior backend/platform role",
+  "gap": "Insufficient stack details",
+  "by": "groq gpt-oss-120b"
  }
 }
