@@ -20528,5 +20528,30 @@
   "fit": "Platform engineering matches candidate experience",
   "gap": "Lack of JD makes assessment speculative",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506806207": {
+  "fit": "Java backend role",
+  "gap": "possible Dutch requirement, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504819061": {
+  "fit": "none",
+  "gap": "Hard blocker: PHP role, no visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ce3a0722212d1923": {
+  "fit": "Matches location and seniority level.",
+  "gap": "This is an OT/Industrial engineering role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506689895": {
+  "fit": "Java developer role",
+  "gap": "Dutch government requires Dutch language and citizenship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506808064": {
+  "fit": "Platform engineering domain match",
+  "gap": "Dutch government role likely requires Dutch/citizenship",
+  "by": "gemini-3.5-flash"
  }
 }
