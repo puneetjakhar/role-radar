@@ -20483,5 +20483,50 @@
   "fit": "Goldman Sachs is a known IND sponsor",
   "gap": "Junior level ('Associate') in Bengaluru, not NL",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505578131": {
+  "fit": "none",
+  "gap": "insufficient details, unknown sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=18561643df39eec7": {
+  "fit": "Technical role in a Dutch company.",
+  "gap": "PLC, embedded, and hardware focus mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479850440": {
+  "fit": "Strong company, sponsor, platform engineering role",
+  "gap": "Role focused on M365 admin, not development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506802000": {
+  "fit": "Strong AI/LLM background and seniority match",
+  "gap": "Likely lacks IND sponsorship capability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505571317": {
+  "fit": "Java backend experience",
+  "gap": "ML model training required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=005565d7a2b3dc0f": {
+  "fit": "Azure Terraform Docker Kubernetes matching stack",
+  "gap": "Dutch JD salary below HSM minimum medior",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=dbc419fd0f3377fa": {
+  "fit": "Backend Java expertise missing",
+  "gap": "Low salary, data‑engineer focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7342887": {
+  "fit": "Perfect match for Java, fintech, and scale.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4473026675": {
+  "fit": "Platform engineering matches candidate experience",
+  "gap": "Lack of JD makes assessment speculative",
+  "by": "gemini-3.1-flash-lite"
  }
 }
