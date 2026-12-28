@@ -20953,5 +20953,20 @@
   "fit": "none",
   "gap": "Hard blocker: Role is mobile/Android development.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506863584": {
+  "fit": "insufficient information",
+  "gap": "missing role details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=9991b4de7922c6e4": {
+  "fit": "Role is data engineering, not backend/platform.",
+  "gap": "Requires Databricks/Data Engineering expertise, not backend development.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506863622": {
+  "fit": "Role aligns with platform engineering background",
+  "gap": "Insufficient information to verify sponsorship or tech",
+  "by": "gemini-3.1-flash-lite"
  }
 }
