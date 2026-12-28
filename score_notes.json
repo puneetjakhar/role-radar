@@ -20903,5 +20903,40 @@
   "fit": "Strong Java/Fintech profile, IND sponsor, Amsterdam",
   "gap": "VP role implies management focus, not IC",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=112c003c043a34bc": {
+  "fit": "Python backend, FastAPI, cloud, microservices",
+  "gap": "Java focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505415155": {
+  "fit": "Netherlands-based employer",
+  "gap": "Junior-mid role, wrong tech stack, location mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f31006fdeeeb6bf7": {
+  "fit": "Strong Azure, IaC, and architecture background",
+  "gap": "Required Databricks/Spark experience is missing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fb99a5a59149a4dc": {
+  "fit": "Strong match on Azure, platform, and DevOps",
+  "gap": "Data/Analytics focus risks role alignment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=deec1cc6b323955a": {
+  "fit": "Observability, security, Java background",
+  "gap": "Lacks Elastic/Kibana experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4447014099": {
+  "fit": "Strong Azure, Java, and platform expertise",
+  "gap": "Architect role often requires broad legacy exposure",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fb695edd40db76ac": {
+  "fit": "Strong Kafka/K8s/Platform experience matches role requirements",
+  "gap": "Heavy operational focus, potentially less development-heavy",
+  "by": "gemini-3.1-flash-lite"
  }
 }
