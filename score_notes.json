@@ -20408,5 +20408,10 @@
   "fit": "Java Spring Boot backend experience",
   "gap": "Requires TypeScript and Angular frontend skills",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505445645": {
+  "fit": "Location match",
+  "gap": "PHP stack and senior level mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
