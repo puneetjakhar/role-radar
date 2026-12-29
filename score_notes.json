@@ -21113,5 +21113,15 @@
   "fit": "Netherlands-based backend engineering role",
   "gap": "Insufficient information about sponsorship and technology stack",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505816821": {
+  "fit": "Matches location only.",
+  "gap": "Wrong role, mismatched tech stack, poor description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4423688639": {
+  "fit": "Senior backend Java experience",
+  "gap": "No sponsor info, vague description",
+  "by": "groq gpt-oss-120b"
  }
 }
