@@ -21028,5 +21028,15 @@
   "fit": "Netherlands-based, potential for sponsorship",
   "gap": "Full stack title, insufficient job description provided",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f2f49e4ca3346ca4": {
+  "fit": "AI integration, Java backend",
+  "gap": "lacks computer vision expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504945331": {
+  "fit": "AI domain matches, location is ideal",
+  "gap": "Title implies web/frontend, lacks technical depth",
+  "by": "gemini-3.1-flash-lite"
  }
 }
