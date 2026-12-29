@@ -21413,5 +21413,50 @@
   "fit": "High-tier sponsor, relevant AI/Platform scope",
   "gap": "Heavy data engineering/ETL focus vs backend",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507053528": {
+  "fit": "none",
+  "gap": "Elixir stack, no Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=34f37e4fd76a5911": {
+  "fit": "Strong match on Azure, AI, and architecture",
+  "gap": "Dutch language required and salary at minimum",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503873146": {
+  "fit": "Role is technically a development position",
+  "gap": "Insufficient information, potential junior/medior role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=44ad67b5d32a3916": {
+  "fit": "backend experience",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=55e15a01caa5a484": {
+  "fit": "none",
+  "gap": "Junior traineeship role; inappropriate for staff engineer",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=66f5a99aedff50a1": {
+  "fit": "DevOps/infrastructure experience is relevant",
+  "gap": "No visa sponsorship, requires Arabic, not NL",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504208816": {
+  "fit": "none",
+  "gap": "frontend focus, not backend",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4474363380": {
+  "fit": "Netherlands-based employer",
+  "gap": "Role is Data Science, not Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7b3543cd3d3a4d3a": {
+  "fit": "Industrial automation data engineering role",
+  "gap": "Dutch language required; mismatched role domain",
+  "by": "gemini-3.1-flash-lite"
  }
 }
