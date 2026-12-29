@@ -21038,5 +21038,20 @@
   "fit": "AI domain matches, location is ideal",
   "gap": "Title implies web/frontend, lacks technical depth",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ab48633a881b1320": {
+  "fit": "Java backend",
+  "gap": "Salary low, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ababb55bcb658cdd": {
+  "fit": "No alignment with Staff Software Engineer career.",
+  "gap": "Data analyst role, lacks Databricks/Spark experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b0ce892a1fd7dd7a": {
+  "fit": "Government role with stable environment.",
+  "gap": "Dutch language required, low salary, IBM stack.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
