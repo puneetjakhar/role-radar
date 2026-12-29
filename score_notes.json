@@ -21238,5 +21238,95 @@
   "fit": "NL-based, likely supports visa sponsorship.",
   "gap": "Insufficient information provided to assess suitability.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505894843": {
+  "fit": "none",
+  "gap": "senior Java vs medior Python/Django",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506215253": {
+  "fit": "Java backend role with valid salary",
+  "gap": "Medior level, missing sponsorship and company details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9111a8b7b9087374": {
+  "fit": "Matches senior level and cloud engineering",
+  "gap": "Hard blocker on Dutch language and tooling",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505888818": {
+  "fit": "Azure experience",
+  "gap": "C#/.NET focus, fullstack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=090b5bc3e7cc431b": {
+  "fit": "Fintech scale-up, relevant domain, high-growth environment",
+  "gap": "TypeScript stack, salary below HSM requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505896549": {
+  "fit": "Staff-level backend potential in Netherlands.",
+  "gap": "Fullstack role, .NET focus, not AI-centric.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504911268": {
+  "fit": "No matching backend/AI focus",
+  "gap": "Data Engineer role, skill mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506215387": {
+  "fit": "Right seniority and strong infrastructure skill match",
+  "gap": "Insufficient information to verify sponsorship/company suitability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505878921": {
+  "fit": "Azure Cloud role aligns with skillset",
+  "gap": "Insufficient information to verify sponsorship or seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=549c720841dc63b4": {
+  "fit": "none",
+  "gap": "Junior level, Dutch required, likely low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506200412": {
+  "fit": "Relevant AI domain and Python skills.",
+  "gap": "Lack of company reputation and JD details.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506205309": {
+  "fit": "Location and domain match.",
+  "gap": "Internship/Student role, not senior level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506202733": {
+  "fit": "Java backend role",
+  "gap": "Sponsor and salary unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505893321": {
+  "fit": "Matches AI focus and seniority requirements.",
+  "gap": "Heavy focus on ML/Data Science over Backend.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4447013094": {
+  "fit": "Senior level, Dutch employer, good stack.",
+  "gap": "Data engineering role excludes candidate's preferred stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495445169": {
+  "fit": "Java backend experience",
+  "gap": "Data engineering focus, lacks required tools",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489087137": {
+  "fit": "AI platform, Java experience",
+  "gap": "Principal level, unclear sponsorship",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506210522": {
+  "fit": "Java backend role",
+  "gap": "Unclear sponsor, likely low salary",
+  "by": "groq gpt-oss-120b"
  }
 }
