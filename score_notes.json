@@ -21053,5 +21053,55 @@
   "fit": "Government role with stable environment.",
   "gap": "Dutch language required, low salary, IBM stack.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505842604": {
+  "fit": "Senior backend role",
+  "gap": "no info, unknown sponsor",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505607926": {
+  "fit": "Java stack alignment, Netherlands location",
+  "gap": "Fullstack requirement, minimal info, potential visa sponsor",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505058461": {
+  "fit": "None",
+  "gap": "Role is junior, strictly below required seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505522735": {
+  "fit": "None",
+  "gap": "PLC automation role, mismatched tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506809754": {
+  "fit": "none",
+  "gap": "requires data science skills",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507004690": {
+  "fit": "Strong engineering background and AI experience",
+  "gap": "Data Science role not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505049758": {
+  "fit": "Large, IND-recognised employer, solid infrastructure.",
+  "gap": "Data engineering role requires Databricks/Spark/Data stacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507003726": {
+  "fit": "none",
+  "gap": "junior level, ML focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507013359": {
+  "fit": "High-level Dutch research organization, potential sponsor",
+  "gap": "Domain mismatch: computer vision, not backend/AI engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505046896": {
+  "fit": "Large sponsor, AI/Platform focus aligns.",
+  "gap": "Consulting role, potentially data-heavy vs backend engineering.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
