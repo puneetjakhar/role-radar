@@ -21588,5 +21588,10 @@
   "fit": "Matches Staff backend role at major bank",
   "gap": "Title scope unclear, Legal domain context unknown",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507051446": {
+  "fit": "Technical domain aligns with platform engineering.",
+  "gap": "Insufficient information to verify sponsorship or seniority.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
