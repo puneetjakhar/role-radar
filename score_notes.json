@@ -21483,5 +21483,35 @@
   "fit": "Technical platform development focus",
   "gap": "Dutch fluency required and data engineering focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=283a1055a4dd7bb0": {
+  "fit": "AI, Azure, backend expertise",
+  "gap": "TypeScript/React, mobile development",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=320500109a0688aa": {
+  "fit": "Competitive salary, Dutch employer.",
+  "gap": "Candidate explicitly avoids people management roles.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505306633": {
+  "fit": "Software development role in Netherlands",
+  "gap": "Hard blocker: Requires Dutch fluency, location mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f14cc339aeb14825": {
+  "fit": "Matches technical domain and location requirements.",
+  "gap": "This is a Product Owner, not Engineer role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6a204d8947356846": {
+  "fit": "Leadership experience",
+  "gap": "Pure people‑manager role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=32da86539168a683": {
+  "fit": "none",
+  "gap": "front-end focus, no Java",
+  "by": "groq gpt-oss-120b"
  }
 }
