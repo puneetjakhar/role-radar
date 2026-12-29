@@ -20993,5 +20993,35 @@
   "fit": "Matches backend Python role and location.",
   "gap": "Data engineering role; not backend/platform architecture.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506877377": {
+  "fit": "Java backend experience",
+  "gap": "Medior level, Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7acc44d7aab348aa": {
+  "fit": "Senior level, backend experience, Dutch location",
+  "gap": "Heavy frontend focus, TypeScript/Node.js tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505293920": {
+  "fit": "none",
+  "gap": "PLC role, unrelated stack, irrelevant location",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506882230": {
+  "fit": "Government entity usually sponsors HSM visas",
+  "gap": "Role focus is on message queuing infrastructure",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505834098": {
+  "fit": "none",
+  "gap": "Embedded/hardware focus is outside candidate experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506867985": {
+  "fit": "Location match in South Holland",
+  "gap": "Computer vision role, missing ML/CV experience",
+  "by": "gemini-3.5-flash"
  }
 }
