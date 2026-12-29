@@ -21158,5 +21158,25 @@
   "fit": "none",
   "gap": "Dutch fluency required",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=2d7b6542964c8f4f": {
+  "fit": "cloud experience",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506172273": {
+  "fit": "Software engineer role in Netherlands",
+  "gap": "Likely low tech stack match, potential location mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507028201": {
+  "fit": "Rotterdam location matches candidate preference",
+  "gap": "Insufficient information, no technical requirements provided",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505445186": {
+  "fit": "Strong platform engineering and infrastructure background",
+  "gap": "Ops/Infrastructure focus over core software development",
+  "by": "gemini-3.1-flash-lite"
  }
 }
