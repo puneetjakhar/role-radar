@@ -21328,5 +21328,35 @@
   "fit": "Java backend role",
   "gap": "Unclear sponsor, likely low salary",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505895421": {
+  "fit": "Backend role, Java experience",
+  "gap": "C# primary, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505890442": {
+  "fit": "Right location and senior level",
+  "gap": "Salary below HSM threshold, Python secondary skill",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f9dd4fb10dc223b3": {
+  "fit": "Strong Azure, platform, and infrastructure alignment.",
+  "gap": "Heavy focus on Databricks, lack of experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=016ebb58dc2bc767": {
+  "fit": "Role aligns with AI background.",
+  "gap": "Salary far below HSM minimum legal requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505096237": {
+  "fit": "AI role, Java background",
+  "gap": "no details, possible language/visa blockers",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=cf5dd9c39eb7df50": {
+  "fit": "none",
+  "gap": "role is product owner, not engineering",
+  "by": "groq gpt-oss-120b"
  }
 }
