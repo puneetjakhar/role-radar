@@ -21513,5 +21513,40 @@
   "fit": "none",
   "gap": "front-end focus, no Java",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=93d6dc4dd297359e": {
+  "fit": "Python backend, Azure, Kubernetes",
+  "gap": "Java focus, salary unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=bc998ac96f0a5ad5": {
+  "fit": "None",
+  "gap": "Hardware engineering role; requires Dutch language proficiency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506228910": {
+  "fit": "Likely Amsterdam-based tech role",
+  "gap": "Full stack title implies significant frontend mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/191635": {
+  "fit": "Goldman Sachs in NL",
+  "gap": "US location title mismatch, no description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=dee250764164570a": {
+  "fit": "senior backend experience",
+  "gap": "low salary, wrong tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e082ec4e397ed58e": {
+  "fit": "Matches Dutch location and technical domain.",
+  "gap": "Role is Product Owner/Management, not individual contributor.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/173084": {
+  "fit": "IND sponsor, relevant tech domain",
+  "gap": "Title is people-manager, location mismatch uncertainty",
+  "by": "gemini-3.1-flash-lite"
  }
 }
