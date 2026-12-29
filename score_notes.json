@@ -21408,5 +21408,10 @@
   "fit": "none",
   "gap": "tech stack mismatch",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490688780": {
+  "fit": "High-tier sponsor, relevant AI/Platform scope",
+  "gap": "Heavy data engineering/ETL focus vs backend",
+  "by": "gemini-3.1-flash-lite"
  }
 }
