@@ -21593,5 +21593,50 @@
   "fit": "Technical domain aligns with platform engineering.",
   "gap": "Insufficient information to verify sponsorship or seniority.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506868273": {
+  "fit": "Java backend experience",
+  "gap": "Full-stack/front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4481445605": {
+  "fit": "None",
+  "gap": "Domain mismatch, unrelated to Java/AI stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4400214876": {
+  "fit": "High-level software role at reputable tech firm",
+  "gap": "Unclear visa support and tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e92b9783946f560d": {
+  "fit": "Strong Infrastructure/Platform/Automation experience matches role.",
+  "gap": "Dutch language requirement implicit in role description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d70ac78dbfa06e55": {
+  "fit": "Java backend expertise",
+  "gap": "Lacks data science, Python/ML experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=db4e2a67f22bae38": {
+  "fit": "Strong platform engineering and Kubernetes experience.",
+  "gap": "Dutch language/defense clearance likely required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507309043": {
+  "fit": "Optimeister is a potential tech employer",
+  "gap": "Solution Engineer role differs from backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493670146": {
+  "fit": "Senior backend role",
+  "gap": "Unclear sponsor, stack unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506256895": {
+  "fit": "Architectural experience in backend platforms",
+  "gap": "Missing job description details and unclear tech stack",
+  "by": "gemini-3.5-flash"
  }
 }
