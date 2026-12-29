@@ -21573,5 +21573,10 @@
   "fit": "Large, IND-recognised employer.",
   "gap": "Data analyst role, wrong seniority, wrong stack.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506256291": {
+  "fit": "Azure backend engineering role",
+  "gap": "No job description provided",
+  "by": "gemini-3.5-flash"
  }
 }
