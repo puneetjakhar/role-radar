@@ -21458,5 +21458,30 @@
   "fit": "Industrial automation data engineering role",
   "gap": "Dutch language required; mismatched role domain",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505092894": {
+  "fit": "Senior backend Java role",
+  "gap": "Sponsor and stack details unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=304209ad08b3d80a": {
+  "fit": "Strong match for AI/Backend engineering leadership",
+  "gap": "Heavy focus on Python over Java stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=75a3bd014a9c2bae": {
+  "fit": "Role is business development, not engineering",
+  "gap": "Non-technical role, below HSM salary floor",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Tech-Lead---Tech4Release_JR_00148922": {
+  "fit": "Senior backend leadership, Java likely",
+  "gap": "Unclear tech stack, possible people management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=140cacaeccf47317": {
+  "fit": "Technical platform development focus",
+  "gap": "Dutch fluency required and data engineering focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
