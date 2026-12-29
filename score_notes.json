@@ -21548,5 +21548,30 @@
   "fit": "IND sponsor, relevant tech domain",
   "gap": "Title is people-manager, location mismatch uncertainty",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507070158": {
+  "fit": "Azure, Kubernetes, cloud experience",
+  "gap": "Java-centric backend focus missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506248319": {
+  "fit": "Right location, likely requires backend skills",
+  "gap": "Insufficient information to evaluate role requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4474355704": {
+  "fit": "Netherlands-based company",
+  "gap": "Role is Data Science, not Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505932233": {
+  "fit": "Location in Netherlands",
+  "gap": "No job description content available",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=15b0678a5f5f0414": {
+  "fit": "Large, IND-recognised employer.",
+  "gap": "Data analyst role, wrong seniority, wrong stack.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
