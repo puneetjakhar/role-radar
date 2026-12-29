@@ -21578,5 +21578,15 @@
   "fit": "Azure backend engineering role",
   "gap": "No job description provided",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=b4e79881ebfc99a6": {
+  "fit": "Python, LLM, RAG and AI workflows",
+  "gap": "JD in Dutch, likely lacks visa sponsorship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/188640": {
+  "fit": "Matches Staff backend role at major bank",
+  "gap": "Title scope unclear, Legal domain context unknown",
+  "by": "gemini-3.1-flash-lite"
  }
 }
