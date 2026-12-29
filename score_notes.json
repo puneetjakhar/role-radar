@@ -21103,5 +21103,15 @@
   "fit": "Large sponsor, AI/Platform focus aligns.",
   "gap": "Consulting role, potentially data-heavy vs backend engineering.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2bacd414f17a4ff2": {
+  "fit": "Infrastructure automation, cloud, IaC",
+  "gap": "Limited Terraform/Ansible experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505840684": {
+  "fit": "Netherlands-based backend engineering role",
+  "gap": "Insufficient information about sponsorship and technology stack",
+  "by": "gemini-3.1-flash-lite"
  }
 }
