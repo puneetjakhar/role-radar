@@ -21358,5 +21358,55 @@
   "fit": "none",
   "gap": "role is product owner, not engineering",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505870986": {
+  "fit": "Azure experience",
+  "gap": "Low salary, .NET focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=191c749a64f85b13": {
+  "fit": "Large established Dutch company.",
+  "gap": "Hard blocker: OT/PLC role, requires Dutch language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507039892": {
+  "fit": "None",
+  "gap": "Hard blocker: Primary language is PHP",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505889252": {
+  "fit": "None",
+  "gap": "PHP is an explicit skill gap",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487936083": {
+  "fit": "cloud/azure focus",
+  "gap": "Java/Spring not central",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500569795": {
+  "fit": "Technical leadership, system integration context",
+  "gap": "Solutions engineering focus, insufficient job details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505865721": {
+  "fit": "AI domain alignment",
+  "gap": "Consulting role, insufficient data for sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504223573": {
+  "fit": "Location in Rotterdam",
+  "gap": "Frontend developer position",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506203054": {
+  "fit": "secondary C# knowledge",
+  "gap": "primary .NET stack, likely Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507047609": {
+  "fit": "none",
+  "gap": "tech stack mismatch",
+  "by": "groq gpt-oss-120b"
  }
 }
