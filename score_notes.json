@@ -21123,5 +21123,40 @@
   "fit": "Senior backend Java experience",
   "gap": "No sponsor info, vague description",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498482705": {
+  "fit": "IaC,Kubernetes,Azure",
+  "gap": "Lacks core Java/backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505422232": {
+  "fit": "Senior engineering role at Dutch tech company",
+  "gap": "C++/C# stack mismatch; not Java focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507007954": {
+  "fit": "AI engineering role matches skills",
+  "gap": "Insufficient information, company status unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505877139": {
+  "fit": "Fintech platform role in Netherlands",
+  "gap": "No job description provided",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507018584": {
+  "fit": "Location match in South Holland",
+  "gap": "Cybersecurity SOC focus missing description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4454702428": {
+  "fit": "Strong match for AI/Platform engineering role",
+  "gap": "Veenendaal location may require hybrid commuting",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505870359": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
  }
 }
