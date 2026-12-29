@@ -21178,5 +21178,65 @@
   "fit": "Strong platform engineering and infrastructure background",
   "gap": "Ops/Infrastructure focus over core software development",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507037449": {
+  "fit": "Java/Spring Boot fintech backend",
+  "gap": "senior vs staff seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507027408": {
+  "fit": "Role title and location align.",
+  "gap": "Insufficient information about employer and tech stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2994aa736b4f9e6c": {
+  "fit": "AI LLM experience matches role",
+  "gap": "Requires fluent Dutch and work authorization",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4466506599": {
+  "fit": "Software engineering role in Netherlands",
+  "gap": "No job description and potential sponsor issue",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505076650": {
+  "fit": "Strong DevOps, Kubernetes, and Azure alignment",
+  "gap": "DevOps focus lacks direct backend engineering alignment",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506309457": {
+  "fit": "none",
+  "gap": "hardware/mechatronics focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505069963": {
+  "fit": "DevOps domain matches background",
+  "gap": "Junior level title and sparse JD",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507015792": {
+  "fit": "High seniority level, architecture focus",
+  "gap": "Recruitment agency role, lacks specific stack details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507020904": {
+  "fit": "Right seniority level and Dutch location",
+  "gap": "Insufficient information to evaluate role suitability",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505874394": {
+  "fit": "insufficient info, likely mismatch",
+  "gap": "missing stack, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497864746": {
+  "fit": "GitLab platform domain matches background",
+  "gap": "Solutions Architect is pre-sales, not engineering",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4481349600": {
+  "fit": "NL-based, likely supports visa sponsorship.",
+  "gap": "Insufficient information provided to assess suitability.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
