@@ -22043,5 +22043,10 @@
   "fit": "Includes Azure AI and agent concepts",
   "gap": "Dutch language posting and consultancy focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=572b48c45128255e": {
+  "fit": "Java expertise matches seniority requirements",
+  "gap": "Hard blocker: no visa sponsorship provided",
+  "by": "gemini-3.1-flash-lite"
  }
 }
