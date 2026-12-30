@@ -21918,5 +21918,45 @@
   "fit": "Infrastructure focus",
   "gap": "Lacks backend Java focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506509954": {
+  "fit": "none",
+  "gap": "Embedded C/C++ focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://werkenbijvgz.nl/vacature/cooperatie-vgz/senior-software-developer/?jobid=2013&pubid=4345": {
+  "fit": "Right role level at large Dutch company",
+  "gap": "Insufficient information to confirm sponsorship and stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4447011165": {
+  "fit": "High-level role, strong Java consultancy company",
+  "gap": "Insufficient job description to evaluate stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505309924": {
+  "fit": "none",
+  "gap": "Role is low-code Mendix consulting, not engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495180977": {
+  "fit": "DevOps, Java background",
+  "gap": "Stack mismatch, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507096673": {
+  "fit": "Location in Netherlands",
+  "gap": "Missing job description and unknown tech stack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506538122": {
+  "fit": "Python background match",
+  "gap": "Missing job description context",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506228150": {
+  "fit": "High-level tech role in the Netherlands",
+  "gap": "Role details insufficient, lacks explicit sponsorship info",
+  "by": "gemini-3.1-flash-lite"
  }
 }
