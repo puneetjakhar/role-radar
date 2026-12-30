@@ -21758,5 +21758,20 @@
   "fit": "Role and tech stack align with experience",
   "gap": "Unknown sponsorship status and role details",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506524137": {
+  "fit": "backend Java experience",
+  "gap": "requires .NET full stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507372053": {
+  "fit": "Matches location, role type, and seniority.",
+  "gap": "No description to verify sponsorship or stack.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.lever.co/planner5d/751512c0-a681-4aea-9d6b-6fdd375f5cad": {
+  "fit": "DevOps Kubernetes Python background",
+  "gap": "Based in Warsaw outside Netherlands",
+  "by": "gemini-3.5-flash"
  }
 }
