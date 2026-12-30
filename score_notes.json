@@ -21958,5 +21958,20 @@
   "fit": "High-level tech role in the Netherlands",
   "gap": "Role details insufficient, lacks explicit sponsorship info",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505374798": {
+  "fit": "Java backend experience",
+  "gap": "Full stack, front-end required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506536409": {
+  "fit": "Netherlands location, potential sponsor",
+  "gap": "Title mismatch, job description missing",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=604ed141b69d3953": {
+  "fit": "No fit for role or salary",
+  "gap": "PLC/machine engineering, low salary, Dutch required",
+  "by": "gemini-3.1-flash-lite"
  }
 }
