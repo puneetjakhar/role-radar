@@ -21713,5 +21713,15 @@
   "fit": "Recognised IND sponsor, Dutch location",
   "gap": "Junior role, DevOps focus, career step back",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506510026": {
+  "fit": "Location matches, senior role potential",
+  "gap": "Stack details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505008363": {
+  "fit": "Senior level, Amsterdam based, likely IND sponsor",
+  "gap": "Role is Full Stack, candidate dislikes frontend",
+  "by": "gemini-3.1-flash-lite"
  }
 }
