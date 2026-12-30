@@ -21648,5 +21648,15 @@
   "fit": "none",
   "gap": "Hardware/field application role, missing description",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506262826": {
+  "fit": "Unclear, insufficient information provided",
+  "gap": "Missing job description and company verification",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=798708294576060b": {
+  "fit": "Location in Rotterdam and Azure",
+  "gap": "Dutch language JD and BI/Data focus",
+  "by": "gemini-3.5-flash"
  }
 }
