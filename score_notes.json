@@ -21818,5 +21818,60 @@
   "fit": "AWS and infrastructure background matches candidate skills",
   "gap": "Missing job description context and low domain match",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506522601": {
+  "fit": "Backend Java experience",
+  "gap": "No details, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507377666": {
+  "fit": "Netherlands-based, likely tech-focused",
+  "gap": "Role is Full Stack, not backend focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=086b19c2632caf2c": {
+  "fit": "Dutch company, location is okay",
+  "gap": "Hard blocker: mobile development, junior/medior focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e1d35da1ea55faa5": {
+  "fit": "Technical background in backend and cloud architecture.",
+  "gap": "Role is data analytics, not backend engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=54eea9c0e016acc8": {
+  "fit": "none",
+  "gap": "Dutch fluency required, low salary",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506520684": {
+  "fit": "Role matches AI engineering skill set",
+  "gap": "Insufficient information to verify sponsorship or fit",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507368339": {
+  "fit": "Netherlands location matches",
+  "gap": "Insufficient job description, likely not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497457971": {
+  "fit": "None",
+  "gap": "Unclear role, likely non-Java, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506516728": {
+  "fit": "Senior level software engineer in NL",
+  "gap": "No job description provided",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4489739518": {
+  "fit": "Strong Dutch employer, HSM sponsor potential",
+  "gap": "Role is Solutions Engineering, not Backend Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bd867b30c11e45b9": {
+  "fit": "Backend and cloud stack overlap",
+  "gap": "Requires fluent Dutch and work permit",
+  "by": "gemini-3.5-flash"
  }
 }
