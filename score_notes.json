@@ -21738,5 +21738,25 @@
   "fit": "AI platform background",
   "gap": "Missing description and data science ML focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507353638": {
+  "fit": "Location matches, senior backend possible",
+  "gap": "Stack unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507345974": {
+  "fit": "Platform/Automation experience aligns with seniority",
+  "gap": "Heerema is heavy industrial, unclear tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506516260": {
+  "fit": "Matches AI agent engineering skill set",
+  "gap": "Retail domain, potentially less technical scale",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506503843": {
+  "fit": "Role and tech stack align with experience",
+  "gap": "Unknown sponsorship status and role details",
+  "by": "gemini-3.1-flash-lite"
  }
 }
