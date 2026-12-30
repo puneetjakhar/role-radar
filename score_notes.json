@@ -21988,5 +21988,15 @@
   "fit": "Backend/Platform experience",
   "gap": "AWS focus, possible sponsorship uncertainty",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=46b130d17f582a6d": {
+  "fit": "AWS, cloud, resilience, Java background",
+  "gap": "Limited pure infrastructure experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505972579": {
+  "fit": "Azure experience, Java background",
+  "gap": "Limited Java focus",
+  "by": "groq gpt-oss-120b"
  }
 }
