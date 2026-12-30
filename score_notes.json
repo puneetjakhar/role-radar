@@ -21663,5 +21663,55 @@
   "fit": "Company is Dutch, likely sponsor.",
   "gap": "QA role is a hard blocker.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506286811": {
+  "fit": "insufficient information",
+  "gap": "unknown tech stack, sponsor status",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506286816": {
+  "fit": "Senior Staff title and location match",
+  "gap": "Recruitment agency, no actual role description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506291513": {
+  "fit": "Role title matches potential target",
+  "gap": "No job description or company sponsorship details",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506291692": {
+  "fit": "Role title partially aligns with seniority",
+  "gap": "Insufficient data, potential full-stack requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505334901": {
+  "fit": "Platform/SRE role aligns with Java expertise",
+  "gap": "Primarily DevOps focus, limited backend responsibilities",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505345488": {
+  "fit": "Large Dutch employer, IND sponsor",
+  "gap": "Role is Junior; candidate is Staff level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4481734574": {
+  "fit": "High-profile Dutch tech employer",
+  "gap": "Role is Data Science, not Backend Engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505343496": {
+  "fit": "AI background, Java experience",
+  "gap": "Data focus, likely non‑Java stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503852482": {
+  "fit": "Role title aligns with target.",
+  "gap": "Insufficient information provided in description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505335976": {
+  "fit": "Recognised IND sponsor, Dutch location",
+  "gap": "Junior role, DevOps focus, career step back",
+  "by": "gemini-3.1-flash-lite"
  }
 }
