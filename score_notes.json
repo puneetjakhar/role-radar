@@ -21798,5 +21798,25 @@
   "fit": "Energy sector domain",
   "gap": "Junior level, low salary, location mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507384004": {
+  "fit": "SRE/DevOps possible",
+  "gap": "Java focus missing, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Leidseveer-50/Junior-DevOps-Engineer---Early-Career-Program-IT_JR_00149650": {
+  "fit": "Large, IND-recognised employer",
+  "gap": "Junior role, inconsistent with Staff seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c9b5de884eed8fd3": {
+  "fit": "High technical alignment with platform infrastructure",
+  "gap": "It is a Product Owner/People-management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506530232": {
+  "fit": "AWS and infrastructure background matches candidate skills",
+  "gap": "Missing job description context and low domain match",
+  "by": "gemini-3.5-flash"
  }
 }
