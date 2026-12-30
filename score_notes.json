@@ -21873,5 +21873,50 @@
   "fit": "Backend and cloud stack overlap",
   "gap": "Requires fluent Dutch and work permit",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506521193": {
+  "fit": "none",
+  "gap": "embedded C/C++, not Java",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506515483": {
+  "fit": "Matches tech stack and seniority level",
+  "gap": "Role is a people-manager position",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505384002": {
+  "fit": "Strong Java/Platform skills match",
+  "gap": "Role is Principal; title is mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507384324": {
+  "fit": "none",
+  "gap": "senior level, sponsor unknown",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507375378": {
+  "fit": "Strong technical seniority matches AI engineering scope",
+  "gap": "Insufficient information to verify sponsorship/stack requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507373351": {
+  "fit": "Infrastructure stack matches experience",
+  "gap": "Insufficient information to verify visa sponsorship",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507372782": {
+  "fit": "Location Netherlands",
+  "gap": "Hard blocker: Laravel PHP and Nuxt.js fullstack",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d1d3c6c15c04726": {
+  "fit": "No clear fit; completely different domain/seniority.",
+  "gap": "Junior/medior role, Dutch required, pays under minimum.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501963083": {
+  "fit": "Infrastructure focus",
+  "gap": "Lacks backend Java focus",
+  "by": "groq gpt-oss-120b"
  }
 }
