@@ -21723,5 +21723,10 @@
   "fit": "Senior level, Amsterdam based, likely IND sponsor",
   "gap": "Role is Full Stack, candidate dislikes frontend",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507362076": {
+  "fit": "Senior AI software engineer role title",
+  "gap": "Empty job description provided",
+  "by": "gemini-3.5-flash"
  }
 }
