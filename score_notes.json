@@ -21973,5 +21973,20 @@
   "fit": "No fit for role or salary",
   "gap": "PLC/machine engineering, low salary, Dutch required",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ee93935dc2b1a31d": {
+  "fit": "AI backend, Azure, Python experience",
+  "gap": "Primary stack C#/Angular, limited Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507386831": {
+  "fit": "High seniority, Dutch engineering context",
+  "gap": "Remote, location, missing data, potential visa issues",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506540558": {
+  "fit": "Backend/Platform experience",
+  "gap": "AWS focus, possible sponsorship uncertainty",
+  "by": "groq gpt-oss-120b"
  }
 }
