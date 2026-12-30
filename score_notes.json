@@ -22048,5 +22048,15 @@
   "fit": "Java expertise matches seniority requirements",
   "gap": "Hard blocker: no visa sponsorship provided",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507526522": {
+  "fit": "Java backend senior role",
+  "gap": "Sponsorship details unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4477589503": {
+  "fit": "Prosus is an IND sponsor.",
+  "gap": "Developer Advocate is not a backend role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
