@@ -21638,5 +21638,10 @@
   "fit": "Architectural experience in backend platforms",
   "gap": "Missing job description details and unclear tech stack",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505949180": {
+  "fit": "none",
+  "gap": "Front-end role, not a backend engineer",
+  "by": "gemini-3.1-flash-lite"
  }
 }
