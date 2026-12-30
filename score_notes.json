@@ -21728,5 +21728,15 @@
   "fit": "Senior AI software engineer role title",
   "gap": "Empty job description provided",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507344850": {
+  "fit": "Python experience relevant to backend role.",
+  "gap": "Django stack mismatch, role seniority unclear.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507363012": {
+  "fit": "AI platform background",
+  "gap": "Missing description and data science ML focus",
+  "by": "gemini-3.5-flash"
  }
 }
