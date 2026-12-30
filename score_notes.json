@@ -21643,5 +21643,10 @@
   "fit": "none",
   "gap": "Front-end role, not a backend engineer",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506282252": {
+  "fit": "none",
+  "gap": "Hardware/field application role, missing description",
+  "by": "gemini-3.5-flash"
  }
 }
