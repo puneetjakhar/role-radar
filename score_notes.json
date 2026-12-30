@@ -21658,5 +21658,10 @@
   "fit": "Location in Rotterdam and Azure",
   "gap": "Dutch language JD and BI/Data focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=36c1255a835715f4": {
+  "fit": "Company is Dutch, likely sponsor.",
+  "gap": "QA role is a hard blocker.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
