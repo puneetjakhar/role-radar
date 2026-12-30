@@ -21773,5 +21773,30 @@
   "fit": "DevOps Kubernetes Python background",
   "gap": "Based in Warsaw outside Netherlands",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507361783": {
+  "fit": "Senior backend role likely",
+  "gap": "Stack unknown, sponsor unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507360488": {
+  "fit": "Senior Java role in the Netherlands",
+  "gap": "Full-stack focus, limited job details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507367302": {
+  "fit": "Matches AI focus and Netherlands location",
+  "gap": "Lack of company details; potential stack mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507353886": {
+  "fit": "Right location and cloud engineering domain",
+  "gap": "No job description provided to assess fit",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=aa6bd5a919e9ad8f": {
+  "fit": "Energy sector domain",
+  "gap": "Junior level, low salary, location mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
