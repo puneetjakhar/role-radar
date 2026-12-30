@@ -22028,5 +22028,20 @@
   "fit": "Strong DevOps/Kubernetes skills, NL based.",
   "gap": "DevOps focus; lacks specific visa sponsor confirmation.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507057756": {
+  "fit": "Fintech, Rotterdam, senior backend",
+  "gap": "Unclear tech stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507378965": {
+  "fit": "Large, reputable IND sponsor company",
+  "gap": "Junior role, mismatch in seniority level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=325165aa0aa3c879": {
+  "fit": "Includes Azure AI and agent concepts",
+  "gap": "Dutch language posting and consultancy focus",
+  "by": "gemini-3.5-flash"
  }
 }
