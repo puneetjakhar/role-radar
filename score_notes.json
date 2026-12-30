@@ -21998,5 +21998,35 @@
   "fit": "Azure experience, Java background",
   "gap": "Limited Java focus",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506561339": {
+  "fit": "Java backend experience",
+  "gap": "Fullstack .NET, front-end focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=ba83addcbbba2c3a": {
+  "fit": "Matches location, requires visa sponsorship.",
+  "gap": "Data engineering role; lacks required Snowflake/dbt skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506556477": {
+  "fit": "None, missing job description.",
+  "gap": "No information provided to evaluate fit.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507352855": {
+  "fit": "Matches AI/LLM agent focus and seniority",
+  "gap": "Company size/visa status is unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507501713": {
+  "fit": "Senior platform role, potential Java fit",
+  "gap": "Stack unclear, sponsorship details missing",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507507569": {
+  "fit": "Strong DevOps/Kubernetes skills, NL based.",
+  "gap": "DevOps focus; lacks specific visa sponsor confirmation.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
