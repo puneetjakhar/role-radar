@@ -22268,5 +22268,25 @@
   "fit": "High proficiency in Python and software engineering.",
   "gap": "Role requires civil engineering domain knowledge.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e829d12f11b9c1ed": {
+  "fit": "Java/Spring expertise",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507822177": {
+  "fit": "Matches infrastructure, platform, and seniority expectations.",
+  "gap": "Lack of company visa sponsorship details provided.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507820069": {
+  "fit": "Matches Dutch location and seniority level",
+  "gap": "Title is architecture-focused, not backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5e08f64aea9d8797": {
+  "fit": "none",
+  "gap": "not software engineering role, petfood product development",
+  "by": "gemini-3.5-flash"
  }
 }
