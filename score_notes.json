@@ -22168,5 +22168,25 @@
   "fit": "DevOps and platform engineering background",
   "gap": "Empty description and remote location",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=6e01e925ff47aa2e": {
+  "fit": "none",
+  "gap": "Dutch fluency, testing focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=2aadcab392d152b2": {
+  "fit": "Strong technical alignment with Java stack.",
+  "gap": "Hard blocker: Dutch language requirement and contracting.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507588049": {
+  "fit": "Java/Kubernetes experience",
+  "gap": "Unclear sponsor, likely non‑Java focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506706620": {
+  "fit": "Backend platform role, Dutch location",
+  "gap": "Unclear tech stack, visa info",
+  "by": "groq gpt-oss-120b"
  }
 }
