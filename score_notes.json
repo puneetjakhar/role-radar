@@ -22198,5 +22198,20 @@
   "fit": "none",
   "gap": "sales focus, not backend",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=194eef466094e102": {
+  "fit": "none",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507804133": {
+  "fit": "Software engineering role, Netherlands location.",
+  "gap": "Full stack title implies front-end mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d616ea583e6de5b1": {
+  "fit": "Uses Claude Code AI tooling",
+  "gap": "Analytics engineering role written in Dutch",
+  "by": "gemini-3.5-flash"
  }
 }
