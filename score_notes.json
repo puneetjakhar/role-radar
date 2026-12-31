@@ -22298,5 +22298,10 @@
   "fit": "Senior Backend role at Dutch entity",
   "gap": "No job description available to verify stack",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4450112559": {
+  "fit": "none",
+  "gap": "Mobile Android role and missing description",
+  "by": "gemini-3.5-flash"
  }
 }
