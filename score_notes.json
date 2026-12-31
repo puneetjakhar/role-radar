@@ -22093,5 +22093,20 @@
   "fit": "Rabobank, IND sponsor, Python experience",
   "gap": "Requires Databricks and data focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507575281": {
+  "fit": "Python backend, some Java experience",
+  "gap": "Senior Java focus, unclear seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505722525": {
+  "fit": "Likely IND sponsor, strong DevOps background",
+  "gap": "Role is DevOps-focused, not backend development",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505730283": {
+  "fit": "AI platform background",
+  "gap": "Missing job description context",
+  "by": "gemini-3.5-flash"
  }
 }
