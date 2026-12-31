@@ -22078,5 +22078,20 @@
   "fit": "Strong Azure background",
   "gap": "Primary stack .NET, description missing",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=961f9f0056020215": {
+  "fit": "Java/backend expertise",
+  "gap": "TypeScript/Node.js focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=78b20669459be838": {
+  "fit": "Large Dutch employer, Azure/cloud experience.",
+  "gap": "Fullstack .NET/Blazor focus, not Staff-level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Senior-DevOps-Engineer---Data--Python---Databricks-_JR_00149126-1": {
+  "fit": "Rabobank, IND sponsor, Python experience",
+  "gap": "Requires Databricks and data focus",
+  "by": "gemini-3.5-flash"
  }
 }
