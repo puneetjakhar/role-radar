@@ -22188,5 +22188,15 @@
   "fit": "Backend platform role, Dutch location",
   "gap": "Unclear tech stack, visa info",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d48ad8d88219d27": {
+  "fit": "AI interest, Python experience",
+  "gap": "Low salary, Dutch language, data focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=64d0b209fd5bdd9f": {
+  "fit": "none",
+  "gap": "sales focus, not backend",
+  "by": "groq gpt-oss-120b"
  }
 }
