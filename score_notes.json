@@ -22143,5 +22143,30 @@
   "fit": "Matches location only",
   "gap": "Full stack role and lacks description",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2dc990f620951d60": {
+  "fit": "Java/Spring backend experience",
+  "gap": "Dutch fluency requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b7627851e143f0a7": {
+  "fit": "Strong tech stack match, local Dutch employer.",
+  "gap": "Data Engineering role, not Backend/Platform focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507573936": {
+  "fit": "Strong company, sponsor, seniority level.",
+  "gap": "Heavy data engineering focus, lacks Databricks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8b7d894f4e90adc5": {
+  "fit": "AI platform software architectural role",
+  "gap": "Dutch language job description and likely no sponsorship",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495183758": {
+  "fit": "DevOps and platform engineering background",
+  "gap": "Empty description and remote location",
+  "by": "gemini-3.5-flash"
  }
 }
