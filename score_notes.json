@@ -22303,5 +22303,10 @@
   "fit": "none",
   "gap": "Mobile Android role and missing description",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507853039": {
+  "fit": "Role type aligns with backend background",
+  "gap": "Insufficient information, potential for hidden blockers",
+  "by": "gemini-3.1-flash-lite"
  }
 }
