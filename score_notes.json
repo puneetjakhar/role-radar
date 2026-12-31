@@ -22073,5 +22073,10 @@
   "fit": "No alignment with backend or platform engineering",
   "gap": "Role is mobile development (Flutter) which is excluded",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507545187": {
+  "fit": "Strong Azure background",
+  "gap": "Primary stack .NET, description missing",
+  "by": "gemini-3.5-flash"
  }
 }
