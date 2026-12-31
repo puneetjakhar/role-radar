@@ -22123,5 +22123,10 @@
   "fit": "Java and cloud tech background",
   "gap": "Junior level role not matching candidate experience",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=1912c43fd9f6290e": {
+  "fit": "High Tech environment, Azure experience.",
+  "gap": "Support/Sysadmin role, Dutch fluency required, seniority mismatch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
