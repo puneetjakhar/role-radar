@@ -22108,5 +22108,20 @@
   "fit": "AI platform background",
   "gap": "Missing job description context",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507553397": {
+  "fit": "none",
+  "gap": "seniority too low, .NET focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4419061718": {
+  "fit": "IND recognised sponsor",
+  "gap": "Stack mismatch, wrong role focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505720622": {
+  "fit": "Java and cloud tech background",
+  "gap": "Junior level role not matching candidate experience",
+  "by": "gemini-3.5-flash"
  }
 }
