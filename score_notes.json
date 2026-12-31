@@ -22128,5 +22128,20 @@
   "fit": "High Tech environment, Azure experience.",
   "gap": "Support/Sysadmin role, Dutch fluency required, seniority mismatch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497400760": {
+  "fit": "AI, Java background",
+  "gap": "ServiceNow, wrong tech",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/Active-Directory-DevOps-Engineer_JR_00149666": {
+  "fit": "Matches Dutch sponsor and DevOps experience",
+  "gap": "Active Directory focus is not software engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507568856": {
+  "fit": "Matches location only",
+  "gap": "Full stack role and lacks description",
+  "by": "gemini-3.1-flash-lite"
  }
 }
