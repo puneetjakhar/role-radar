@@ -22263,5 +22263,10 @@
   "fit": "Senior backend engineering role near Rotterdam",
   "gap": "Full-stack scope with unlisted primary language",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=92435526950c180f": {
+  "fit": "High proficiency in Python and software engineering.",
+  "gap": "Role requires civil engineering domain knowledge.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
