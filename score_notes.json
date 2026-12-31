@@ -22058,5 +22058,20 @@
   "fit": "Prosus is an IND sponsor.",
   "gap": "Developer Advocate is not a backend role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d03d725cedbd99f7": {
+  "fit": "test coordination experience limited",
+  "gap": "lacks testing focus, different stack",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488682194": {
+  "fit": "Location matches.",
+  "gap": "Data engineering role is a career mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507351635": {
+  "fit": "No alignment with backend or platform engineering",
+  "gap": "Role is mobile development (Flutter) which is excluded",
+  "by": "gemini-3.1-flash-lite"
  }
 }
