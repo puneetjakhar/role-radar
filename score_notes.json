@@ -22238,5 +22238,15 @@
   "fit": "Software engineering role, Python used, reliable employer",
   "gap": "Junior-leaning responsibilities, domain mismatch, non-senior focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506700969": {
+  "fit": "Netherlands-based, potential for lead responsibilities",
+  "gap": "Heavy .NET/Full-stack focus, lacks Java expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=57b5dbadeb9ffc55": {
+  "fit": "Matches 'AI' keyword in description",
+  "gap": "Sales role, requires Dutch, non-engineering, low salary",
+  "by": "gemini-3.1-flash-lite"
  }
 }
