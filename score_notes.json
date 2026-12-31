@@ -22213,5 +22213,30 @@
   "fit": "Uses Claude Code AI tooling",
   "gap": "Analytics engineering role written in Dutch",
   "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/191861": {
+  "fit": "Java backend role",
+  "gap": "Visa sponsorship unclear",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/191856": {
+  "fit": "Strong Java background, fintech domain, Amsterdam based",
+  "gap": "Vice President title is pure management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d145affdd1075011": {
+  "fit": "High-profile AI employer, relevant technical domain.",
+  "gap": "Sales-focused, heavy travel, solutions architect role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507545216": {
+  "fit": "Azure and Lead experience match",
+  "gap": "Primary stack is .NET, not Java",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6006fe7453fea3f4": {
+  "fit": "Software engineering role, Python used, reliable employer",
+  "gap": "Junior-leaning responsibilities, domain mismatch, non-senior focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
