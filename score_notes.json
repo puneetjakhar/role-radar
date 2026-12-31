@@ -22248,5 +22248,20 @@
   "fit": "Matches 'AI' keyword in description",
   "gap": "Sales role, requires Dutch, non-engineering, low salary",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=50feec3f07440140": {
+  "fit": "Java/Spring expertise, Docker",
+  "gap": "Python-heavy, space domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/DevOps-Engineer_JR_00149676": {
+  "fit": "Top-tier IND sponsor, relevant platform/DevOps skill set",
+  "gap": "Role may lean more ops than backend",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ea5eb6e3e747db0": {
+  "fit": "Senior backend engineering role near Rotterdam",
+  "gap": "Full-stack scope with unlisted primary language",
+  "by": "gemini-3.5-flash"
  }
 }
