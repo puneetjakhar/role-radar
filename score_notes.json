@@ -22463,5 +22463,10 @@
   "fit": "Near Rotterdam location in South Holland",
   "gap": "Team lead role likely focused on people management",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=e527f37c0ff88571": {
+  "fit": "Java experience mentioned as a skill.",
+  "gap": "PHP/WordPress focus, Dutch language requirement, role mismatch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
