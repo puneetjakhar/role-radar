@@ -22443,5 +22443,10 @@
   "fit": "DevOps experience matches infrastructure skills",
   "gap": "Missing job description details, location far",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=c0a043217e53bcde": {
+  "fit": "Excellent match for platform engineering and Azure",
+  "gap": "None",
+  "by": "gemini-3.1-flash-lite"
  }
 }
