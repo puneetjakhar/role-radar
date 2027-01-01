@@ -22333,5 +22333,65 @@
   "fit": "None",
   "gap": "Hard blocker: TypeScript role and fullstack requirements.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4459044863": {
+  "fit": "none",
+  "gap": "insufficient role/stack details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507522898": {
+  "fit": "None",
+  "gap": "Embedded role mismatch; requires backend/AI focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507595643": {
+  "fit": "Local, senior fintech role, strong stack relevance",
+  "gap": "Insufficient description to confirm sponsorship/tech stack",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506823901": {
+  "fit": "Strong platform engineering alignment.",
+  "gap": "Likely requires Dutch fluency for Rijksoverheid roles.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4465775391": {
+  "fit": "Cloud/Kubernetes experience",
+  "gap": "Lacks backend focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502154048": {
+  "fit": "AI/LLM domain experience aligns",
+  "gap": "Insufficient information, likely data-heavy, sponsorship unknown",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506532205": {
+  "fit": "Nationale-Nederlanden is an IND sponsor.",
+  "gap": "Data Science role, not engineering/platform.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491151219": {
+  "fit": "AI platform experience",
+  "gap": "People‑manager role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506235494": {
+  "fit": "none",
+  "gap": "Hard blocker: Data Scientist role is excluded",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498747310": {
+  "fit": "Netherlands-based location",
+  "gap": "Role is Medior, below Staff level experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4390725143": {
+  "fit": "Production AI and software engineering background",
+  "gap": "Data science role lacking clear stack details",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507594271": {
+  "fit": "Data engineering involves backend skills and AI.",
+  "gap": "Data engineering focus deviates from core backend.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
