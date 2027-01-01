@@ -22458,5 +22458,10 @@
   "fit": "Strong platform/Azure skills, fits IND sponsor profile",
   "gap": "Role is operational, lacks software engineering focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4307030767": {
+  "fit": "Near Rotterdam location in South Holland",
+  "gap": "Team lead role likely focused on people management",
+  "by": "gemini-3.5-flash"
  }
 }
