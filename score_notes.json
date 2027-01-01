@@ -22328,5 +22328,10 @@
   "fit": "IND sponsor, nearby location, senior potential",
   "gap": "Fullstack role, description missing, wrong focus",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506555590": {
+  "fit": "None",
+  "gap": "Hard blocker: TypeScript role and fullstack requirements.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
