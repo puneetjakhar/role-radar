@@ -22438,5 +22438,10 @@
   "fit": "none",
   "gap": "Junior level role",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505786352": {
+  "fit": "DevOps experience matches infrastructure skills",
+  "gap": "Missing job description details, location far",
+  "by": "gemini-3.5-flash"
  }
 }
