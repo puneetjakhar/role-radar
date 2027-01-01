@@ -22418,5 +22418,25 @@
   "fit": "Matches technical profile.",
   "gap": "Explicit language requirement is a hard blocker.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499386201": {
+  "fit": "none",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507863689": {
+  "fit": "Developer role in the Netherlands.",
+  "gap": "Title implies IT/Security support, not engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506766720": {
+  "fit": "Matches Java and location",
+  "gap": "Medior role and explicit Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505789298": {
+  "fit": "none",
+  "gap": "Junior level role",
+  "by": "gemini-3.5-flash"
  }
 }
