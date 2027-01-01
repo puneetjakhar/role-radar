@@ -22468,5 +22468,10 @@
   "fit": "Java experience mentioned as a skill.",
   "gap": "PHP/WordPress focus, Dutch language requirement, role mismatch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507937774": {
+  "fit": "Netherlands location, potential visa sponsorship",
+  "gap": "Full stack focus conflicts with backend seniority",
+  "by": "gemini-3.1-flash-lite"
  }
 }
