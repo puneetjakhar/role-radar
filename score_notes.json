@@ -22448,5 +22448,10 @@
   "fit": "Excellent match for platform engineering and Azure",
   "gap": "None",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507898052": {
+  "fit": "none",
+  "gap": "Insufficient information provided to assess suitability",
+  "by": "gemini-3.1-flash-lite"
  }
 }
