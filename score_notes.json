@@ -22308,5 +22308,25 @@
   "fit": "Role type aligns with backend background",
   "gap": "Insufficient information, potential for hidden blockers",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507584754": {
+  "fit": "Senior Java backend role",
+  "gap": "Tech stack not specified",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507834656": {
+  "fit": "Matches Dutch fintech sponsor, strong platform background",
+  "gap": "Description missing; role title slightly platform-focused",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507849462": {
+  "fit": "Sogeti is a known IND sponsor",
+  "gap": "Role leans heavily toward ML/Data science",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4459047300": {
+  "fit": "IND sponsor, nearby location, senior potential",
+  "gap": "Fullstack role, description missing, wrong focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
