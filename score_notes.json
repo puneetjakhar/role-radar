@@ -22393,5 +22393,30 @@
   "fit": "Data engineering involves backend skills and AI.",
   "gap": "Data engineering focus deviates from core backend.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506778278": {
+  "fit": "none",
+  "gap": "Dutch language requirement",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.werkenbijeneco.nl/vacatures/lead-engineer-infrastructure-platforms-3233": {
+  "fit": "Strong match for senior platform engineering role.",
+  "gap": "Management vs IC balance needs clarification.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505787325": {
+  "fit": "Matches AI focus, IND sponsor",
+  "gap": "Data engineering focus, less backend engineering",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507855791": {
+  "fit": "none",
+  "gap": "empty job description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506764771": {
+  "fit": "Matches technical profile.",
+  "gap": "Explicit language requirement is a hard blocker.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
