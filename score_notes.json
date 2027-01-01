@@ -22453,5 +22453,10 @@
   "fit": "none",
   "gap": "Insufficient information provided to assess suitability",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505759341": {
+  "fit": "Strong platform/Azure skills, fits IND sponsor profile",
+  "gap": "Role is operational, lacks software engineering focus",
+  "by": "gemini-3.1-flash-lite"
  }
 }
