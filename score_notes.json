@@ -22473,5 +22473,10 @@
   "fit": "Netherlands location, potential visa sponsorship",
   "gap": "Full stack focus conflicts with backend seniority",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506008718": {
+  "fit": "AI backend skills match LLM focus",
+  "gap": "Android and mobile full-stack focus",
+  "by": "gemini-3.5-flash"
  }
 }
