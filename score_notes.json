@@ -22533,5 +22533,10 @@
   "fit": "Location in Rotterdam matches candidate",
   "gap": "Empty description and unclear sponsorship capability",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4269622551": {
+  "fit": "Platform engineering skills",
+  "gap": "Medior level role and data focus",
+  "by": "gemini-3.5-flash"
  }
 }
