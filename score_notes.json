@@ -22478,5 +22478,10 @@
   "fit": "AI backend skills match LLM focus",
   "gap": "Android and mobile full-stack focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507112906": {
+  "fit": "AI title",
+  "gap": "Android full-stack role, non-backend focus",
+  "by": "gemini-3.5-flash"
  }
 }
