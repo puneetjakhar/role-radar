@@ -22493,5 +22493,10 @@
   "fit": "Matches AI/Engineering focus and sponsorship",
   "gap": "Heavy data engineering focus, location Breda",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506038056": {
+  "fit": "Dutch company, Amsterdam location",
+  "gap": "Android and full-stack are hard blockers",
+  "by": "gemini-3.1-flash-lite"
  }
 }
