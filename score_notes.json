@@ -22513,5 +22513,10 @@
   "fit": "Matches Java backend and seniority level",
   "gap": "Secondment agencies often lack immediate sponsorship clarity",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499157685": {
+  "fit": "Senior platform role at major Dutch sponsor",
+  "gap": "Heavy AWS EKS focus (lacks EKS experience)",
+  "by": "gemini-3.5-flash"
  }
 }
