@@ -22508,5 +22508,10 @@
   "fit": "None",
   "gap": "Wrong role, location, and experience level.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506039547": {
+  "fit": "Matches Java backend and seniority level",
+  "gap": "Secondment agencies often lack immediate sponsorship clarity",
+  "by": "gemini-3.1-flash-lite"
  }
 }
