@@ -22488,5 +22488,10 @@
   "fit": "Deloitte is an IND recognised sponsor",
   "gap": "Targeting junior role, mismatch with staff seniority",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506019692": {
+  "fit": "Matches AI/Engineering focus and sponsorship",
+  "gap": "Heavy data engineering focus, location Breda",
+  "by": "gemini-3.1-flash-lite"
  }
 }
