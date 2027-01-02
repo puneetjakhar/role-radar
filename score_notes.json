@@ -22498,5 +22498,15 @@
   "fit": "Dutch company, Amsterdam location",
   "gap": "Android and full-stack are hard blockers",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505794636": {
+  "fit": "No matching criteria found.",
+  "gap": "Role requires PHP; candidate lacks PHP experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.brunel.net/en/jobs/global-product-manager-pr-312405": {
+  "fit": "None",
+  "gap": "Wrong role, location, and experience level.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
