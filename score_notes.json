@@ -22483,5 +22483,10 @@
   "fit": "AI title",
   "gap": "Android full-stack role, non-backend focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506020669": {
+  "fit": "Deloitte is an IND recognised sponsor",
+  "gap": "Targeting junior role, mismatch with staff seniority",
+  "by": "gemini-3.1-flash-lite"
  }
 }
